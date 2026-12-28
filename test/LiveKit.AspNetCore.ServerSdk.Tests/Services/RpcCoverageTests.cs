@@ -1,5 +1,6 @@
 using System.Reflection;
 using FluentAssertions;
+using FluentAssertions.Execution;
 using Google.Protobuf;
 using Google.Protobuf.Reflection;
 using LiveKit.Services;
@@ -38,7 +39,11 @@ public class RpcCoverageTests
             called.Add(handler.LastRequest!.RequestUri!.AbsolutePath);
         }
 
-        called.Should().BeEquivalentTo(ProtocolRoutes());
+        var routes = ProtocolRoutes();
+        using var scope = new AssertionScope();
+        routes.Should().NotBeEmpty();
+        routes.Except(called).Should().BeEmpty("every RPC in the protos needs a method here");
+        called.Except(routes).Should().BeEmpty("a method here needs an RPC in the protos");
     }
 
     private static IEnumerable<MethodInfo> ServiceMethods() =>
