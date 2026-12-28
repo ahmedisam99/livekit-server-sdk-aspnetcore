@@ -14,8 +14,8 @@ each upstream change means here.
 ```sh
 git submodule update --init
 git -C livekit-protocol fetch --tags
-git -C livekit-protocol describe --tags --match 'v*'                      # FROM
-git -C livekit-protocol tag -l 'v*' | grep -v -- - | sort -V | tail -1    # TO
+git -C livekit-protocol describe --tags --match 'v*'                    # FROM
+git -C livekit-protocol tag -l 'v*' | awk '!/-/' | sort -V | tail -1    # TO
 ```
 
 Take the newest stable tag unless the user names one. If there is nothing newer,
@@ -32,7 +32,7 @@ Before touching any code, read all of:
 
 Give every upstream change one of these answers. For anything the table does not
 cover, find how a past update handled it with
-`git log -p --grep 'protocol' -- src ':!src/*/Proto'`.
+`git log -p --grep protocol -- src ':(exclude,glob)src/*/Proto/**'`.
 
 | Upstream | Here |
 | --- | --- |
