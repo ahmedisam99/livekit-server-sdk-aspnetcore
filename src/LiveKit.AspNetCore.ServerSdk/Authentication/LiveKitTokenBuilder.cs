@@ -19,10 +19,16 @@ public sealed class LiveKitTokenBuilder : ILiveKitTokenBuilder
     private string? Metadata { get; set; }
     private IDictionary<string, string>? Attributes { get; set; }
     private string? Kind { get; set; }
+    private string[]? KindDetails { get; set; }
     private string? RoomPreset { get; set; }
     private VideoGrant? VideoGrant { get; set; }
     private SipGrant? SipGrant { get; set; }
     private AgentGrant? AgentGrant { get; set; }
+    private InferenceGrant? InferenceGrant { get; set; }
+    private ObservabilityGrant? ObservabilityGrant { get; set; }
+    private AgentEndpointGrant? AgentEndpointGrant { get; set; }
+    private AgentThreadGrant? AgentThreadGrant { get; set; }
+    private AgentDatabaseGrant? AgentDatabaseGrant { get; set; }
     private RoomConfiguration? RoomConfiguration { get; set; }
     private TimeSpan Ttl { get; set; } = TimeSpan.FromMinutes(60);
 
@@ -111,6 +117,14 @@ public sealed class LiveKitTokenBuilder : ILiveKitTokenBuilder
     }
 
     /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithKindDetails(params string[] kindDetails)
+    {
+        KindDetails = kindDetails;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
     public ILiveKitTokenBuilder WithRoomPreset(string roomPreset)
     {
         RoomPreset = roomPreset;
@@ -173,6 +187,96 @@ public sealed class LiveKitTokenBuilder : ILiveKitTokenBuilder
     }
 
     /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithInferenceGrant(Action<InferenceGrant> configureInferenceGrant)
+    {
+        var inferenceGrant = new InferenceGrant();
+        configureInferenceGrant.Invoke(inferenceGrant);
+        InferenceGrant = inferenceGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithInferenceGrant(InferenceGrant inferenceGrant)
+    {
+        InferenceGrant = inferenceGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithObservabilityGrant(Action<ObservabilityGrant> configureObservabilityGrant)
+    {
+        var observabilityGrant = new ObservabilityGrant();
+        configureObservabilityGrant.Invoke(observabilityGrant);
+        ObservabilityGrant = observabilityGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithObservabilityGrant(ObservabilityGrant observabilityGrant)
+    {
+        ObservabilityGrant = observabilityGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithAgentEndpointGrant(Action<AgentEndpointGrant> configureAgentEndpointGrant)
+    {
+        var agentEndpointGrant = new AgentEndpointGrant();
+        configureAgentEndpointGrant.Invoke(agentEndpointGrant);
+        AgentEndpointGrant = agentEndpointGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithAgentEndpointGrant(AgentEndpointGrant agentEndpointGrant)
+    {
+        AgentEndpointGrant = agentEndpointGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithAgentThreadGrant(Action<AgentThreadGrant> configureAgentThreadGrant)
+    {
+        var agentThreadGrant = new AgentThreadGrant();
+        configureAgentThreadGrant.Invoke(agentThreadGrant);
+        AgentThreadGrant = agentThreadGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithAgentThreadGrant(AgentThreadGrant agentThreadGrant)
+    {
+        AgentThreadGrant = agentThreadGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithAgentDatabaseGrant(Action<AgentDatabaseGrant> configureAgentDatabaseGrant)
+    {
+        var agentDatabaseGrant = new AgentDatabaseGrant();
+        configureAgentDatabaseGrant.Invoke(agentDatabaseGrant);
+        AgentDatabaseGrant = agentDatabaseGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
+    public ILiveKitTokenBuilder WithAgentDatabaseGrant(AgentDatabaseGrant agentDatabaseGrant)
+    {
+        AgentDatabaseGrant = agentDatabaseGrant;
+
+        return this;
+    }
+
+    /// <inheritdoc/>
     public ILiveKitTokenBuilder WithRoomConfiguration(Action<RoomConfiguration> configureRoomConfiguration)
     {
         var roomConfiguration = new RoomConfiguration();
@@ -222,6 +326,12 @@ public sealed class LiveKitTokenBuilder : ILiveKitTokenBuilder
             claims.Add(new Claim(LiveKitClaims.Kind, Kind, ClaimValueTypes.String));
         }
 
+        if (KindDetails is not null && KindDetails.Length > 0)
+        {
+            var kindDetailsJson = JsonSerializer.Serialize(KindDetails, _jsonOptions);
+            claims.Add(new Claim(LiveKitClaims.KindDetails, kindDetailsJson, JsonClaimValueTypes.JsonArray));
+        }
+
         if (!string.IsNullOrWhiteSpace(RoomPreset))
         {
             claims.Add(new Claim(LiveKitClaims.RoomPreset, RoomPreset, ClaimValueTypes.String));
@@ -249,6 +359,36 @@ public sealed class LiveKitTokenBuilder : ILiveKitTokenBuilder
         {
             var agentGrantJson = JsonSerializer.Serialize(AgentGrant, _jsonOptions);
             claims.Add(new Claim(LiveKitClaims.Agent, agentGrantJson, JsonClaimValueTypes.Json));
+        }
+
+        if (InferenceGrant is not null)
+        {
+            var inferenceGrantJson = JsonSerializer.Serialize(InferenceGrant, _jsonOptions);
+            claims.Add(new Claim(LiveKitClaims.Inference, inferenceGrantJson, JsonClaimValueTypes.Json));
+        }
+
+        if (ObservabilityGrant is not null)
+        {
+            var observabilityGrantJson = JsonSerializer.Serialize(ObservabilityGrant, _jsonOptions);
+            claims.Add(new Claim(LiveKitClaims.Observability, observabilityGrantJson, JsonClaimValueTypes.Json));
+        }
+
+        if (AgentEndpointGrant is not null)
+        {
+            var agentEndpointGrantJson = JsonSerializer.Serialize(AgentEndpointGrant, _jsonOptions);
+            claims.Add(new Claim(LiveKitClaims.AgentEndpoint, agentEndpointGrantJson, JsonClaimValueTypes.Json));
+        }
+
+        if (AgentThreadGrant is not null)
+        {
+            var agentThreadGrantJson = JsonSerializer.Serialize(AgentThreadGrant, _jsonOptions);
+            claims.Add(new Claim(LiveKitClaims.AgentThread, agentThreadGrantJson, JsonClaimValueTypes.Json));
+        }
+
+        if (AgentDatabaseGrant is not null)
+        {
+            var agentDatabaseGrantJson = JsonSerializer.Serialize(AgentDatabaseGrant, _jsonOptions);
+            claims.Add(new Claim(LiveKitClaims.AgentDatabase, agentDatabaseGrantJson, JsonClaimValueTypes.Json));
         }
 
         if (RoomConfiguration is not null)

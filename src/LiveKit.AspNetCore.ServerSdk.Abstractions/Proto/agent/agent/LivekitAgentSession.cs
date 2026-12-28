@@ -55,242 +55,255 @@ namespace Livekit.Agent {
             "bGUucHJvdG9idWYuVGltZXN0YW1wGigKC0NoYXRDb250ZW50Eg4KBHRleHQY",
             "ASABKAlIAEIJCgdwYXlsb2FkGiwKCkV4dHJhRW50cnkSCwoDa2V5GAEgASgJ",
             "Eg0KBXZhbHVlGAIgASgJOgI4AUIYChZfdHJhbnNjcmlwdF9jb25maWRlbmNl",
-            "IuwBCgxGdW5jdGlvbkNhbGwSCgoCaWQYASABKAkSGgoHY2FsbF9pZBgCIAEo",
+            "IvIBCgxGdW5jdGlvbkNhbGwSCgoCaWQYASABKAkSGgoHY2FsbF9pZBgCIAEo",
             "CUIJulAGY2FsbElEEhEKCWFyZ3VtZW50cxgDIAEoCRIMCgRuYW1lGAQgASgJ",
             "Ei4KCmNyZWF0ZWRfYXQYBSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0",
-            "YW1wEjUKBWV4dHJhGAYgAygLMiYubGl2ZWtpdC5hZ2VudC5GdW5jdGlvbkNh",
+            "YW1wEjUKBWV4dHJhGAcgAygLMiYubGl2ZWtpdC5hZ2VudC5GdW5jdGlvbkNh",
             "bGwuRXh0cmFFbnRyeRosCgpFeHRyYUVudHJ5EgsKA2tleRgBIAEoCRINCgV2",
-            "YWx1ZRgCIAEoCToCOAEinAEKEkZ1bmN0aW9uQ2FsbE91dHB1dBIKCgJpZBgB",
-            "IAEoCRIMCgRuYW1lGAIgASgJEhoKB2NhbGxfaWQYAyABKAlCCbpQBmNhbGxJ",
-            "RBIOCgZvdXRwdXQYBCABKAkSEAoIaXNfZXJyb3IYBSABKAgSLgoKY3JlYXRl",
-            "ZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAiqgEKDEFn",
-            "ZW50SGFuZG9mZhIKCgJpZBgBIAEoCRIoCgxvbGRfYWdlbnRfaWQYAiABKAlC",
-            "DbpQCm9sZEFnZW50SURIAIgBARIjCgxuZXdfYWdlbnRfaWQYAyABKAlCDbpQ",
-            "Cm5ld0FnZW50SUQSLgoKY3JlYXRlZF9hdBgEIAEoCzIaLmdvb2dsZS5wcm90",
-            "b2J1Zi5UaW1lc3RhbXBCDwoNX29sZF9hZ2VudF9pZCKnAQoRQWdlbnRDb25m",
-            "aWdVcGRhdGUSCgoCaWQYASABKAkSGQoMaW5zdHJ1Y3Rpb25zGAIgASgJSACI",
-            "AQESEwoLdG9vbHNfYWRkZWQYAyADKAkSFQoNdG9vbHNfcmVtb3ZlZBgEIAMo",
-            "CRIuCgpjcmVhdGVkX2F0GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
-            "dGFtcEIPCg1faW5zdHJ1Y3Rpb25zIvUCCgtDaGF0Q29udGV4dBIyCgVpdGVt",
-            "cxgBIAMoCzIjLmxpdmVraXQuYWdlbnQuQ2hhdENvbnRleHQuQ2hhdEl0ZW0a",
-            "sQIKCENoYXRJdGVtEi0KB21lc3NhZ2UYASABKAsyGi5saXZla2l0LmFnZW50",
-            "LkNoYXRNZXNzYWdlSAASNAoNZnVuY3Rpb25fY2FsbBgCIAEoCzIbLmxpdmVr",
-            "aXQuYWdlbnQuRnVuY3Rpb25DYWxsSAASQQoUZnVuY3Rpb25fY2FsbF9vdXRw",
-            "dXQYAyABKAsyIS5saXZla2l0LmFnZW50LkZ1bmN0aW9uQ2FsbE91dHB1dEgA",
-            "EjQKDWFnZW50X2hhbmRvZmYYBCABKAsyGy5saXZla2l0LmFnZW50LkFnZW50",
-            "SGFuZG9mZkgAEj8KE2FnZW50X2NvbmZpZ191cGRhdGUYBSABKAsyIC5saXZl",
-            "a2l0LmFnZW50LkFnZW50Q29uZmlnVXBkYXRlSABCBgoEaXRlbSKIAwoNTExN",
-            "TW9kZWxVc2FnZRIQCghwcm92aWRlchgBIAEoCRINCgVtb2RlbBgCIAEoCRIU",
-            "CgxpbnB1dF90b2tlbnMYAyABKAUSGwoTaW5wdXRfY2FjaGVkX3Rva2VucxgE",
-            "IAEoBRIaChJpbnB1dF9hdWRpb190b2tlbnMYBSABKAUSIQoZaW5wdXRfY2Fj",
-            "aGVkX2F1ZGlvX3Rva2VucxgGIAEoBRIZChFpbnB1dF90ZXh0X3Rva2VucxgH",
-            "IAEoBRIgChhpbnB1dF9jYWNoZWRfdGV4dF90b2tlbnMYCCABKAUSGgoSaW5w",
-            "dXRfaW1hZ2VfdG9rZW5zGAkgASgFEiEKGWlucHV0X2NhY2hlZF9pbWFnZV90",
-            "b2tlbnMYCiABKAUSFQoNb3V0cHV0X3Rva2VucxgLIAEoBRIbChNvdXRwdXRf",
-            "YXVkaW9fdG9rZW5zGAwgASgFEhoKEm91dHB1dF90ZXh0X3Rva2VucxgNIAEo",
-            "BRIYChBzZXNzaW9uX2R1cmF0aW9uGA4gASgBIo8BCg1UVFNNb2RlbFVzYWdl",
-            "EhAKCHByb3ZpZGVyGAEgASgJEg0KBW1vZGVsGAIgASgJEhQKDGlucHV0X3Rv",
-            "a2VucxgDIAEoBRIVCg1vdXRwdXRfdG9rZW5zGAQgASgFEhgKEGNoYXJhY3Rl",
-            "cnNfY291bnQYBSABKAUSFgoOYXVkaW9fZHVyYXRpb24YBiABKAEidQoNU1RU",
-            "TW9kZWxVc2FnZRIQCghwcm92aWRlchgBIAEoCRINCgVtb2RlbBgCIAEoCRIU",
-            "CgxpbnB1dF90b2tlbnMYAyABKAUSFQoNb3V0cHV0X3Rva2VucxgEIAEoBRIW",
-            "Cg5hdWRpb19kdXJhdGlvbhgFIAEoASJRChZJbnRlcnJ1cHRpb25Nb2RlbFVz",
-            "YWdlEhAKCHByb3ZpZGVyGAEgASgJEg0KBW1vZGVsGAIgASgJEhYKDnRvdGFs",
-            "X3JlcXVlc3RzGAMgASgFIkgKDUVvdE1vZGVsVXNhZ2USEAoIcHJvdmlkZXIY",
-            "ASABKAkSDQoFbW9kZWwYAiABKAkSFgoOdG90YWxfcmVxdWVzdHMYAyABKAUi",
-            "iAIKCk1vZGVsVXNhZ2USKwoDbGxtGAEgASgLMhwubGl2ZWtpdC5hZ2VudC5M",
-            "TE1Nb2RlbFVzYWdlSAASKwoDdHRzGAIgASgLMhwubGl2ZWtpdC5hZ2VudC5U",
-            "VFNNb2RlbFVzYWdlSAASKwoDc3R0GAMgASgLMhwubGl2ZWtpdC5hZ2VudC5T",
-            "VFRNb2RlbFVzYWdlSAASPQoMaW50ZXJydXB0aW9uGAQgASgLMiUubGl2ZWtp",
-            "dC5hZ2VudC5JbnRlcnJ1cHRpb25Nb2RlbFVzYWdlSAASKwoDZW90GAUgASgL",
-            "MhwubGl2ZWtpdC5hZ2VudC5Fb3RNb2RlbFVzYWdlSABCBwoFdXNhZ2UiQwoR",
-            "QWdlbnRTZXNzaW9uVXNhZ2USLgoLbW9kZWxfdXNhZ2UYASADKAsyGS5saXZl",
-            "a2l0LmFnZW50Lk1vZGVsVXNhZ2UiOAoMRGVidWdNZXNzYWdlEigKB3BheWxv",
-            "YWQYASABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0IvIZChFBZ2VudFNl",
-            "c3Npb25FdmVudBIuCgpjcmVhdGVkX2F0GAEgASgLMhouZ29vZ2xlLnByb3Rv",
-            "YnVmLlRpbWVzdGFtcBJRChNhZ2VudF9zdGF0ZV9jaGFuZ2VkGAogASgLMjIu",
-            "bGl2ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25FdmVudC5BZ2VudFN0YXRlQ2hh",
-            "bmdlZEgAEk8KEnVzZXJfc3RhdGVfY2hhbmdlZBgLIAEoCzIxLmxpdmVraXQu",
-            "YWdlbnQuQWdlbnRTZXNzaW9uRXZlbnQuVXNlclN0YXRlQ2hhbmdlZEgAElkK",
-            "F2NvbnZlcnNhdGlvbl9pdGVtX2FkZGVkGAwgASgLMjYubGl2ZWtpdC5hZ2Vu",
-            "dC5BZ2VudFNlc3Npb25FdmVudC5Db252ZXJzYXRpb25JdGVtQWRkZWRIABJX",
-            "ChZ1c2VyX2lucHV0X3RyYW5zY3JpYmVkGA0gASgLMjUubGl2ZWtpdC5hZ2Vu",
-            "dC5BZ2VudFNlc3Npb25FdmVudC5Vc2VySW5wdXRUcmFuc2NyaWJlZEgAElkK",
-            "F2Z1bmN0aW9uX3Rvb2xzX2V4ZWN1dGVkGA4gASgLMjYubGl2ZWtpdC5hZ2Vu",
-            "dC5BZ2VudFNlc3Npb25FdmVudC5GdW5jdGlvblRvb2xzRXhlY3V0ZWRIABI3",
-            "CgVlcnJvchgPIAEoCzImLmxpdmVraXQuYWdlbnQuQWdlbnRTZXNzaW9uRXZl",
-            "bnQuRXJyb3JIABJQChJvdmVybGFwcGluZ19zcGVlY2gYECABKAsyMi5saXZl",
-            "a2l0LmFnZW50LkFnZW50U2Vzc2lvbkV2ZW50Lk92ZXJsYXBwaW5nU3BlZWNo",
-            "SAASVQoVc2Vzc2lvbl91c2FnZV91cGRhdGVkGBEgASgLMjQubGl2ZWtpdC5h",
-            "Z2VudC5BZ2VudFNlc3Npb25FdmVudC5TZXNzaW9uVXNhZ2VVcGRhdGVkSAAS",
-            "SAoOYW1kX3ByZWRpY3Rpb24YEiABKAsyLi5saXZla2l0LmFnZW50LkFnZW50",
-            "U2Vzc2lvbkV2ZW50LkFtZFByZWRpY3Rpb25IABJICg5lb3RfcHJlZGljdGlv",
-            "bhgTIAEoCzIuLmxpdmVraXQuYWdlbnQuQWdlbnRTZXNzaW9uRXZlbnQuRW90",
-            "UHJlZGljdGlvbkgAElcKFmZ1bmN0aW9uX3Rvb2xzX3N0YXJ0ZWQYFCABKAsy",
-            "NS5saXZla2l0LmFnZW50LkFnZW50U2Vzc2lvbkV2ZW50LkZ1bmN0aW9uVG9v",
-            "bHNTdGFydGVkSAASNAoNZGVidWdfbWVzc2FnZRgVIAEoCzIbLmxpdmVraXQu",
-            "YWdlbnQuRGVidWdNZXNzYWdlSAASVwoWdG9vbF9leGVjdXRpb25fdXBkYXRl",
-            "ZBgWIAEoCzI1LmxpdmVraXQuYWdlbnQuQWdlbnRTZXNzaW9uRXZlbnQuVG9v",
-            "bEV4ZWN1dGlvblVwZGF0ZWRIABJbChhhZ2VudF9mYWxzZV9pbnRlcnJ1cHRp",
-            "b24YFyABKAsyNy5saXZla2l0LmFnZW50LkFnZW50U2Vzc2lvbkV2ZW50LkFn",
-            "ZW50RmFsc2VJbnRlcnJ1cHRpb25IABpvChFBZ2VudFN0YXRlQ2hhbmdlZBIs",
-            "CglvbGRfc3RhdGUYASABKA4yGS5saXZla2l0LmFnZW50LkFnZW50U3RhdGUS",
-            "LAoJbmV3X3N0YXRlGAIgASgOMhkubGl2ZWtpdC5hZ2VudC5BZ2VudFN0YXRl",
-            "GmwKEFVzZXJTdGF0ZUNoYW5nZWQSKwoJb2xkX3N0YXRlGAEgASgOMhgubGl2",
-            "ZWtpdC5hZ2VudC5Vc2VyU3RhdGUSKwoJbmV3X3N0YXRlGAIgASgOMhgubGl2",
-            "ZWtpdC5hZ2VudC5Vc2VyU3RhdGUaSgoVQ29udmVyc2F0aW9uSXRlbUFkZGVk",
-            "EjEKBGl0ZW0YASABKAsyIy5saXZla2l0LmFnZW50LkNoYXRDb250ZXh0LkNo",
-            "YXRJdGVtGmAKFFVzZXJJbnB1dFRyYW5zY3JpYmVkEhIKCnRyYW5zY3JpcHQY",
-            "ASABKAkSEAoIaXNfZmluYWwYAiABKAgSFQoIbGFuZ3VhZ2UYAyABKAlIAIgB",
-            "AUILCglfbGFuZ3VhZ2UaSwoURnVuY3Rpb25Ub29sc1N0YXJ0ZWQSMwoOZnVu",
-            "Y3Rpb25fY2FsbHMYASADKAsyGy5saXZla2l0LmFnZW50LkZ1bmN0aW9uQ2Fs",
-            "bBqOAQoVRnVuY3Rpb25Ub29sc0V4ZWN1dGVkEjMKDmZ1bmN0aW9uX2NhbGxz",
-            "GAEgAygLMhsubGl2ZWtpdC5hZ2VudC5GdW5jdGlvbkNhbGwSQAoVZnVuY3Rp",
-            "b25fY2FsbF9vdXRwdXRzGAIgAygLMiEubGl2ZWtpdC5hZ2VudC5GdW5jdGlv",
-            "bkNhbGxPdXRwdXQaGAoFRXJyb3ISDwoHbWVzc2FnZRgBIAEoCRrKAQoRT3Zl",
-            "cmxhcHBpbmdTcGVlY2gSFwoPaXNfaW50ZXJydXB0aW9uGAEgASgIEjsKEm92",
-            "ZXJsYXBfc3RhcnRlZF9hdBgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
-            "c3RhbXBIAIgBARIXCg9kZXRlY3Rpb25fZGVsYXkYAyABKAESLwoLZGV0ZWN0",
-            "ZWRfYXQYBCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQhUKE19v",
-            "dmVybGFwX3N0YXJ0ZWRfYXQavwEKDUFtZFByZWRpY3Rpb24SMgoPc3BlZWNo",
-            "X2R1cmF0aW9uGAEgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uEiwK",
-            "CGNhdGVnb3J5GAIgASgOMhoubGl2ZWtpdC5hZ2VudC5BbWRDYXRlZ29yeRIO",
-            "CgZyZWFzb24YAyABKAkSEgoKdHJhbnNjcmlwdBgEIAEoCRIoCgVkZWxheRgF",
-            "IAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhqYAQoNRW90UHJlZGlj",
-            "dGlvbhITCgtwcm9iYWJpbGl0eRgBIAEoAhIRCgl0aHJlc2hvbGQYAiABKAIS",
-            "NQoSaW5mZXJlbmNlX2R1cmF0aW9uGAMgASgLMhkuZ29vZ2xlLnByb3RvYnVm",
-            "LkR1cmF0aW9uEigKBWRlbGF5GAQgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1",
-            "cmF0aW9uGkYKE1Nlc3Npb25Vc2FnZVVwZGF0ZWQSLwoFdXNhZ2UYASABKAsy",
-            "IC5saXZla2l0LmFnZW50LkFnZW50U2Vzc2lvblVzYWdlGpMGChRUb29sRXhl",
-            "Y3V0aW9uVXBkYXRlZBJQCgdzdGFydGVkGAEgASgLMj0ubGl2ZWtpdC5hZ2Vu",
-            "dC5BZ2VudFNlc3Npb25FdmVudC5Ub29sRXhlY3V0aW9uVXBkYXRlZC5TdGFy",
-            "dGVkSAASWQoMY2FsbF91cGRhdGVkGAIgASgLMkEubGl2ZWtpdC5hZ2VudC5B",
-            "Z2VudFNlc3Npb25FdmVudC5Ub29sRXhlY3V0aW9uVXBkYXRlZC5DYWxsVXBk",
-            "YXRlZEgAElsKDXJlcGx5X3VwZGF0ZWQYAyABKAsyQi5saXZla2l0LmFnZW50",
-            "LkFnZW50U2Vzc2lvbkV2ZW50LlRvb2xFeGVjdXRpb25VcGRhdGVkLlJlcGx5",
-            "VXBkYXRlZEgAEkwKBWVuZGVkGAQgASgLMjsubGl2ZWtpdC5hZ2VudC5BZ2Vu",
-            "dFNlc3Npb25FdmVudC5Ub29sRXhlY3V0aW9uVXBkYXRlZC5FbmRlZEgAGj0K",
-            "B1N0YXJ0ZWQSMgoNZnVuY3Rpb25fY2FsbBgBIAEoCzIbLmxpdmVraXQuYWdl",
-            "bnQuRnVuY3Rpb25DYWxsGk0KC0NhbGxVcGRhdGVkEhEKAmlkGAEgASgJQgW6",
-            "UAJJRBIaCgdjYWxsX2lkGAIgASgJQgm6UAZjYWxsSUQSDwoHbWVzc2FnZRgD",
-            "IAEoCRqHAQoFRW5kZWQSEQoCaWQYASABKAlCBbpQAklEEhoKB2NhbGxfaWQY",
-            "AiABKAlCCbpQBmNhbGxJRBIUCgdtZXNzYWdlGAMgASgJSACIAQESLQoGc3Rh",
-            "dHVzGAQgASgOMh0ubGl2ZWtpdC5hZ2VudC5Ub29sQ2FsbFN0YXR1c0IKCghf",
-            "bWVzc2FnZRqAAQoMUmVwbHlVcGRhdGVkEiAKCnVwZGF0ZV9pZHMYASADKAlC",
-            "DLpQCXVwZGF0ZUlEcxIuCgZzdGF0dXMYAiABKA4yHi5saXZla2l0LmFnZW50",
-            "LlRvb2xSZXBseVN0YXR1cxIeCglzcGVlY2hfaWQYAyABKAlCC7pQCHNwZWVj",
-            "aElEQggKBnVwZGF0ZRopChZBZ2VudEZhbHNlSW50ZXJydXB0aW9uEg8KB3Jl",
-            "c3VtZWQYASABKAhCBwoFZXZlbnQi9goKDlNlc3Npb25SZXF1ZXN0EhIKCnJl",
-            "cXVlc3RfaWQYASABKAkSMgoEcGluZxgCIAEoCzIiLmxpdmVraXQuYWdlbnQu",
-            "U2Vzc2lvblJlcXVlc3QuUGluZ0gAEkgKEGdldF9jaGF0X2hpc3RvcnkYBCAB",
-            "KAsyLC5saXZla2l0LmFnZW50LlNlc3Npb25SZXF1ZXN0LkdldENoYXRIaXN0",
-            "b3J5SAASOwoJcnVuX2lucHV0GAUgASgLMiYubGl2ZWtpdC5hZ2VudC5TZXNz",
-            "aW9uUmVxdWVzdC5SdW5JbnB1dEgAEkQKDmdldF9hZ2VudF9pbmZvGAYgASgL",
-            "MioubGl2ZWtpdC5hZ2VudC5TZXNzaW9uUmVxdWVzdC5HZXRBZ2VudEluZm9I",
-            "ABJKChFnZXRfc2Vzc2lvbl9zdGF0ZRgHIAEoCzItLmxpdmVraXQuYWdlbnQu",
-            "U2Vzc2lvblJlcXVlc3QuR2V0U2Vzc2lvblN0YXRlSAASQgoNZ2V0X3J0Y19z",
-            "dGF0cxgIIAEoCzIpLmxpdmVraXQuYWdlbnQuU2Vzc2lvblJlcXVlc3QuR2V0",
-            "UlRDU3RhdHNIABJKChFnZXRfc2Vzc2lvbl91c2FnZRgJIAEoCzItLmxpdmVr",
-            "aXQuYWdlbnQuU2Vzc2lvblJlcXVlc3QuR2V0U2Vzc2lvblVzYWdlSAASTAoS",
-            "Z2V0X2ZyYW1ld29ya19pbmZvGAogASgLMi4ubGl2ZWtpdC5hZ2VudC5TZXNz",
-            "aW9uUmVxdWVzdC5HZXRGcmFtZXdvcmtJbmZvSAASOwoJdXBkYXRlX2lvGAsg",
-            "ASgLMiYubGl2ZWtpdC5hZ2VudC5TZXNzaW9uUmVxdWVzdC5VcGRhdGVJT0gA",
-            "Ek8KE2ZpbmFsaXplX3NpbXVsYXRpb24YDCABKAsyMC5saXZla2l0LmFnZW50",
-            "LlNlc3Npb25SZXF1ZXN0LkZpbmFsaXplU2ltdWxhdGlvbkgAGgYKBFBpbmca",
-            "EAoOR2V0Q2hhdEhpc3RvcnkaGAoIUnVuSW5wdXQSDAoEdGV4dBgBIAEoCRoO",
-            "CgxHZXRBZ2VudEluZm8aEQoPR2V0U2Vzc2lvblN0YXRlGg0KC0dldFJUQ1N0",
-            "YXRzGhEKD0dldFNlc3Npb25Vc2FnZRoSChBHZXRGcmFtZXdvcmtJbmZvGq8D",
-            "CghVcGRhdGVJTxJACgVpbnB1dBgBIAEoCzIsLmxpdmVraXQuYWdlbnQuU2Vz",
-            "c2lvblJlcXVlc3QuVXBkYXRlSU8uSW5wdXRIAIgBARJCCgZvdXRwdXQYAiAB",
-            "KAsyLS5saXZla2l0LmFnZW50LlNlc3Npb25SZXF1ZXN0LlVwZGF0ZUlPLk91",
-            "dHB1dEgBiAEBGmMKBUlucHV0EhoKDWF1ZGlvX2VuYWJsZWQYASABKAhIAIgB",
-            "ARIaCg12aWRlb19lbmFibGVkGAIgASgISAGIAQFCEAoOX2F1ZGlvX2VuYWJs",
-            "ZWRCEAoOX3ZpZGVvX2VuYWJsZWQaogEKBk91dHB1dBIaCg1hdWRpb19lbmFi",
-            "bGVkGAEgASgISACIAQESGgoNdmlkZW9fZW5hYmxlZBgCIAEoCEgBiAEBEiIK",
-            "FXRyYW5zY3JpcHRpb25fZW5hYmxlZBgDIAEoCEgCiAEBQhAKDl9hdWRpb19l",
-            "bmFibGVkQhAKDl92aWRlb19lbmFibGVkQhgKFl90cmFuc2NyaXB0aW9uX2Vu",
-            "YWJsZWRCCAoGX2lucHV0QgkKB19vdXRwdXQaTQoSRmluYWxpemVTaW11bGF0",
-            "aW9uEhsKE3Byb3Zpc2lvbmFsX3N1Y2Nlc3MYASABKAgSGgoScHJvdmlzaW9u",
-            "YWxfcmVhc29uGAIgASgJQgkKB3JlcXVlc3Qi0w8KD1Nlc3Npb25SZXNwb25z",
-            "ZRISCgpyZXF1ZXN0X2lkGAEgASgJEhIKBWVycm9yGAIgASgJSAGIAQESMwoE",
-            "cG9uZxgDIAEoCzIjLmxpdmVraXQuYWdlbnQuU2Vzc2lvblJlc3BvbnNlLlBv",
-            "bmdIABJRChBnZXRfY2hhdF9oaXN0b3J5GAUgASgLMjUubGl2ZWtpdC5hZ2Vu",
-            "dC5TZXNzaW9uUmVzcG9uc2UuR2V0Q2hhdEhpc3RvcnlSZXNwb25zZUgAEkQK",
-            "CXJ1bl9pbnB1dBgGIAEoCzIvLmxpdmVraXQuYWdlbnQuU2Vzc2lvblJlc3Bv",
-            "bnNlLlJ1bklucHV0UmVzcG9uc2VIABJNCg5nZXRfYWdlbnRfaW5mbxgHIAEo",
-            "CzIzLmxpdmVraXQuYWdlbnQuU2Vzc2lvblJlc3BvbnNlLkdldEFnZW50SW5m",
-            "b1Jlc3BvbnNlSAASUwoRZ2V0X3Nlc3Npb25fc3RhdGUYCCABKAsyNi5saXZl",
-            "a2l0LmFnZW50LlNlc3Npb25SZXNwb25zZS5HZXRTZXNzaW9uU3RhdGVSZXNw",
-            "b25zZUgAEksKDWdldF9ydGNfc3RhdHMYCSABKAsyMi5saXZla2l0LmFnZW50",
-            "LlNlc3Npb25SZXNwb25zZS5HZXRSVENTdGF0c1Jlc3BvbnNlSAASUwoRZ2V0",
-            "X3Nlc3Npb25fdXNhZ2UYCiABKAsyNi5saXZla2l0LmFnZW50LlNlc3Npb25S",
-            "ZXNwb25zZS5HZXRTZXNzaW9uVXNhZ2VSZXNwb25zZUgAElUKEmdldF9mcmFt",
-            "ZXdvcmtfaW5mbxgLIAEoCzI3LmxpdmVraXQuYWdlbnQuU2Vzc2lvblJlc3Bv",
-            "bnNlLkdldEZyYW1ld29ya0luZm9SZXNwb25zZUgAEkQKCXVwZGF0ZV9pbxgM",
-            "IAEoCzIvLmxpdmVraXQuYWdlbnQuU2Vzc2lvblJlc3BvbnNlLlVwZGF0ZUlP",
-            "UmVzcG9uc2VIABJYChNmaW5hbGl6ZV9zaW11bGF0aW9uGA0gASgLMjkubGl2",
-            "ZWtpdC5hZ2VudC5TZXNzaW9uUmVzcG9uc2UuRmluYWxpemVTaW11bGF0aW9u",
-            "UmVzcG9uc2VIABoGCgRQb25nGkwKFkdldENoYXRIaXN0b3J5UmVzcG9uc2US",
-            "MgoFaXRlbXMYASADKAsyIy5saXZla2l0LmFnZW50LkNoYXRDb250ZXh0LkNo",
-            "YXRJdGVtGpQBChRHZXRBZ2VudEluZm9SZXNwb25zZRIKCgJpZBgBIAEoCRIZ",
-            "CgxpbnN0cnVjdGlvbnMYAiABKAlIAIgBARINCgV0b29scxgDIAMoCRI1Cghj",
-            "aGF0X2N0eBgEIAMoCzIjLmxpdmVraXQuYWdlbnQuQ2hhdENvbnRleHQuQ2hh",
-            "dEl0ZW1CDwoNX2luc3RydWN0aW9ucxpGChBSdW5JbnB1dFJlc3BvbnNlEjIK",
-            "BWl0ZW1zGAEgAygLMiMubGl2ZWtpdC5hZ2VudC5DaGF0Q29udGV4dC5DaGF0",
-            "SXRlbRq/AgoXR2V0U2Vzc2lvblN0YXRlUmVzcG9uc2USLgoLYWdlbnRfc3Rh",
-            "dGUYASABKA4yGS5saXZla2l0LmFnZW50LkFnZW50U3RhdGUSLAoKdXNlcl9z",
-            "dGF0ZRgCIAEoDjIYLmxpdmVraXQuYWdlbnQuVXNlclN0YXRlEhAKCGFnZW50",
-            "X2lkGAMgASgJElQKB29wdGlvbnMYBCADKAsyQy5saXZla2l0LmFnZW50LlNl",
-            "c3Npb25SZXNwb25zZS5HZXRTZXNzaW9uU3RhdGVSZXNwb25zZS5PcHRpb25z",
-            "RW50cnkSLgoKY3JlYXRlZF9hdBgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5U",
-            "aW1lc3RhbXAaLgoMT3B0aW9uc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1",
-            "ZRgCIAEoCToCOAEaegoTR2V0UlRDU3RhdHNSZXNwb25zZRIwCg9wdWJsaXNo",
-            "ZXJfc3RhdHMYASADKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0EjEKEHN1",
-            "YnNjcmliZXJfc3RhdHMYAiADKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0",
-            "GnoKF0dldFNlc3Npb25Vc2FnZVJlc3BvbnNlEi8KBXVzYWdlGAEgASgLMiAu",
-            "bGl2ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25Vc2FnZRIuCgpjcmVhdGVkX2F0",
-            "GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBo8ChhHZXRGcmFt",
-            "ZXdvcmtJbmZvUmVzcG9uc2USCwoDc2RrGAEgASgJEhMKC3Nka192ZXJzaW9u",
-            "GAIgASgJGhIKEFVwZGF0ZUlPUmVzcG9uc2UatQEKGkZpbmFsaXplU2ltdWxh",
-            "dGlvblJlc3BvbnNlEmEKDHVzZXJfdmVyZGljdBgBIAEoCzJLLmxpdmVraXQu",
-            "YWdlbnQuU2Vzc2lvblJlc3BvbnNlLkZpbmFsaXplU2ltdWxhdGlvblJlc3Bv",
-            "bnNlLlNpbXVsYXRpb25WZXJkaWN0GjQKEVNpbXVsYXRpb25WZXJkaWN0Eg8K",
-            "B3N1Y2Nlc3MYASABKAgSDgoGcmVhc29uGAIgASgJQgoKCHJlc3BvbnNlQggK",
-            "Bl9lcnJvciK6BgoTQWdlbnRTZXNzaW9uTWVzc2FnZRJOCgthdWRpb19pbnB1",
-            "dBgBIAEoCzI3LmxpdmVraXQuYWdlbnQuQWdlbnRTZXNzaW9uTWVzc2FnZS5D",
-            "b25zb2xlSU8uQXVkaW9GcmFtZUgAEk8KDGF1ZGlvX291dHB1dBgCIAEoCzI3",
-            "LmxpdmVraXQuYWdlbnQuQWdlbnRTZXNzaW9uTWVzc2FnZS5Db25zb2xlSU8u",
-            "QXVkaW9GcmFtZUgAEjEKBWV2ZW50GAMgASgLMiAubGl2ZWtpdC5hZ2VudC5B",
-            "Z2VudFNlc3Npb25FdmVudEgAEjAKB3JlcXVlc3QYBCABKAsyHS5saXZla2l0",
-            "LmFnZW50LlNlc3Npb25SZXF1ZXN0SAASMgoIcmVzcG9uc2UYBSABKAsyHi5s",
-            "aXZla2l0LmFnZW50LlNlc3Npb25SZXNwb25zZUgAEl8KFGF1ZGlvX3BsYXli",
-            "YWNrX2ZsdXNoGAYgASgLMj8ubGl2ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25N",
-            "ZXNzYWdlLkNvbnNvbGVJTy5BdWRpb1BsYXliYWNrRmx1c2hIABJfChRhdWRp",
-            "b19wbGF5YmFja19jbGVhchgHIAEoCzI/LmxpdmVraXQuYWdlbnQuQWdlbnRT",
-            "ZXNzaW9uTWVzc2FnZS5Db25zb2xlSU8uQXVkaW9QbGF5YmFja0NsZWFySAAS",
-            "ZQoXYXVkaW9fcGxheWJhY2tfZmluaXNoZWQYCCABKAsyQi5saXZla2l0LmFn",
-            "ZW50LkFnZW50U2Vzc2lvbk1lc3NhZ2UuQ29uc29sZUlPLkF1ZGlvUGxheWJh",
-            "Y2tGaW5pc2hlZEgAGrQBCglDb25zb2xlSU8aYgoKQXVkaW9GcmFtZRIMCgRk",
-            "YXRhGAEgASgMEhMKC3NhbXBsZV9yYXRlGAIgASgNEhQKDG51bV9jaGFubmVs",
-            "cxgDIAEoDRIbChNzYW1wbGVzX3Blcl9jaGFubmVsGAQgASgNGhQKEkF1ZGlv",
-            "UGxheWJhY2tGbHVzaBoUChJBdWRpb1BsYXliYWNrQ2xlYXIaFwoVQXVkaW9Q",
-            "bGF5YmFja0ZpbmlzaGVkQgkKB21lc3NhZ2UqPgoIQ2hhdFJvbGUSDQoJREVW",
-            "RUxPUEVSEAASCgoGU1lTVEVNEAESCAoEVVNFUhACEg0KCUFTU0lTVEFOVBAD",
-            "KmIKCkFnZW50U3RhdGUSEwoPQVNfSU5JVElBTElaSU5HEAASCwoHQVNfSURM",
-            "RRABEhAKDEFTX0xJU1RFTklORxACEg8KC0FTX1RISU5LSU5HEAMSDwoLQVNf",
-            "U1BFQUtJTkcQBCo7CglVc2VyU3RhdGUSDwoLVVNfU1BFQUtJTkcQABIQCgxV",
-            "U19MSVNURU5JTkcQARILCgdVU19BV0FZEAIqTQoOVG9vbENhbGxTdGF0dXMS",
-            "DgoKVENfUlVOTklORxAAEgsKB1RDX0RPTkUQARIMCghUQ19FUlJPUhACEhAK",
-            "DFRDX0NBTkNFTExFRBADKlkKD1Rvb2xSZXBseVN0YXR1cxIQCgxUUl9TQ0hF",
-            "RFVMRUQQABIQCgxUUl9DT01QTEVURUQQARISCg5UUl9JTlRFUlJVUFRFRBAC",
-            "Eg4KClRSX1NLSVBQRUQQAyqKAQoLQ2xvc2VSZWFzb24SDgoKQ1JfVU5LTk9X",
-            "ThAAEgwKCENSX0VSUk9SEAESEwoPQ1JfSk9CX1NIVVRET1dOEAISHwobQ1Jf",
-            "UEFSVElDSVBBTlRfRElTQ09OTkVDVEVEEAMSFQoRQ1JfVVNFUl9JTklUSUFU",
-            "RUQQBBIQCgxDUl9DT01QTEVURUQQBSqGAQoLQW1kQ2F0ZWdvcnkSDwoLQU1E",
-            "X1VOS05PV04QABINCglBTURfSFVNQU4QARITCg9BTURfTUFDSElORV9JVlIQ",
-            "AhISCg5BTURfTUFDSElORV9WTRADEhsKF0FNRF9NQUNISU5FX1VOQVZBSUxB",
-            "QkxFEAQSEQoNQU1EX1VOQ0VSVEFJThAFQitaKWdpdGh1Yi5jb20vbGl2ZWtp",
-            "dC9wcm90b2NvbC9saXZla2l0L2FnZW50YgZwcm90bzM="));
+            "YWx1ZRgCIAEoCToCOAFKBAgGEAcinAEKEkZ1bmN0aW9uQ2FsbE91dHB1dBIK",
+            "CgJpZBgBIAEoCRIMCgRuYW1lGAIgASgJEhoKB2NhbGxfaWQYAyABKAlCCbpQ",
+            "BmNhbGxJRBIOCgZvdXRwdXQYBCABKAkSEAoIaXNfZXJyb3IYBSABKAgSLgoK",
+            "Y3JlYXRlZF9hdBgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAi",
+            "qgEKDEFnZW50SGFuZG9mZhIKCgJpZBgBIAEoCRIoCgxvbGRfYWdlbnRfaWQY",
+            "AiABKAlCDbpQCm9sZEFnZW50SURIAIgBARIjCgxuZXdfYWdlbnRfaWQYAyAB",
+            "KAlCDbpQCm5ld0FnZW50SUQSLgoKY3JlYXRlZF9hdBgEIAEoCzIaLmdvb2ds",
+            "ZS5wcm90b2J1Zi5UaW1lc3RhbXBCDwoNX29sZF9hZ2VudF9pZCKnAQoRQWdl",
+            "bnRDb25maWdVcGRhdGUSCgoCaWQYASABKAkSGQoMaW5zdHJ1Y3Rpb25zGAIg",
+            "ASgJSACIAQESEwoLdG9vbHNfYWRkZWQYAyADKAkSFQoNdG9vbHNfcmVtb3Zl",
+            "ZBgEIAMoCRIuCgpjcmVhdGVkX2F0GAUgASgLMhouZ29vZ2xlLnByb3RvYnVm",
+            "LlRpbWVzdGFtcEIPCg1faW5zdHJ1Y3Rpb25zIvUCCgtDaGF0Q29udGV4dBIy",
+            "CgVpdGVtcxgBIAMoCzIjLmxpdmVraXQuYWdlbnQuQ2hhdENvbnRleHQuQ2hh",
+            "dEl0ZW0asQIKCENoYXRJdGVtEi0KB21lc3NhZ2UYASABKAsyGi5saXZla2l0",
+            "LmFnZW50LkNoYXRNZXNzYWdlSAASNAoNZnVuY3Rpb25fY2FsbBgCIAEoCzIb",
+            "LmxpdmVraXQuYWdlbnQuRnVuY3Rpb25DYWxsSAASQQoUZnVuY3Rpb25fY2Fs",
+            "bF9vdXRwdXQYAyABKAsyIS5saXZla2l0LmFnZW50LkZ1bmN0aW9uQ2FsbE91",
+            "dHB1dEgAEjQKDWFnZW50X2hhbmRvZmYYBCABKAsyGy5saXZla2l0LmFnZW50",
+            "LkFnZW50SGFuZG9mZkgAEj8KE2FnZW50X2NvbmZpZ191cGRhdGUYBSABKAsy",
+            "IC5saXZla2l0LmFnZW50LkFnZW50Q29uZmlnVXBkYXRlSABCBgoEaXRlbSKI",
+            "AwoNTExNTW9kZWxVc2FnZRIQCghwcm92aWRlchgBIAEoCRINCgVtb2RlbBgC",
+            "IAEoCRIUCgxpbnB1dF90b2tlbnMYAyABKAUSGwoTaW5wdXRfY2FjaGVkX3Rv",
+            "a2VucxgEIAEoBRIaChJpbnB1dF9hdWRpb190b2tlbnMYBSABKAUSIQoZaW5w",
+            "dXRfY2FjaGVkX2F1ZGlvX3Rva2VucxgGIAEoBRIZChFpbnB1dF90ZXh0X3Rv",
+            "a2VucxgHIAEoBRIgChhpbnB1dF9jYWNoZWRfdGV4dF90b2tlbnMYCCABKAUS",
+            "GgoSaW5wdXRfaW1hZ2VfdG9rZW5zGAkgASgFEiEKGWlucHV0X2NhY2hlZF9p",
+            "bWFnZV90b2tlbnMYCiABKAUSFQoNb3V0cHV0X3Rva2VucxgLIAEoBRIbChNv",
+            "dXRwdXRfYXVkaW9fdG9rZW5zGAwgASgFEhoKEm91dHB1dF90ZXh0X3Rva2Vu",
+            "cxgNIAEoBRIYChBzZXNzaW9uX2R1cmF0aW9uGA4gASgBIo8BCg1UVFNNb2Rl",
+            "bFVzYWdlEhAKCHByb3ZpZGVyGAEgASgJEg0KBW1vZGVsGAIgASgJEhQKDGlu",
+            "cHV0X3Rva2VucxgDIAEoBRIVCg1vdXRwdXRfdG9rZW5zGAQgASgFEhgKEGNo",
+            "YXJhY3RlcnNfY291bnQYBSABKAUSFgoOYXVkaW9fZHVyYXRpb24YBiABKAEi",
+            "dQoNU1RUTW9kZWxVc2FnZRIQCghwcm92aWRlchgBIAEoCRINCgVtb2RlbBgC",
+            "IAEoCRIUCgxpbnB1dF90b2tlbnMYAyABKAUSFQoNb3V0cHV0X3Rva2VucxgE",
+            "IAEoBRIWCg5hdWRpb19kdXJhdGlvbhgFIAEoASJRChZJbnRlcnJ1cHRpb25N",
+            "b2RlbFVzYWdlEhAKCHByb3ZpZGVyGAEgASgJEg0KBW1vZGVsGAIgASgJEhYK",
+            "DnRvdGFsX3JlcXVlc3RzGAMgASgFIkgKDUVvdE1vZGVsVXNhZ2USEAoIcHJv",
+            "dmlkZXIYASABKAkSDQoFbW9kZWwYAiABKAkSFgoOdG90YWxfcmVxdWVzdHMY",
+            "AyABKAUiiAIKCk1vZGVsVXNhZ2USKwoDbGxtGAEgASgLMhwubGl2ZWtpdC5h",
+            "Z2VudC5MTE1Nb2RlbFVzYWdlSAASKwoDdHRzGAIgASgLMhwubGl2ZWtpdC5h",
+            "Z2VudC5UVFNNb2RlbFVzYWdlSAASKwoDc3R0GAMgASgLMhwubGl2ZWtpdC5h",
+            "Z2VudC5TVFRNb2RlbFVzYWdlSAASPQoMaW50ZXJydXB0aW9uGAQgASgLMiUu",
+            "bGl2ZWtpdC5hZ2VudC5JbnRlcnJ1cHRpb25Nb2RlbFVzYWdlSAASKwoDZW90",
+            "GAUgASgLMhwubGl2ZWtpdC5hZ2VudC5Fb3RNb2RlbFVzYWdlSABCBwoFdXNh",
+            "Z2UiQwoRQWdlbnRTZXNzaW9uVXNhZ2USLgoLbW9kZWxfdXNhZ2UYASADKAsy",
+            "GS5saXZla2l0LmFnZW50Lk1vZGVsVXNhZ2UiOAoMRGVidWdNZXNzYWdlEigK",
+            "B3BheWxvYWQYASABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0IoceChFB",
+            "Z2VudFNlc3Npb25FdmVudBIuCgpjcmVhdGVkX2F0GAEgASgLMhouZ29vZ2xl",
+            "LnByb3RvYnVmLlRpbWVzdGFtcBJRChNhZ2VudF9zdGF0ZV9jaGFuZ2VkGAog",
+            "ASgLMjIubGl2ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25FdmVudC5BZ2VudFN0",
+            "YXRlQ2hhbmdlZEgAEk8KEnVzZXJfc3RhdGVfY2hhbmdlZBgLIAEoCzIxLmxp",
+            "dmVraXQuYWdlbnQuQWdlbnRTZXNzaW9uRXZlbnQuVXNlclN0YXRlQ2hhbmdl",
+            "ZEgAElkKF2NvbnZlcnNhdGlvbl9pdGVtX2FkZGVkGAwgASgLMjYubGl2ZWtp",
+            "dC5hZ2VudC5BZ2VudFNlc3Npb25FdmVudC5Db252ZXJzYXRpb25JdGVtQWRk",
+            "ZWRIABJXChZ1c2VyX2lucHV0X3RyYW5zY3JpYmVkGA0gASgLMjUubGl2ZWtp",
+            "dC5hZ2VudC5BZ2VudFNlc3Npb25FdmVudC5Vc2VySW5wdXRUcmFuc2NyaWJl",
+            "ZEgAElkKF2Z1bmN0aW9uX3Rvb2xzX2V4ZWN1dGVkGA4gASgLMjYubGl2ZWtp",
+            "dC5hZ2VudC5BZ2VudFNlc3Npb25FdmVudC5GdW5jdGlvblRvb2xzRXhlY3V0",
+            "ZWRIABI3CgVlcnJvchgPIAEoCzImLmxpdmVraXQuYWdlbnQuQWdlbnRTZXNz",
+            "aW9uRXZlbnQuRXJyb3JIABJQChJvdmVybGFwcGluZ19zcGVlY2gYECABKAsy",
+            "Mi5saXZla2l0LmFnZW50LkFnZW50U2Vzc2lvbkV2ZW50Lk92ZXJsYXBwaW5n",
+            "U3BlZWNoSAASVQoVc2Vzc2lvbl91c2FnZV91cGRhdGVkGBEgASgLMjQubGl2",
+            "ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25FdmVudC5TZXNzaW9uVXNhZ2VVcGRh",
+            "dGVkSAASSAoOYW1kX3ByZWRpY3Rpb24YEiABKAsyLi5saXZla2l0LmFnZW50",
+            "LkFnZW50U2Vzc2lvbkV2ZW50LkFtZFByZWRpY3Rpb25IABJICg5lb3RfcHJl",
+            "ZGljdGlvbhgTIAEoCzIuLmxpdmVraXQuYWdlbnQuQWdlbnRTZXNzaW9uRXZl",
+            "bnQuRW90UHJlZGljdGlvbkgAElcKFmZ1bmN0aW9uX3Rvb2xzX3N0YXJ0ZWQY",
+            "FCABKAsyNS5saXZla2l0LmFnZW50LkFnZW50U2Vzc2lvbkV2ZW50LkZ1bmN0",
+            "aW9uVG9vbHNTdGFydGVkSAASNAoNZGVidWdfbWVzc2FnZRgVIAEoCzIbLmxp",
+            "dmVraXQuYWdlbnQuRGVidWdNZXNzYWdlSAASVwoWdG9vbF9leGVjdXRpb25f",
+            "dXBkYXRlZBgWIAEoCzI1LmxpdmVraXQuYWdlbnQuQWdlbnRTZXNzaW9uRXZl",
+            "bnQuVG9vbEV4ZWN1dGlvblVwZGF0ZWRIABJbChhhZ2VudF9mYWxzZV9pbnRl",
+            "cnJ1cHRpb24YFyABKAsyNy5saXZla2l0LmFnZW50LkFnZW50U2Vzc2lvbkV2",
+            "ZW50LkFnZW50RmFsc2VJbnRlcnJ1cHRpb25IABJGCg1hbWRfY29tcGxldGVk",
+            "GBggASgLMi0ubGl2ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25FdmVudC5BbWRD",
+            "b21wbGV0ZWRIABJICg5zZXNzaW9uX2Nsb3NlZBgZIAEoCzIuLmxpdmVraXQu",
+            "YWdlbnQuQWdlbnRTZXNzaW9uRXZlbnQuU2Vzc2lvbkNsb3NlZEgAGm8KEUFn",
+            "ZW50U3RhdGVDaGFuZ2VkEiwKCW9sZF9zdGF0ZRgBIAEoDjIZLmxpdmVraXQu",
+            "YWdlbnQuQWdlbnRTdGF0ZRIsCgluZXdfc3RhdGUYAiABKA4yGS5saXZla2l0",
+            "LmFnZW50LkFnZW50U3RhdGUabAoQVXNlclN0YXRlQ2hhbmdlZBIrCglvbGRf",
+            "c3RhdGUYASABKA4yGC5saXZla2l0LmFnZW50LlVzZXJTdGF0ZRIrCgluZXdf",
+            "c3RhdGUYAiABKA4yGC5saXZla2l0LmFnZW50LlVzZXJTdGF0ZRpKChVDb252",
+            "ZXJzYXRpb25JdGVtQWRkZWQSMQoEaXRlbRgBIAEoCzIjLmxpdmVraXQuYWdl",
+            "bnQuQ2hhdENvbnRleHQuQ2hhdEl0ZW0aYAoUVXNlcklucHV0VHJhbnNjcmli",
+            "ZWQSEgoKdHJhbnNjcmlwdBgBIAEoCRIQCghpc19maW5hbBgCIAEoCBIVCghs",
+            "YW5ndWFnZRgDIAEoCUgAiAEBQgsKCV9sYW5ndWFnZRpLChRGdW5jdGlvblRv",
+            "b2xzU3RhcnRlZBIzCg5mdW5jdGlvbl9jYWxscxgBIAMoCzIbLmxpdmVraXQu",
+            "YWdlbnQuRnVuY3Rpb25DYWxsGo4BChVGdW5jdGlvblRvb2xzRXhlY3V0ZWQS",
+            "MwoOZnVuY3Rpb25fY2FsbHMYASADKAsyGy5saXZla2l0LmFnZW50LkZ1bmN0",
+            "aW9uQ2FsbBJAChVmdW5jdGlvbl9jYWxsX291dHB1dHMYAiADKAsyIS5saXZl",
+            "a2l0LmFnZW50LkZ1bmN0aW9uQ2FsbE91dHB1dBoYCgVFcnJvchIPCgdtZXNz",
+            "YWdlGAEgASgJGsoBChFPdmVybGFwcGluZ1NwZWVjaBIXCg9pc19pbnRlcnJ1",
+            "cHRpb24YASABKAgSOwoSb3ZlcmxhcF9zdGFydGVkX2F0GAIgASgLMhouZ29v",
+            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcEgAiAEBEhcKD2RldGVjdGlvbl9kZWxh",
+            "eRgDIAEoARIvCgtkZXRlY3RlZF9hdBgEIAEoCzIaLmdvb2dsZS5wcm90b2J1",
+            "Zi5UaW1lc3RhbXBCFQoTX292ZXJsYXBfc3RhcnRlZF9hdBqyAgoNQW1kUHJl",
+            "ZGljdGlvbhIyCg9zcGVlY2hfZHVyYXRpb24YASABKAsyGS5nb29nbGUucHJv",
+            "dG9idWYuRHVyYXRpb24SLAoIY2F0ZWdvcnkYAiABKA4yGi5saXZla2l0LmFn",
+            "ZW50LkFtZENhdGVnb3J5Eg4KBnJlYXNvbhgDIAEoCRISCgp0cmFuc2NyaXB0",
+            "GAQgASgJEigKBWRlbGF5GAUgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0",
+            "aW9uEg8KB3R1cm5faWQYBiABKA0SKQoFc3RhZ2UYByABKA4yGi5saXZla2l0",
+            "LmFnZW50LkFtZENhdGVnb3J5EjUKEmluZmVyZW5jZV9kdXJhdGlvbhgIIAEo",
+            "CzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhqyAQoMQW1kQ29tcGxldGVk",
+            "EiwKCGNhdGVnb3J5GAEgASgOMhoubGl2ZWtpdC5hZ2VudC5BbWRDYXRlZ29y",
+            "eRIOCgZyZWFzb24YAiABKAkSIAoYdm9pY2VtYWlsX21lc3NhZ2VfcGxheWVk",
+            "GAMgASgIEkIKCnByZWRpY3Rpb24YBCABKAsyLi5saXZla2l0LmFnZW50LkFn",
+            "ZW50U2Vzc2lvbkV2ZW50LkFtZFByZWRpY3Rpb24amAEKDUVvdFByZWRpY3Rp",
+            "b24SEwoLcHJvYmFiaWxpdHkYASABKAISEQoJdGhyZXNob2xkGAIgASgCEjUK",
+            "EmluZmVyZW5jZV9kdXJhdGlvbhgDIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5E",
+            "dXJhdGlvbhIoCgVkZWxheRgEIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJh",
+            "dGlvbhpGChNTZXNzaW9uVXNhZ2VVcGRhdGVkEi8KBXVzYWdlGAEgASgLMiAu",
+            "bGl2ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25Vc2FnZRqTBgoUVG9vbEV4ZWN1",
+            "dGlvblVwZGF0ZWQSUAoHc3RhcnRlZBgBIAEoCzI9LmxpdmVraXQuYWdlbnQu",
+            "QWdlbnRTZXNzaW9uRXZlbnQuVG9vbEV4ZWN1dGlvblVwZGF0ZWQuU3RhcnRl",
+            "ZEgAElkKDGNhbGxfdXBkYXRlZBgCIAEoCzJBLmxpdmVraXQuYWdlbnQuQWdl",
+            "bnRTZXNzaW9uRXZlbnQuVG9vbEV4ZWN1dGlvblVwZGF0ZWQuQ2FsbFVwZGF0",
+            "ZWRIABJbCg1yZXBseV91cGRhdGVkGAMgASgLMkIubGl2ZWtpdC5hZ2VudC5B",
+            "Z2VudFNlc3Npb25FdmVudC5Ub29sRXhlY3V0aW9uVXBkYXRlZC5SZXBseVVw",
+            "ZGF0ZWRIABJMCgVlbmRlZBgEIAEoCzI7LmxpdmVraXQuYWdlbnQuQWdlbnRT",
+            "ZXNzaW9uRXZlbnQuVG9vbEV4ZWN1dGlvblVwZGF0ZWQuRW5kZWRIABo9CgdT",
+            "dGFydGVkEjIKDWZ1bmN0aW9uX2NhbGwYASABKAsyGy5saXZla2l0LmFnZW50",
+            "LkZ1bmN0aW9uQ2FsbBpNCgtDYWxsVXBkYXRlZBIRCgJpZBgBIAEoCUIFulAC",
+            "SUQSGgoHY2FsbF9pZBgCIAEoCUIJulAGY2FsbElEEg8KB21lc3NhZ2UYAyAB",
+            "KAkahwEKBUVuZGVkEhEKAmlkGAEgASgJQgW6UAJJRBIaCgdjYWxsX2lkGAIg",
+            "ASgJQgm6UAZjYWxsSUQSFAoHbWVzc2FnZRgDIAEoCUgAiAEBEi0KBnN0YXR1",
+            "cxgEIAEoDjIdLmxpdmVraXQuYWdlbnQuVG9vbENhbGxTdGF0dXNCCgoIX21l",
+            "c3NhZ2UagAEKDFJlcGx5VXBkYXRlZBIgCgp1cGRhdGVfaWRzGAEgAygJQgy6",
+            "UAl1cGRhdGVJRHMSLgoGc3RhdHVzGAIgASgOMh4ubGl2ZWtpdC5hZ2VudC5U",
+            "b29sUmVwbHlTdGF0dXMSHgoJc3BlZWNoX2lkGAMgASgJQgu6UAhzcGVlY2hJ",
+            "REIICgZ1cGRhdGUaWQoNU2Vzc2lvbkNsb3NlZBIqCgZyZWFzb24YASABKA4y",
+            "Gi5saXZla2l0LmFnZW50LkNsb3NlUmVhc29uEhIKBWVycm9yGAIgASgJSACI",
+            "AQFCCAoGX2Vycm9yGikKFkFnZW50RmFsc2VJbnRlcnJ1cHRpb24SDwoHcmVz",
+            "dW1lZBgBIAEoCEIHCgVldmVudCL2CgoOU2Vzc2lvblJlcXVlc3QSEgoKcmVx",
+            "dWVzdF9pZBgBIAEoCRIyCgRwaW5nGAIgASgLMiIubGl2ZWtpdC5hZ2VudC5T",
+            "ZXNzaW9uUmVxdWVzdC5QaW5nSAASSAoQZ2V0X2NoYXRfaGlzdG9yeRgEIAEo",
+            "CzIsLmxpdmVraXQuYWdlbnQuU2Vzc2lvblJlcXVlc3QuR2V0Q2hhdEhpc3Rv",
+            "cnlIABI7CglydW5faW5wdXQYBSABKAsyJi5saXZla2l0LmFnZW50LlNlc3Np",
+            "b25SZXF1ZXN0LlJ1bklucHV0SAASRAoOZ2V0X2FnZW50X2luZm8YBiABKAsy",
+            "Ki5saXZla2l0LmFnZW50LlNlc3Npb25SZXF1ZXN0LkdldEFnZW50SW5mb0gA",
+            "EkoKEWdldF9zZXNzaW9uX3N0YXRlGAcgASgLMi0ubGl2ZWtpdC5hZ2VudC5T",
+            "ZXNzaW9uUmVxdWVzdC5HZXRTZXNzaW9uU3RhdGVIABJCCg1nZXRfcnRjX3N0",
+            "YXRzGAggASgLMikubGl2ZWtpdC5hZ2VudC5TZXNzaW9uUmVxdWVzdC5HZXRS",
+            "VENTdGF0c0gAEkoKEWdldF9zZXNzaW9uX3VzYWdlGAkgASgLMi0ubGl2ZWtp",
+            "dC5hZ2VudC5TZXNzaW9uUmVxdWVzdC5HZXRTZXNzaW9uVXNhZ2VIABJMChJn",
+            "ZXRfZnJhbWV3b3JrX2luZm8YCiABKAsyLi5saXZla2l0LmFnZW50LlNlc3Np",
+            "b25SZXF1ZXN0LkdldEZyYW1ld29ya0luZm9IABI7Cgl1cGRhdGVfaW8YCyAB",
+            "KAsyJi5saXZla2l0LmFnZW50LlNlc3Npb25SZXF1ZXN0LlVwZGF0ZUlPSAAS",
+            "TwoTZmluYWxpemVfc2ltdWxhdGlvbhgMIAEoCzIwLmxpdmVraXQuYWdlbnQu",
+            "U2Vzc2lvblJlcXVlc3QuRmluYWxpemVTaW11bGF0aW9uSAAaBgoEUGluZxoQ",
+            "Cg5HZXRDaGF0SGlzdG9yeRoYCghSdW5JbnB1dBIMCgR0ZXh0GAEgASgJGg4K",
+            "DEdldEFnZW50SW5mbxoRCg9HZXRTZXNzaW9uU3RhdGUaDQoLR2V0UlRDU3Rh",
+            "dHMaEQoPR2V0U2Vzc2lvblVzYWdlGhIKEEdldEZyYW1ld29ya0luZm8arwMK",
+            "CFVwZGF0ZUlPEkAKBWlucHV0GAEgASgLMiwubGl2ZWtpdC5hZ2VudC5TZXNz",
+            "aW9uUmVxdWVzdC5VcGRhdGVJTy5JbnB1dEgAiAEBEkIKBm91dHB1dBgCIAEo",
+            "CzItLmxpdmVraXQuYWdlbnQuU2Vzc2lvblJlcXVlc3QuVXBkYXRlSU8uT3V0",
+            "cHV0SAGIAQEaYwoFSW5wdXQSGgoNYXVkaW9fZW5hYmxlZBgBIAEoCEgAiAEB",
+            "EhoKDXZpZGVvX2VuYWJsZWQYAiABKAhIAYgBAUIQCg5fYXVkaW9fZW5hYmxl",
+            "ZEIQCg5fdmlkZW9fZW5hYmxlZBqiAQoGT3V0cHV0EhoKDWF1ZGlvX2VuYWJs",
+            "ZWQYASABKAhIAIgBARIaCg12aWRlb19lbmFibGVkGAIgASgISAGIAQESIgoV",
+            "dHJhbnNjcmlwdGlvbl9lbmFibGVkGAMgASgISAKIAQFCEAoOX2F1ZGlvX2Vu",
+            "YWJsZWRCEAoOX3ZpZGVvX2VuYWJsZWRCGAoWX3RyYW5zY3JpcHRpb25fZW5h",
+            "YmxlZEIICgZfaW5wdXRCCQoHX291dHB1dBpNChJGaW5hbGl6ZVNpbXVsYXRp",
+            "b24SGwoTcHJvdmlzaW9uYWxfc3VjY2VzcxgBIAEoCBIaChJwcm92aXNpb25h",
+            "bF9yZWFzb24YAiABKAlCCQoHcmVxdWVzdCLTDwoPU2Vzc2lvblJlc3BvbnNl",
+            "EhIKCnJlcXVlc3RfaWQYASABKAkSEgoFZXJyb3IYAiABKAlIAYgBARIzCgRw",
+            "b25nGAMgASgLMiMubGl2ZWtpdC5hZ2VudC5TZXNzaW9uUmVzcG9uc2UuUG9u",
+            "Z0gAElEKEGdldF9jaGF0X2hpc3RvcnkYBSABKAsyNS5saXZla2l0LmFnZW50",
+            "LlNlc3Npb25SZXNwb25zZS5HZXRDaGF0SGlzdG9yeVJlc3BvbnNlSAASRAoJ",
+            "cnVuX2lucHV0GAYgASgLMi8ubGl2ZWtpdC5hZ2VudC5TZXNzaW9uUmVzcG9u",
+            "c2UuUnVuSW5wdXRSZXNwb25zZUgAEk0KDmdldF9hZ2VudF9pbmZvGAcgASgL",
+            "MjMubGl2ZWtpdC5hZ2VudC5TZXNzaW9uUmVzcG9uc2UuR2V0QWdlbnRJbmZv",
+            "UmVzcG9uc2VIABJTChFnZXRfc2Vzc2lvbl9zdGF0ZRgIIAEoCzI2LmxpdmVr",
+            "aXQuYWdlbnQuU2Vzc2lvblJlc3BvbnNlLkdldFNlc3Npb25TdGF0ZVJlc3Bv",
+            "bnNlSAASSwoNZ2V0X3J0Y19zdGF0cxgJIAEoCzIyLmxpdmVraXQuYWdlbnQu",
+            "U2Vzc2lvblJlc3BvbnNlLkdldFJUQ1N0YXRzUmVzcG9uc2VIABJTChFnZXRf",
+            "c2Vzc2lvbl91c2FnZRgKIAEoCzI2LmxpdmVraXQuYWdlbnQuU2Vzc2lvblJl",
+            "c3BvbnNlLkdldFNlc3Npb25Vc2FnZVJlc3BvbnNlSAASVQoSZ2V0X2ZyYW1l",
+            "d29ya19pbmZvGAsgASgLMjcubGl2ZWtpdC5hZ2VudC5TZXNzaW9uUmVzcG9u",
+            "c2UuR2V0RnJhbWV3b3JrSW5mb1Jlc3BvbnNlSAASRAoJdXBkYXRlX2lvGAwg",
+            "ASgLMi8ubGl2ZWtpdC5hZ2VudC5TZXNzaW9uUmVzcG9uc2UuVXBkYXRlSU9S",
+            "ZXNwb25zZUgAElgKE2ZpbmFsaXplX3NpbXVsYXRpb24YDSABKAsyOS5saXZl",
+            "a2l0LmFnZW50LlNlc3Npb25SZXNwb25zZS5GaW5hbGl6ZVNpbXVsYXRpb25S",
+            "ZXNwb25zZUgAGgYKBFBvbmcaTAoWR2V0Q2hhdEhpc3RvcnlSZXNwb25zZRIy",
+            "CgVpdGVtcxgBIAMoCzIjLmxpdmVraXQuYWdlbnQuQ2hhdENvbnRleHQuQ2hh",
+            "dEl0ZW0alAEKFEdldEFnZW50SW5mb1Jlc3BvbnNlEgoKAmlkGAEgASgJEhkK",
+            "DGluc3RydWN0aW9ucxgCIAEoCUgAiAEBEg0KBXRvb2xzGAMgAygJEjUKCGNo",
+            "YXRfY3R4GAQgAygLMiMubGl2ZWtpdC5hZ2VudC5DaGF0Q29udGV4dC5DaGF0",
+            "SXRlbUIPCg1faW5zdHJ1Y3Rpb25zGkYKEFJ1bklucHV0UmVzcG9uc2USMgoF",
+            "aXRlbXMYASADKAsyIy5saXZla2l0LmFnZW50LkNoYXRDb250ZXh0LkNoYXRJ",
+            "dGVtGr8CChdHZXRTZXNzaW9uU3RhdGVSZXNwb25zZRIuCgthZ2VudF9zdGF0",
+            "ZRgBIAEoDjIZLmxpdmVraXQuYWdlbnQuQWdlbnRTdGF0ZRIsCgp1c2VyX3N0",
+            "YXRlGAIgASgOMhgubGl2ZWtpdC5hZ2VudC5Vc2VyU3RhdGUSEAoIYWdlbnRf",
+            "aWQYAyABKAkSVAoHb3B0aW9ucxgEIAMoCzJDLmxpdmVraXQuYWdlbnQuU2Vz",
+            "c2lvblJlc3BvbnNlLkdldFNlc3Npb25TdGF0ZVJlc3BvbnNlLk9wdGlvbnNF",
+            "bnRyeRIuCgpjcmVhdGVkX2F0GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRp",
+            "bWVzdGFtcBouCgxPcHRpb25zRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVl",
+            "GAIgASgJOgI4ARp6ChNHZXRSVENTdGF0c1Jlc3BvbnNlEjAKD3B1Ymxpc2hl",
+            "cl9zdGF0cxgBIAMoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3QSMQoQc3Vi",
+            "c2NyaWJlcl9zdGF0cxgCIAMoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3Qa",
+            "egoXR2V0U2Vzc2lvblVzYWdlUmVzcG9uc2USLwoFdXNhZ2UYASABKAsyIC5s",
+            "aXZla2l0LmFnZW50LkFnZW50U2Vzc2lvblVzYWdlEi4KCmNyZWF0ZWRfYXQY",
+            "AiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wGjwKGEdldEZyYW1l",
+            "d29ya0luZm9SZXNwb25zZRILCgNzZGsYASABKAkSEwoLc2RrX3ZlcnNpb24Y",
+            "AiABKAkaEgoQVXBkYXRlSU9SZXNwb25zZRq1AQoaRmluYWxpemVTaW11bGF0",
+            "aW9uUmVzcG9uc2USYQoMdXNlcl92ZXJkaWN0GAEgASgLMksubGl2ZWtpdC5h",
+            "Z2VudC5TZXNzaW9uUmVzcG9uc2UuRmluYWxpemVTaW11bGF0aW9uUmVzcG9u",
+            "c2UuU2ltdWxhdGlvblZlcmRpY3QaNAoRU2ltdWxhdGlvblZlcmRpY3QSDwoH",
+            "c3VjY2VzcxgBIAEoCBIOCgZyZWFzb24YAiABKAlCCgoIcmVzcG9uc2VCCAoG",
+            "X2Vycm9yIroGChNBZ2VudFNlc3Npb25NZXNzYWdlEk4KC2F1ZGlvX2lucHV0",
+            "GAEgASgLMjcubGl2ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25NZXNzYWdlLkNv",
+            "bnNvbGVJTy5BdWRpb0ZyYW1lSAASTwoMYXVkaW9fb3V0cHV0GAIgASgLMjcu",
+            "bGl2ZWtpdC5hZ2VudC5BZ2VudFNlc3Npb25NZXNzYWdlLkNvbnNvbGVJTy5B",
+            "dWRpb0ZyYW1lSAASMQoFZXZlbnQYAyABKAsyIC5saXZla2l0LmFnZW50LkFn",
+            "ZW50U2Vzc2lvbkV2ZW50SAASMAoHcmVxdWVzdBgEIAEoCzIdLmxpdmVraXQu",
+            "YWdlbnQuU2Vzc2lvblJlcXVlc3RIABIyCghyZXNwb25zZRgFIAEoCzIeLmxp",
+            "dmVraXQuYWdlbnQuU2Vzc2lvblJlc3BvbnNlSAASXwoUYXVkaW9fcGxheWJh",
+            "Y2tfZmx1c2gYBiABKAsyPy5saXZla2l0LmFnZW50LkFnZW50U2Vzc2lvbk1l",
+            "c3NhZ2UuQ29uc29sZUlPLkF1ZGlvUGxheWJhY2tGbHVzaEgAEl8KFGF1ZGlv",
+            "X3BsYXliYWNrX2NsZWFyGAcgASgLMj8ubGl2ZWtpdC5hZ2VudC5BZ2VudFNl",
+            "c3Npb25NZXNzYWdlLkNvbnNvbGVJTy5BdWRpb1BsYXliYWNrQ2xlYXJIABJl",
+            "ChdhdWRpb19wbGF5YmFja19maW5pc2hlZBgIIAEoCzJCLmxpdmVraXQuYWdl",
+            "bnQuQWdlbnRTZXNzaW9uTWVzc2FnZS5Db25zb2xlSU8uQXVkaW9QbGF5YmFj",
+            "a0ZpbmlzaGVkSAAatAEKCUNvbnNvbGVJTxpiCgpBdWRpb0ZyYW1lEgwKBGRh",
+            "dGEYASABKAwSEwoLc2FtcGxlX3JhdGUYAiABKA0SFAoMbnVtX2NoYW5uZWxz",
+            "GAMgASgNEhsKE3NhbXBsZXNfcGVyX2NoYW5uZWwYBCABKA0aFAoSQXVkaW9Q",
+            "bGF5YmFja0ZsdXNoGhQKEkF1ZGlvUGxheWJhY2tDbGVhchoXChVBdWRpb1Bs",
+            "YXliYWNrRmluaXNoZWRCCQoHbWVzc2FnZSo+CghDaGF0Um9sZRINCglERVZF",
+            "TE9QRVIQABIKCgZTWVNURU0QARIICgRVU0VSEAISDQoJQVNTSVNUQU5UEAMq",
+            "YgoKQWdlbnRTdGF0ZRITCg9BU19JTklUSUFMSVpJTkcQABILCgdBU19JRExF",
+            "EAESEAoMQVNfTElTVEVOSU5HEAISDwoLQVNfVEhJTktJTkcQAxIPCgtBU19T",
+            "UEVBS0lORxAEKjsKCVVzZXJTdGF0ZRIPCgtVU19TUEVBS0lORxAAEhAKDFVT",
+            "X0xJU1RFTklORxABEgsKB1VTX0FXQVkQAipNCg5Ub29sQ2FsbFN0YXR1cxIO",
+            "CgpUQ19SVU5OSU5HEAASCwoHVENfRE9ORRABEgwKCFRDX0VSUk9SEAISEAoM",
+            "VENfQ0FOQ0VMTEVEEAMqWQoPVG9vbFJlcGx5U3RhdHVzEhAKDFRSX1NDSEVE",
+            "VUxFRBAAEhAKDFRSX0NPTVBMRVRFRBABEhIKDlRSX0lOVEVSUlVQVEVEEAIS",
+            "DgoKVFJfU0tJUFBFRBADKooBCgtDbG9zZVJlYXNvbhIOCgpDUl9VTktOT1dO",
+            "EAASDAoIQ1JfRVJST1IQARITCg9DUl9KT0JfU0hVVERPV04QAhIfChtDUl9Q",
+            "QVJUSUNJUEFOVF9ESVNDT05ORUNURUQQAxIVChFDUl9VU0VSX0lOSVRJQVRF",
+            "RBAEEhAKDENSX0NPTVBMRVRFRBAFKq8BCgtBbWRDYXRlZ29yeRIPCgtBTURf",
+            "VU5LTk9XThAAEg0KCUFNRF9IVU1BThABEhMKD0FNRF9NQUNISU5FX0lWUhAC",
+            "EhIKDkFNRF9NQUNISU5FX1ZNEAMSGwoXQU1EX01BQ0hJTkVfVU5BVkFJTEFC",
+            "TEUQBBIRCg1BTURfVU5DRVJUQUlOEAUSGQoVQU1EX01BQ0hJTkVfU0NSRUVO",
+            "SU5HEAYSDAoIQU1EX1dBSVQQB0IrWilnaXRodWIuY29tL2xpdmVraXQvcHJv",
+            "dG9jb2wvbGl2ZWtpdC9hZ2VudGIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.StructReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::LiveKit.Proto.OptionsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Livekit.Agent.ChatRole), typeof(global::Livekit.Agent.AgentState), typeof(global::Livekit.Agent.UserState), typeof(global::Livekit.Agent.ToolCallStatus), typeof(global::Livekit.Agent.ToolReplyStatus), typeof(global::Livekit.Agent.CloseReason), typeof(global::Livekit.Agent.AmdCategory), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -311,7 +324,7 @@ namespace Livekit.Agent {
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.ModelUsage), global::Livekit.Agent.ModelUsage.Parser, new[]{ "Llm", "Tts", "Stt", "Interruption", "Eot" }, new[]{ "Usage" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionUsage), global::Livekit.Agent.AgentSessionUsage.Parser, new[]{ "ModelUsage" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.DebugMessage), global::Livekit.Agent.DebugMessage.Parser, new[]{ "Payload" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent), global::Livekit.Agent.AgentSessionEvent.Parser, new[]{ "CreatedAt", "AgentStateChanged", "UserStateChanged", "ConversationItemAdded", "UserInputTranscribed", "FunctionToolsExecuted", "Error", "OverlappingSpeech", "SessionUsageUpdated", "AmdPrediction", "EotPrediction", "FunctionToolsStarted", "DebugMessage", "ToolExecutionUpdated", "AgentFalseInterruption" }, new[]{ "Event" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.AgentStateChanged), global::Livekit.Agent.AgentSessionEvent.Types.AgentStateChanged.Parser, new[]{ "OldState", "NewState" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent), global::Livekit.Agent.AgentSessionEvent.Parser, new[]{ "CreatedAt", "AgentStateChanged", "UserStateChanged", "ConversationItemAdded", "UserInputTranscribed", "FunctionToolsExecuted", "Error", "OverlappingSpeech", "SessionUsageUpdated", "AmdPrediction", "EotPrediction", "FunctionToolsStarted", "DebugMessage", "ToolExecutionUpdated", "AgentFalseInterruption", "AmdCompleted", "SessionClosed" }, new[]{ "Event" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.AgentStateChanged), global::Livekit.Agent.AgentSessionEvent.Types.AgentStateChanged.Parser, new[]{ "OldState", "NewState" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.UserStateChanged), global::Livekit.Agent.AgentSessionEvent.Types.UserStateChanged.Parser, new[]{ "OldState", "NewState" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.ConversationItemAdded), global::Livekit.Agent.AgentSessionEvent.Types.ConversationItemAdded.Parser, new[]{ "Item" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.UserInputTranscribed), global::Livekit.Agent.AgentSessionEvent.Types.UserInputTranscribed.Parser, new[]{ "Transcript", "IsFinal", "Language" }, new[]{ "Language" }, null, null, null),
@@ -319,13 +332,15 @@ namespace Livekit.Agent {
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.FunctionToolsExecuted), global::Livekit.Agent.AgentSessionEvent.Types.FunctionToolsExecuted.Parser, new[]{ "FunctionCalls", "FunctionCallOutputs" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.Error), global::Livekit.Agent.AgentSessionEvent.Types.Error.Parser, new[]{ "Message" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.OverlappingSpeech), global::Livekit.Agent.AgentSessionEvent.Types.OverlappingSpeech.Parser, new[]{ "IsInterruption", "OverlapStartedAt", "DetectionDelay", "DetectedAt" }, new[]{ "OverlapStartedAt" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction), global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction.Parser, new[]{ "SpeechDuration", "Category", "Reason", "Transcript", "Delay" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction), global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction.Parser, new[]{ "SpeechDuration", "Category", "Reason", "Transcript", "Delay", "TurnId", "Stage", "InferenceDuration" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted), global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted.Parser, new[]{ "Category", "Reason", "VoicemailMessagePlayed", "Prediction" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.EotPrediction), global::Livekit.Agent.AgentSessionEvent.Types.EotPrediction.Parser, new[]{ "Probability", "Threshold", "InferenceDuration", "Delay" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.SessionUsageUpdated), global::Livekit.Agent.AgentSessionEvent.Types.SessionUsageUpdated.Parser, new[]{ "Usage" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated), global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Parser, new[]{ "Started", "CallUpdated", "ReplyUpdated", "Ended" }, new[]{ "Update" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Types.Started), global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Types.Started.Parser, new[]{ "FunctionCall" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Types.CallUpdated), global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Types.CallUpdated.Parser, new[]{ "Id", "CallId", "Message" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Types.Ended), global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Types.Ended.Parser, new[]{ "Id", "CallId", "Message", "Status" }, new[]{ "Message" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Types.ReplyUpdated), global::Livekit.Agent.AgentSessionEvent.Types.ToolExecutionUpdated.Types.ReplyUpdated.Parser, new[]{ "UpdateIds", "Status", "SpeechId" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed), global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed.Parser, new[]{ "Reason", "Error" }, new[]{ "Error" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentSessionEvent.Types.AgentFalseInterruption), global::Livekit.Agent.AgentSessionEvent.Types.AgentFalseInterruption.Parser, new[]{ "Resumed" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.SessionRequest), global::Livekit.Agent.SessionRequest.Parser, new[]{ "RequestId", "Ping", "GetChatHistory", "RunInput", "GetAgentInfo", "GetSessionState", "GetRtcStats", "GetSessionUsage", "GetFrameworkInfo", "UpdateIo", "FinalizeSimulation" }, new[]{ "Request" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.SessionRequest.Types.Ping), global::Livekit.Agent.SessionRequest.Types.Ping.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.SessionRequest.Types.GetChatHistory), global::Livekit.Agent.SessionRequest.Types.GetChatHistory.Parser, null, null, null, null, null),
@@ -416,6 +431,11 @@ namespace Livekit.Agent {
     [pbr::OriginalName("AMD_MACHINE_VM")] AmdMachineVm = 3,
     [pbr::OriginalName("AMD_MACHINE_UNAVAILABLE")] AmdMachineUnavailable = 4,
     [pbr::OriginalName("AMD_UNCERTAIN")] AmdUncertain = 5,
+    [pbr::OriginalName("AMD_MACHINE_SCREENING")] AmdMachineScreening = 6,
+    /// <summary>
+    /// A prediction only: the turn's reply is held, and the stage does not change.
+    /// </summary>
+    [pbr::OriginalName("AMD_WAIT")] AmdWait = 7,
   }
 
   #endregion
@@ -2382,14 +2402,14 @@ namespace Livekit.Agent {
     }
 
     /// <summary>Field number for the "extra" field.</summary>
-    public const int ExtraFieldNumber = 6;
+    public const int ExtraFieldNumber = 7;
     private static readonly pbc::MapField<string, string>.Codec _map_extra_codec
-        = new pbc::MapField<string, string>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForString(18, ""), 50);
+        = new pbc::MapField<string, string>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForString(18, ""), 58);
     private readonly pbc::MapField<string, string> extra_ = new pbc::MapField<string, string>();
     /// <summary>
-    /// Framework metadata recorded on the call, kept with the history. A delegating call records
-    /// where the request went: lk.delegation.task_id, lk.delegation.endpoint,
-    /// lk.delegation.transport and lk.delegation.profile.
+    /// Framework and provider metadata, including approval identities and resumable
+    /// tool/delegation state. Each value is JSON text, including quoted strings.
+    /// Readers may treat a value that is not valid JSON as a legacy plain string.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2600,7 +2620,7 @@ namespace Livekit.Agent {
             input.ReadMessage(CreatedAt);
             break;
           }
-          case 50: {
+          case 58: {
             extra_.AddEntriesFrom(input, _map_extra_codec);
             break;
           }
@@ -2646,7 +2666,7 @@ namespace Livekit.Agent {
             input.ReadMessage(CreatedAt);
             break;
           }
-          case 50: {
+          case 58: {
             extra_.AddEntriesFrom(ref input, _map_extra_codec);
             break;
           }
@@ -7258,6 +7278,12 @@ namespace Livekit.Agent {
         case EventOneofCase.AgentFalseInterruption:
           AgentFalseInterruption = other.AgentFalseInterruption.Clone();
           break;
+        case EventOneofCase.AmdCompleted:
+          AmdCompleted = other.AmdCompleted.Clone();
+          break;
+        case EventOneofCase.SessionClosed:
+          SessionClosed = other.SessionClosed.Clone();
+          break;
       }
 
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -7449,6 +7475,30 @@ namespace Livekit.Agent {
       }
     }
 
+    /// <summary>Field number for the "amd_completed" field.</summary>
+    public const int AmdCompletedFieldNumber = 24;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted AmdCompleted {
+      get { return eventCase_ == EventOneofCase.AmdCompleted ? (global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted) event_ : null; }
+      set {
+        event_ = value;
+        eventCase_ = value == null ? EventOneofCase.None : EventOneofCase.AmdCompleted;
+      }
+    }
+
+    /// <summary>Field number for the "session_closed" field.</summary>
+    public const int SessionClosedFieldNumber = 25;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed SessionClosed {
+      get { return eventCase_ == EventOneofCase.SessionClosed ? (global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed) event_ : null; }
+      set {
+        event_ = value;
+        eventCase_ = value == null ? EventOneofCase.None : EventOneofCase.SessionClosed;
+      }
+    }
+
     private object event_;
     /// <summary>Enum of possible cases for the "event" oneof.</summary>
     public enum EventOneofCase {
@@ -7467,6 +7517,8 @@ namespace Livekit.Agent {
       DebugMessage = 21,
       ToolExecutionUpdated = 22,
       AgentFalseInterruption = 23,
+      AmdCompleted = 24,
+      SessionClosed = 25,
     }
     private EventOneofCase eventCase_ = EventOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7512,6 +7564,8 @@ namespace Livekit.Agent {
       if (!object.Equals(DebugMessage, other.DebugMessage)) return false;
       if (!object.Equals(ToolExecutionUpdated, other.ToolExecutionUpdated)) return false;
       if (!object.Equals(AgentFalseInterruption, other.AgentFalseInterruption)) return false;
+      if (!object.Equals(AmdCompleted, other.AmdCompleted)) return false;
+      if (!object.Equals(SessionClosed, other.SessionClosed)) return false;
       if (EventCase != other.EventCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -7535,6 +7589,8 @@ namespace Livekit.Agent {
       if (eventCase_ == EventOneofCase.DebugMessage) hash ^= DebugMessage.GetHashCode();
       if (eventCase_ == EventOneofCase.ToolExecutionUpdated) hash ^= ToolExecutionUpdated.GetHashCode();
       if (eventCase_ == EventOneofCase.AgentFalseInterruption) hash ^= AgentFalseInterruption.GetHashCode();
+      if (eventCase_ == EventOneofCase.AmdCompleted) hash ^= AmdCompleted.GetHashCode();
+      if (eventCase_ == EventOneofCase.SessionClosed) hash ^= SessionClosed.GetHashCode();
       hash ^= (int) eventCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -7614,6 +7670,14 @@ namespace Livekit.Agent {
         output.WriteRawTag(186, 1);
         output.WriteMessage(AgentFalseInterruption);
       }
+      if (eventCase_ == EventOneofCase.AmdCompleted) {
+        output.WriteRawTag(194, 1);
+        output.WriteMessage(AmdCompleted);
+      }
+      if (eventCase_ == EventOneofCase.SessionClosed) {
+        output.WriteRawTag(202, 1);
+        output.WriteMessage(SessionClosed);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -7684,6 +7748,14 @@ namespace Livekit.Agent {
         output.WriteRawTag(186, 1);
         output.WriteMessage(AgentFalseInterruption);
       }
+      if (eventCase_ == EventOneofCase.AmdCompleted) {
+        output.WriteRawTag(194, 1);
+        output.WriteMessage(AmdCompleted);
+      }
+      if (eventCase_ == EventOneofCase.SessionClosed) {
+        output.WriteRawTag(202, 1);
+        output.WriteMessage(SessionClosed);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -7738,6 +7810,12 @@ namespace Livekit.Agent {
       }
       if (eventCase_ == EventOneofCase.AgentFalseInterruption) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(AgentFalseInterruption);
+      }
+      if (eventCase_ == EventOneofCase.AmdCompleted) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(AmdCompleted);
+      }
+      if (eventCase_ == EventOneofCase.SessionClosed) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(SessionClosed);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -7841,6 +7919,18 @@ namespace Livekit.Agent {
             AgentFalseInterruption = new global::Livekit.Agent.AgentSessionEvent.Types.AgentFalseInterruption();
           }
           AgentFalseInterruption.MergeFrom(other.AgentFalseInterruption);
+          break;
+        case EventOneofCase.AmdCompleted:
+          if (AmdCompleted == null) {
+            AmdCompleted = new global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted();
+          }
+          AmdCompleted.MergeFrom(other.AmdCompleted);
+          break;
+        case EventOneofCase.SessionClosed:
+          if (SessionClosed == null) {
+            SessionClosed = new global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed();
+          }
+          SessionClosed.MergeFrom(other.SessionClosed);
           break;
       }
 
@@ -7996,6 +8086,24 @@ namespace Livekit.Agent {
             AgentFalseInterruption = subBuilder;
             break;
           }
+          case 194: {
+            global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted subBuilder = new global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted();
+            if (eventCase_ == EventOneofCase.AmdCompleted) {
+              subBuilder.MergeFrom(AmdCompleted);
+            }
+            input.ReadMessage(subBuilder);
+            AmdCompleted = subBuilder;
+            break;
+          }
+          case 202: {
+            global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed subBuilder = new global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed();
+            if (eventCase_ == EventOneofCase.SessionClosed) {
+              subBuilder.MergeFrom(SessionClosed);
+            }
+            input.ReadMessage(subBuilder);
+            SessionClosed = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -8146,6 +8254,24 @@ namespace Livekit.Agent {
             }
             input.ReadMessage(subBuilder);
             AgentFalseInterruption = subBuilder;
+            break;
+          }
+          case 194: {
+            global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted subBuilder = new global::Livekit.Agent.AgentSessionEvent.Types.AmdCompleted();
+            if (eventCase_ == EventOneofCase.AmdCompleted) {
+              subBuilder.MergeFrom(AmdCompleted);
+            }
+            input.ReadMessage(subBuilder);
+            AmdCompleted = subBuilder;
+            break;
+          }
+          case 202: {
+            global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed subBuilder = new global::Livekit.Agent.AgentSessionEvent.Types.SessionClosed();
+            if (eventCase_ == EventOneofCase.SessionClosed) {
+              subBuilder.MergeFrom(SessionClosed);
+            }
+            input.ReadMessage(subBuilder);
+            SessionClosed = subBuilder;
             break;
           }
         }
@@ -10086,6 +10212,9 @@ namespace Livekit.Agent {
           reason_ = other.reason_;
           transcript_ = other.transcript_;
           delay_ = other.delay_ != null ? other.delay_.Clone() : null;
+          turnId_ = other.turnId_;
+          stage_ = other.stage_;
+          inferenceDuration_ = other.inferenceDuration_ != null ? other.inferenceDuration_.Clone() : null;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -10155,6 +10284,48 @@ namespace Livekit.Agent {
           }
         }
 
+        /// <summary>Field number for the "turn_id" field.</summary>
+        public const int TurnIdFieldNumber = 6;
+        private uint turnId_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public uint TurnId {
+          get { return turnId_; }
+          set {
+            turnId_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "stage" field.</summary>
+        public const int StageFieldNumber = 7;
+        private global::Livekit.Agent.AmdCategory stage_ = global::Livekit.Agent.AmdCategory.AmdUnknown;
+        /// <summary>
+        /// The stage after this prediction. Never AMD_WAIT.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Livekit.Agent.AmdCategory Stage {
+          get { return stage_; }
+          set {
+            stage_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "inference_duration" field.</summary>
+        public const int InferenceDurationFieldNumber = 8;
+        private global::Google.Protobuf.WellKnownTypes.Duration inferenceDuration_;
+        /// <summary>
+        /// Unset when the turn ran no inference.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Protobuf.WellKnownTypes.Duration InferenceDuration {
+          get { return inferenceDuration_; }
+          set {
+            inferenceDuration_ = value;
+          }
+        }
+
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -10175,6 +10346,9 @@ namespace Livekit.Agent {
           if (Reason != other.Reason) return false;
           if (Transcript != other.Transcript) return false;
           if (!object.Equals(Delay, other.Delay)) return false;
+          if (TurnId != other.TurnId) return false;
+          if (Stage != other.Stage) return false;
+          if (!object.Equals(InferenceDuration, other.InferenceDuration)) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -10187,6 +10361,9 @@ namespace Livekit.Agent {
           if (Reason.Length != 0) hash ^= Reason.GetHashCode();
           if (Transcript.Length != 0) hash ^= Transcript.GetHashCode();
           if (delay_ != null) hash ^= Delay.GetHashCode();
+          if (TurnId != 0) hash ^= TurnId.GetHashCode();
+          if (Stage != global::Livekit.Agent.AmdCategory.AmdUnknown) hash ^= Stage.GetHashCode();
+          if (inferenceDuration_ != null) hash ^= InferenceDuration.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -10225,6 +10402,18 @@ namespace Livekit.Agent {
             output.WriteRawTag(42);
             output.WriteMessage(Delay);
           }
+          if (TurnId != 0) {
+            output.WriteRawTag(48);
+            output.WriteUInt32(TurnId);
+          }
+          if (Stage != global::Livekit.Agent.AmdCategory.AmdUnknown) {
+            output.WriteRawTag(56);
+            output.WriteEnum((int) Stage);
+          }
+          if (inferenceDuration_ != null) {
+            output.WriteRawTag(66);
+            output.WriteMessage(InferenceDuration);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -10255,6 +10444,18 @@ namespace Livekit.Agent {
             output.WriteRawTag(42);
             output.WriteMessage(Delay);
           }
+          if (TurnId != 0) {
+            output.WriteRawTag(48);
+            output.WriteUInt32(TurnId);
+          }
+          if (Stage != global::Livekit.Agent.AmdCategory.AmdUnknown) {
+            output.WriteRawTag(56);
+            output.WriteEnum((int) Stage);
+          }
+          if (inferenceDuration_ != null) {
+            output.WriteRawTag(66);
+            output.WriteMessage(InferenceDuration);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -10279,6 +10480,15 @@ namespace Livekit.Agent {
           }
           if (delay_ != null) {
             size += 1 + pb::CodedOutputStream.ComputeMessageSize(Delay);
+          }
+          if (TurnId != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeUInt32Size(TurnId);
+          }
+          if (Stage != global::Livekit.Agent.AmdCategory.AmdUnknown) {
+            size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Stage);
+          }
+          if (inferenceDuration_ != null) {
+            size += 1 + pb::CodedOutputStream.ComputeMessageSize(InferenceDuration);
           }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
@@ -10312,6 +10522,18 @@ namespace Livekit.Agent {
               Delay = new global::Google.Protobuf.WellKnownTypes.Duration();
             }
             Delay.MergeFrom(other.Delay);
+          }
+          if (other.TurnId != 0) {
+            TurnId = other.TurnId;
+          }
+          if (other.Stage != global::Livekit.Agent.AmdCategory.AmdUnknown) {
+            Stage = other.Stage;
+          }
+          if (other.inferenceDuration_ != null) {
+            if (inferenceDuration_ == null) {
+              InferenceDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            InferenceDuration.MergeFrom(other.InferenceDuration);
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -10356,6 +10578,21 @@ namespace Livekit.Agent {
                   Delay = new global::Google.Protobuf.WellKnownTypes.Duration();
                 }
                 input.ReadMessage(Delay);
+                break;
+              }
+              case 48: {
+                TurnId = input.ReadUInt32();
+                break;
+              }
+              case 56: {
+                Stage = (global::Livekit.Agent.AmdCategory) input.ReadEnum();
+                break;
+              }
+              case 66: {
+                if (inferenceDuration_ == null) {
+                  InferenceDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+                }
+                input.ReadMessage(InferenceDuration);
                 break;
               }
             }
@@ -10403,6 +10640,345 @@ namespace Livekit.Agent {
                 input.ReadMessage(Delay);
                 break;
               }
+              case 48: {
+                TurnId = input.ReadUInt32();
+                break;
+              }
+              case 56: {
+                Stage = (global::Livekit.Agent.AmdCategory) input.ReadEnum();
+                break;
+              }
+              case 66: {
+                if (inferenceDuration_ == null) {
+                  InferenceDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+                }
+                input.ReadMessage(InferenceDuration);
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+      /// <summary>
+      /// Once per AMD run.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class AmdCompleted : pb::IMessage<AmdCompleted>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<AmdCompleted> _parser = new pb::MessageParser<AmdCompleted>(() => new AmdCompleted());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<AmdCompleted> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[9]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public AmdCompleted() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public AmdCompleted(AmdCompleted other) : this() {
+          category_ = other.category_;
+          reason_ = other.reason_;
+          voicemailMessagePlayed_ = other.voicemailMessagePlayed_;
+          prediction_ = other.prediction_ != null ? other.prediction_.Clone() : null;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public AmdCompleted Clone() {
+          return new AmdCompleted(this);
+        }
+
+        /// <summary>Field number for the "category" field.</summary>
+        public const int CategoryFieldNumber = 1;
+        private global::Livekit.Agent.AmdCategory category_ = global::Livekit.Agent.AmdCategory.AmdUnknown;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Livekit.Agent.AmdCategory Category {
+          get { return category_; }
+          set {
+            category_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "reason" field.</summary>
+        public const int ReasonFieldNumber = 2;
+        private string reason_ = "";
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string Reason {
+          get { return reason_; }
+          set {
+            reason_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        /// <summary>Field number for the "voicemail_message_played" field.</summary>
+        public const int VoicemailMessagePlayedFieldNumber = 3;
+        private bool voicemailMessagePlayed_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool VoicemailMessagePlayed {
+          get { return voicemailMessagePlayed_; }
+          set {
+            voicemailMessagePlayed_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "prediction" field.</summary>
+        public const int PredictionFieldNumber = 4;
+        private global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction prediction_;
+        /// <summary>
+        /// Unset when the run ended before any prediction.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction Prediction {
+          get { return prediction_; }
+          set {
+            prediction_ = value;
+          }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as AmdCompleted);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(AmdCompleted other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (Category != other.Category) return false;
+          if (Reason != other.Reason) return false;
+          if (VoicemailMessagePlayed != other.VoicemailMessagePlayed) return false;
+          if (!object.Equals(Prediction, other.Prediction)) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (Category != global::Livekit.Agent.AmdCategory.AmdUnknown) hash ^= Category.GetHashCode();
+          if (Reason.Length != 0) hash ^= Reason.GetHashCode();
+          if (VoicemailMessagePlayed != false) hash ^= VoicemailMessagePlayed.GetHashCode();
+          if (prediction_ != null) hash ^= Prediction.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (Category != global::Livekit.Agent.AmdCategory.AmdUnknown) {
+            output.WriteRawTag(8);
+            output.WriteEnum((int) Category);
+          }
+          if (Reason.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(Reason);
+          }
+          if (VoicemailMessagePlayed != false) {
+            output.WriteRawTag(24);
+            output.WriteBool(VoicemailMessagePlayed);
+          }
+          if (prediction_ != null) {
+            output.WriteRawTag(34);
+            output.WriteMessage(Prediction);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (Category != global::Livekit.Agent.AmdCategory.AmdUnknown) {
+            output.WriteRawTag(8);
+            output.WriteEnum((int) Category);
+          }
+          if (Reason.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(Reason);
+          }
+          if (VoicemailMessagePlayed != false) {
+            output.WriteRawTag(24);
+            output.WriteBool(VoicemailMessagePlayed);
+          }
+          if (prediction_ != null) {
+            output.WriteRawTag(34);
+            output.WriteMessage(Prediction);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (Category != global::Livekit.Agent.AmdCategory.AmdUnknown) {
+            size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Category);
+          }
+          if (Reason.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(Reason);
+          }
+          if (VoicemailMessagePlayed != false) {
+            size += 1 + 1;
+          }
+          if (prediction_ != null) {
+            size += 1 + pb::CodedOutputStream.ComputeMessageSize(Prediction);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(AmdCompleted other) {
+          if (other == null) {
+            return;
+          }
+          if (other.Category != global::Livekit.Agent.AmdCategory.AmdUnknown) {
+            Category = other.Category;
+          }
+          if (other.Reason.Length != 0) {
+            Reason = other.Reason;
+          }
+          if (other.VoicemailMessagePlayed != false) {
+            VoicemailMessagePlayed = other.VoicemailMessagePlayed;
+          }
+          if (other.prediction_ != null) {
+            if (prediction_ == null) {
+              Prediction = new global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction();
+            }
+            Prediction.MergeFrom(other.Prediction);
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 8: {
+                Category = (global::Livekit.Agent.AmdCategory) input.ReadEnum();
+                break;
+              }
+              case 18: {
+                Reason = input.ReadString();
+                break;
+              }
+              case 24: {
+                VoicemailMessagePlayed = input.ReadBool();
+                break;
+              }
+              case 34: {
+                if (prediction_ == null) {
+                  Prediction = new global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction();
+                }
+                input.ReadMessage(Prediction);
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 8: {
+                Category = (global::Livekit.Agent.AmdCategory) input.ReadEnum();
+                break;
+              }
+              case 18: {
+                Reason = input.ReadString();
+                break;
+              }
+              case 24: {
+                VoicemailMessagePlayed = input.ReadBool();
+                break;
+              }
+              case 34: {
+                if (prediction_ == null) {
+                  Prediction = new global::Livekit.Agent.AgentSessionEvent.Types.AmdPrediction();
+                }
+                input.ReadMessage(Prediction);
+                break;
+              }
             }
           }
         }
@@ -10425,7 +11001,7 @@ namespace Livekit.Agent {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[9]; }
+          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[10]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10752,7 +11328,7 @@ namespace Livekit.Agent {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[10]; }
+          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[11]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10964,7 +11540,7 @@ namespace Livekit.Agent {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[11]; }
+          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[12]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12444,6 +13020,260 @@ namespace Livekit.Agent {
 
       }
 
+      /// <summary>
+      /// The agent session closed: the call is over even if the agent is still in the room.
+      /// No further session events follow, and session requests are no longer answered;
+      /// finalize_simulation may still be.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class SessionClosed : pb::IMessage<SessionClosed>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<SessionClosed> _parser = new pb::MessageParser<SessionClosed>(() => new SessionClosed());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<SessionClosed> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[13]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public SessionClosed() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public SessionClosed(SessionClosed other) : this() {
+          reason_ = other.reason_;
+          error_ = other.error_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public SessionClosed Clone() {
+          return new SessionClosed(this);
+        }
+
+        /// <summary>Field number for the "reason" field.</summary>
+        public const int ReasonFieldNumber = 1;
+        private global::Livekit.Agent.CloseReason reason_ = global::Livekit.Agent.CloseReason.CrUnknown;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Livekit.Agent.CloseReason Reason {
+          get { return reason_; }
+          set {
+            reason_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "error" field.</summary>
+        public const int ErrorFieldNumber = 2;
+        private readonly static string ErrorDefaultValue = "";
+
+        private string error_;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string Error {
+          get { return error_ ?? ErrorDefaultValue; }
+          set {
+            error_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+        /// <summary>Gets whether the "error" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasError {
+          get { return error_ != null; }
+        }
+        /// <summary>Clears the value of the "error" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearError() {
+          error_ = null;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as SessionClosed);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(SessionClosed other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (Reason != other.Reason) return false;
+          if (Error != other.Error) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (Reason != global::Livekit.Agent.CloseReason.CrUnknown) hash ^= Reason.GetHashCode();
+          if (HasError) hash ^= Error.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (Reason != global::Livekit.Agent.CloseReason.CrUnknown) {
+            output.WriteRawTag(8);
+            output.WriteEnum((int) Reason);
+          }
+          if (HasError) {
+            output.WriteRawTag(18);
+            output.WriteString(Error);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (Reason != global::Livekit.Agent.CloseReason.CrUnknown) {
+            output.WriteRawTag(8);
+            output.WriteEnum((int) Reason);
+          }
+          if (HasError) {
+            output.WriteRawTag(18);
+            output.WriteString(Error);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (Reason != global::Livekit.Agent.CloseReason.CrUnknown) {
+            size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Reason);
+          }
+          if (HasError) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(Error);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(SessionClosed other) {
+          if (other == null) {
+            return;
+          }
+          if (other.Reason != global::Livekit.Agent.CloseReason.CrUnknown) {
+            Reason = other.Reason;
+          }
+          if (other.HasError) {
+            Error = other.Error;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 8: {
+                Reason = (global::Livekit.Agent.CloseReason) input.ReadEnum();
+                break;
+              }
+              case 18: {
+                Error = input.ReadString();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 8: {
+                Reason = (global::Livekit.Agent.CloseReason) input.ReadEnum();
+                break;
+              }
+              case 18: {
+                Error = input.ReadString();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
       [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
       public sealed partial class AgentFalseInterruption : pb::IMessage<AgentFalseInterruption>
       #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -12459,7 +13289,7 @@ namespace Livekit.Agent {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pbr::MessageDescriptor Descriptor {
-          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[12]; }
+          get { return global::Livekit.Agent.AgentSessionEvent.Descriptor.NestedTypes[14]; }
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

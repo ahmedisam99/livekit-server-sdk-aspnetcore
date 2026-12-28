@@ -115,4 +115,33 @@ public interface ILiveKitSipService
     /// For a failed transfer, <see cref="LiveKitApiException.Meta"/> holds details such as <c>sip_transfer_reason</c> and <c>sip_status_code</c>.
     /// </exception>
     Task TransferSIPParticipantAsync(TransferSIPParticipantRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>
+    /// Starts a sensitive input on a SIP call. LiveKit Cloud only.
+    /// While a call has one, the caller's voice is silenced, and their keypad digits reach only participants whose
+    /// <see cref="LiveKit.Authentication.VideoGrant.CanReceiveSensitiveData"/> lists <c>call_input</c>.
+    /// </summary>
+    /// <exception cref="LiveKitApiException">
+    /// Thrown when the server returns a non-success HTTP status code.
+    /// <see cref="LiveKitApiException.Meta"/> can hold the reason in <c>sensitive_input_reason</c>, named after a <see cref="SensitiveInputErrorReason"/>.
+    /// </exception>
+    Task<SensitiveInputInfo> StartSIPSensitiveInputAsync(StartSIPSensitiveInputRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>
+    /// Stops a sensitive input on a SIP call. LiveKit Cloud only.
+    /// </summary>
+    /// <exception cref="LiveKitApiException">
+    /// Thrown when the server returns a non-success HTTP status code.
+    /// <see cref="LiveKitApiException.Meta"/> can hold the reason in <c>sensitive_input_reason</c>, named after a <see cref="SensitiveInputErrorReason"/>.
+    /// </exception>
+    Task<StopSensitiveInputResponse> StopSIPSensitiveInputAsync(StopSIPSensitiveInputRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>
+    /// Lists the sensitive inputs of a SIP call. LiveKit Cloud only.
+    /// </summary>
+    /// <exception cref="LiveKitApiException">
+    /// Thrown when the server returns a non-success HTTP status code.
+    /// <see cref="LiveKitApiException.Meta"/> can hold the reason in <c>sensitive_input_reason</c>, named after a <see cref="SensitiveInputErrorReason"/>.
+    /// </exception>
+    Task<ListSensitiveInputsResponse> ListSIPSensitiveInputsAsync(ListSIPSensitiveInputsRequest request, CancellationToken cancellationToken = default);
 }

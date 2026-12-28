@@ -41,4 +41,34 @@ public interface ILiveKitConnectorService
     /// </summary>
     /// <exception cref="LiveKitApiException">Thrown when the server returns a non-success HTTP status code.</exception>
     Task<ConnectTwilioCallResponse> ConnectTwilioCallAsync(ConnectTwilioCallRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>
+    /// Starts a sensitive input on a WhatsApp or Twilio call, as <see cref="ILiveKitSipService.StartSIPSensitiveInputAsync"/> does on a SIP call.
+    /// For LiveKit Cloud only, which does not support it yet.
+    /// </summary>
+    /// <exception cref="LiveKitApiException">
+    /// Thrown when the server returns a non-success HTTP status code.
+    /// <see cref="LiveKitApiException.Meta"/> can hold the reason in <c>sensitive_input_reason</c>, named after a <see cref="SensitiveInputErrorReason"/>.
+    /// </exception>
+    Task<SensitiveInputInfo> StartConnectorSensitiveInputAsync(StartConnectorSensitiveInputRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>
+    /// Stops a sensitive input on a WhatsApp or Twilio call.
+    /// For LiveKit Cloud only, which does not support it yet.
+    /// </summary>
+    /// <exception cref="LiveKitApiException">
+    /// Thrown when the server returns a non-success HTTP status code.
+    /// <see cref="LiveKitApiException.Meta"/> can hold the reason in <c>sensitive_input_reason</c>, named after a <see cref="SensitiveInputErrorReason"/>.
+    /// </exception>
+    Task<StopSensitiveInputResponse> StopConnectorSensitiveInputAsync(StopConnectorSensitiveInputRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>
+    /// Lists the sensitive inputs of a WhatsApp or Twilio call.
+    /// For LiveKit Cloud only, which does not support it yet.
+    /// </summary>
+    /// <exception cref="LiveKitApiException">
+    /// Thrown when the server returns a non-success HTTP status code.
+    /// <see cref="LiveKitApiException.Meta"/> can hold the reason in <c>sensitive_input_reason</c>, named after a <see cref="SensitiveInputErrorReason"/>.
+    /// </exception>
+    Task<ListSensitiveInputsResponse> ListConnectorSensitiveInputsAsync(ListConnectorSensitiveInputsRequest request, CancellationToken cancellationToken = default);
 }

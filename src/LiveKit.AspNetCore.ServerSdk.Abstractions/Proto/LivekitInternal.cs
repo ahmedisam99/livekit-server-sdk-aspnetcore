@@ -90,7 +90,7 @@ namespace LiveKit.Proto {
             "aXBhbnRfcnRjX2NhbmNlbGVkGBogASgCEh4KFnBhcnRpY2lwYW50X3J0Y19h",
             "Y3RpdmUYGyABKAISEAoIY3B1X2xvYWQYFCABKAISEwoLbWVtb3J5X2xvYWQY",
             "FSABKAISEwoLbWVtb3J5X3VzZWQYFiABKAISFAoMbWVtb3J5X3RvdGFsGBcg",
-            "ASgCIqMGCgxTdGFydFNlc3Npb24SEQoJcm9vbV9uYW1lGAEgASgJEhAKCGlk",
+            "ASgCIvgGCgxTdGFydFNlc3Npb24SEQoJcm9vbV9uYW1lGAEgASgJEhAKCGlk",
             "ZW50aXR5GAIgASgJEiYKDWNvbm5lY3Rpb25faWQYAyABKAlCD7pQDGNvbm5l",
             "Y3Rpb25JRBIRCglyZWNvbm5lY3QYBCABKAgSFgoOYXV0b19zdWJzY3JpYmUY",
             "CSABKAgSJgoZYXV0b19zdWJzY3JpYmVfZGF0YV90cmFjaxgZIAEoCEgAiAEB",
@@ -106,35 +106,40 @@ namespace LiveKit.Proto {
             "Ymxpc2hlcl9vZmZlchgWIAEoCzIbLmxpdmVraXQuU2Vzc2lvbkRlc2NyaXB0",
             "aW9uEiYKCnN5bmNfc3RhdGUYFyABKAsyEi5saXZla2l0LlN5bmNTdGF0ZRIi",
             "Chp1c2Vfc2luZ2xlX3BlZXJfY29ubmVjdGlvbhgYIAEoCBIYChB0b2tlbl9l",
-            "eHBpcmVzX2F0GBogASgDEg8KB2FwaV9rZXkYGyABKAlCHAoaX2F1dG9fc3Vi",
-            "c2NyaWJlX2RhdGFfdHJhY2tCGQoXX3N1YnNjcmliZXJfYWxsb3dfcGF1c2Ui",
-            "/QIKDFJvb21JbnRlcm5hbBIuCgx0cmFja19lZ3Jlc3MYASABKAsyGC5saXZl",
-            "a2l0LkF1dG9UcmFja0VncmVzcxI6ChJwYXJ0aWNpcGFudF9lZ3Jlc3MYAiAB",
-            "KAsyHi5saXZla2l0LkF1dG9QYXJ0aWNpcGFudEVncmVzcxIsCg1wbGF5b3V0",
-            "X2RlbGF5GAMgASgLMhUubGl2ZWtpdC5QbGF5b3V0RGVsYXkSNAoQYWdlbnRf",
-            "ZGlzcGF0Y2hlcxgFIAMoCzIaLmxpdmVraXQuUm9vbUFnZW50RGlzcGF0Y2gS",
-            "FAoMc3luY19zdHJlYW1zGAQgASgIEhYKDnJlcGxheV9lbmFibGVkGAYgASgI",
-            "EhMKC2V4cG9ydF9yb29tGAcgASgIEi0KBHRhZ3MYCCADKAsyHy5saXZla2l0",
-            "LlJvb21JbnRlcm5hbC5UYWdzRW50cnkaKwoJVGFnc0VudHJ5EgsKA2tleRgB",
-            "IAEoCRINCgV2YWx1ZRgCIAEoCToCOAEifgoJSUNFQ29uZmlnEjgKFXByZWZl",
-            "cmVuY2Vfc3Vic2NyaWJlchgBIAEoDjIZLmxpdmVraXQuSUNFQ2FuZGlkYXRl",
-            "VHlwZRI3ChRwcmVmZXJlbmNlX3B1Ymxpc2hlchgCIAEoDjIZLmxpdmVraXQu",
-            "SUNFQ2FuZGlkYXRlVHlwZSp2CghOb2RlVHlwZRIKCgZTRVJWRVIQABIOCgpD",
-            "T05UUk9MTEVSEAESCQoFTUVESUEQAhIICgRUVVJOEAQSCwoHU1dFRVBFUhAF",
-            "EgwKCERJUkVDVE9SEAYSEAoMSE9TVEVEX0FHRU5UEAcSDAoIU0VUVElOR1MQ",
-            "CCpLCglOb2RlU3RhdGUSDwoLU1RBUlRJTkdfVVAQABILCgdTRVJWSU5HEAES",
-            "EQoNU0hVVFRJTkdfRE9XThACEg0KCVNVU1BFTkRFRBADKjoKEElDRUNhbmRp",
-            "ZGF0ZVR5cGUSDAoISUNUX05PTkUQABILCgdJQ1RfVENQEAESCwoHSUNUX1RM",
-            "UxACQkZaI2dpdGh1Yi5jb20vbGl2ZWtpdC9wcm90b2NvbC9saXZla2l0qgIN",
-            "TGl2ZUtpdC5Qcm90b+oCDkxpdmVLaXQ6OlByb3RvYgZwcm90bzM="));
+            "eHBpcmVzX2F0GBogASgDEg8KB2FwaV9rZXkYGyABKAkSNgoSY2FuZGlkYXRl",
+            "X3Byb3RvY29sGBwgASgOMhoubGl2ZWtpdC5DYW5kaWRhdGVQcm90b2NvbBIb",
+            "ChNsYXN0X3BvbmdfdGltZXN0YW1wGB0gASgDQhwKGl9hdXRvX3N1YnNjcmli",
+            "ZV9kYXRhX3RyYWNrQhkKF19zdWJzY3JpYmVyX2FsbG93X3BhdXNlIvsDCgxS",
+            "b29tSW50ZXJuYWwSLgoMdHJhY2tfZWdyZXNzGAEgASgLMhgubGl2ZWtpdC5B",
+            "dXRvVHJhY2tFZ3Jlc3MSOgoScGFydGljaXBhbnRfZWdyZXNzGAIgASgLMh4u",
+            "bGl2ZWtpdC5BdXRvUGFydGljaXBhbnRFZ3Jlc3MSLAoNcGxheW91dF9kZWxh",
+            "eRgDIAEoCzIVLmxpdmVraXQuUGxheW91dERlbGF5EjQKEGFnZW50X2Rpc3Bh",
+            "dGNoZXMYBSADKAsyGi5saXZla2l0LlJvb21BZ2VudERpc3BhdGNoEhQKDHN5",
+            "bmNfc3RyZWFtcxgEIAEoCBIWCg5yZXBsYXlfZW5hYmxlZBgGIAEoCBITCgtl",
+            "eHBvcnRfcm9vbRgHIAEoCBItCgR0YWdzGAggAygLMh8ubGl2ZWtpdC5Sb29t",
+            "SW50ZXJuYWwuVGFnc0VudHJ5EkMKGXBhcnRpY2lwYW50X2VncmVzc19jb25m",
+            "aWcYCSABKAsyIC5saXZla2l0LlBhcnRpY2lwYW50RWdyZXNzQ29uZmlnEjcK",
+            "E3RyYWNrX2VncmVzc19jb25maWcYCiABKAsyGi5saXZla2l0LlRyYWNrRWdy",
+            "ZXNzQ29uZmlnGisKCVRhZ3NFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUY",
+            "AiABKAk6AjgBIn4KCUlDRUNvbmZpZxI4ChVwcmVmZXJlbmNlX3N1YnNjcmli",
+            "ZXIYASABKA4yGS5saXZla2l0LklDRUNhbmRpZGF0ZVR5cGUSNwoUcHJlZmVy",
+            "ZW5jZV9wdWJsaXNoZXIYAiABKA4yGS5saXZla2l0LklDRUNhbmRpZGF0ZVR5",
+            "cGUqggEKCE5vZGVUeXBlEgoKBlNFUlZFUhAAEg4KCkNPTlRST0xMRVIQARIJ",
+            "CgVNRURJQRACEggKBFRVUk4QBBILCgdTV0VFUEVSEAUSDAoIRElSRUNUT1IQ",
+            "BhIQCgxIT1NURURfQUdFTlQQBxIMCghTRVRUSU5HUxAIEgoKBlNJR05BTBAJ",
+            "KksKCU5vZGVTdGF0ZRIPCgtTVEFSVElOR19VUBAAEgsKB1NFUlZJTkcQARIR",
+            "Cg1TSFVUVElOR19ET1dOEAISDQoJU1VTUEVOREVEEAMqOgoQSUNFQ2FuZGlk",
+            "YXRlVHlwZRIMCghJQ1RfTk9ORRAAEgsKB0lDVF9UQ1AQARILCgdJQ1RfVExT",
+            "EAJCRlojZ2l0aHViLmNvbS9saXZla2l0L3Byb3RvY29sL2xpdmVraXSqAg1M",
+            "aXZlS2l0LlByb3Rv6gIOTGl2ZUtpdDo6UHJvdG9iBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::LiveKit.Proto.LivekitAgentDispatchReflection.Descriptor, global::LiveKit.Proto.LivekitEgressReflection.Descriptor, global::LiveKit.Proto.LivekitModelsReflection.Descriptor, global::LiveKit.Proto.LivekitRoomReflection.Descriptor, global::LiveKit.Proto.LivekitRtcReflection.Descriptor, global::LiveKit.Proto.OptionsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::LiveKit.Proto.NodeType), typeof(global::LiveKit.Proto.NodeState), typeof(global::LiveKit.Proto.ICECandidateType), }, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.Node), global::LiveKit.Proto.Node.Parser, new[]{ "Id", "Ip", "NumCpus", "Stats", "Type", "State", "Region" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.NodeStats), global::LiveKit.Proto.NodeStats.Parser, new[]{ "StartedAt", "UpdatedAt", "NumRooms", "NumClients", "NumTracksIn", "NumTracksOut", "NumTrackPublishAttempts", "TrackPublishAttemptsPerSec", "NumTrackPublishSuccess", "TrackPublishSuccessPerSec", "NumTrackPublishCancels", "NumTrackSubscribeAttempts", "TrackSubscribeAttemptsPerSec", "NumTrackSubscribeSuccess", "TrackSubscribeSuccessPerSec", "NumTrackSubscribeCancels", "BytesIn", "BytesOut", "PacketsIn", "PacketsOut", "NackTotal", "BytesInPerSec", "BytesOutPerSec", "PacketsInPerSec", "PacketsOutPerSec", "NackPerSec", "NumCpus", "LoadAvgLast1Min", "LoadAvgLast5Min", "LoadAvgLast15Min", "CpuLoad", "MemoryLoad", "MemoryTotal", "MemoryUsed", "SysPacketsOut", "SysPacketsDropped", "SysPacketsOutPerSec", "SysPacketsDroppedPerSec", "SysPacketsDroppedPctPerSec", "RetransmitBytesOut", "RetransmitPacketsOut", "RetransmitBytesOutPerSec", "RetransmitPacketsOutPerSec", "ParticipantSignalConnected", "ParticipantSignalConnectedPerSec", "ParticipantSignalFailed", "ParticipantSignalValidationFailed", "ParticipantRtcConnected", "ParticipantRtcConnectedPerSec", "ParticipantRtcInit", "ParticipantRtcInitPerSec", "ParticipantRtcCanceled", "ParticipantRtcActive", "ForwardLatency", "ForwardJitter", "ForwardProcessingPerWrite", "Rates" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.NodeStatsRate), global::LiveKit.Proto.NodeStatsRate.Parser, new[]{ "StartedAt", "EndedAt", "Duration", "TrackPublishAttempts", "TrackPublishSuccess", "TrackPublishCancels", "TrackSubscribeAttempts", "TrackSubscribeSuccess", "TrackSubscribeCancels", "BytesIn", "BytesOut", "PacketsIn", "PacketsOut", "NackTotal", "SysPacketsOut", "SysPacketsDropped", "RetransmitBytesOut", "RetransmitPacketsOut", "ParticipantSignalConnected", "ParticipantSignalFailed", "ParticipantSignalValidationFailed", "ParticipantRtcConnected", "ParticipantRtcInit", "ParticipantRtcCanceled", "ParticipantRtcActive", "CpuLoad", "MemoryLoad", "MemoryUsed", "MemoryTotal" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.StartSession), global::LiveKit.Proto.StartSession.Parser, new[]{ "RoomName", "Identity", "ConnectionId", "Reconnect", "AutoSubscribe", "AutoSubscribeDataTrack", "Hidden", "Client", "Recorder", "Name", "GrantsJson", "AdaptiveStream", "ParticipantId", "ReconnectReason", "SubscriberAllowPause", "DisableIceLite", "CreateRoom", "AddTrackRequests", "PublisherOffer", "SyncState", "UseSinglePeerConnection", "TokenExpiresAt", "ApiKey" }, new[]{ "AutoSubscribeDataTrack", "SubscriberAllowPause" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.RoomInternal), global::LiveKit.Proto.RoomInternal.Parser, new[]{ "TrackEgress", "ParticipantEgress", "PlayoutDelay", "AgentDispatches", "SyncStreams", "ReplayEnabled", "ExportRoom", "Tags" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.StartSession), global::LiveKit.Proto.StartSession.Parser, new[]{ "RoomName", "Identity", "ConnectionId", "Reconnect", "AutoSubscribe", "AutoSubscribeDataTrack", "Hidden", "Client", "Recorder", "Name", "GrantsJson", "AdaptiveStream", "ParticipantId", "ReconnectReason", "SubscriberAllowPause", "DisableIceLite", "CreateRoom", "AddTrackRequests", "PublisherOffer", "SyncState", "UseSinglePeerConnection", "TokenExpiresAt", "ApiKey", "CandidateProtocol", "LastPongTimestamp" }, new[]{ "AutoSubscribeDataTrack", "SubscriberAllowPause" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.RoomInternal), global::LiveKit.Proto.RoomInternal.Parser, new[]{ "TrackEgress", "ParticipantEgress", "PlayoutDelay", "AgentDispatches", "SyncStreams", "ReplayEnabled", "ExportRoom", "Tags", "ParticipantEgressConfig", "TrackEgressConfig" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.ICEConfig), global::LiveKit.Proto.ICEConfig.Parser, new[]{ "PreferenceSubscriber", "PreferencePublisher" }, null, null, null, null)
           }));
     }
@@ -151,6 +156,7 @@ namespace LiveKit.Proto {
     [pbr::OriginalName("DIRECTOR")] Director = 6,
     [pbr::OriginalName("HOSTED_AGENT")] HostedAgent = 7,
     [pbr::OriginalName("SETTINGS")] Settings = 8,
+    [pbr::OriginalName("SIGNAL")] Signal = 9,
   }
 
   public enum NodeState {
@@ -4204,6 +4210,8 @@ namespace LiveKit.Proto {
       useSinglePeerConnection_ = other.useSinglePeerConnection_;
       tokenExpiresAt_ = other.tokenExpiresAt_;
       apiKey_ = other.apiKey_;
+      candidateProtocol_ = other.candidateProtocol_;
+      lastPongTimestamp_ = other.lastPongTimestamp_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4532,6 +4540,36 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "candidate_protocol" field.</summary>
+    public const int CandidateProtocolFieldNumber = 28;
+    private global::LiveKit.Proto.CandidateProtocol candidateProtocol_ = global::LiveKit.Proto.CandidateProtocol.Udp;
+    /// <summary>
+    /// client preferred ICE candidate protocol, UDP means no preference
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.CandidateProtocol CandidateProtocol {
+      get { return candidateProtocol_; }
+      set {
+        candidateProtocol_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "last_pong_timestamp" field.</summary>
+    public const int LastPongTimestampFieldNumber = 29;
+    private long lastPongTimestamp_;
+    /// <summary>
+    /// `timestamp` of the last Pong the client processed before a resume, 0 if not known
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long LastPongTimestamp {
+      get { return lastPongTimestamp_; }
+      set {
+        lastPongTimestamp_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -4570,6 +4608,8 @@ namespace LiveKit.Proto {
       if (UseSinglePeerConnection != other.UseSinglePeerConnection) return false;
       if (TokenExpiresAt != other.TokenExpiresAt) return false;
       if (ApiKey != other.ApiKey) return false;
+      if (CandidateProtocol != other.CandidateProtocol) return false;
+      if (LastPongTimestamp != other.LastPongTimestamp) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -4600,6 +4640,8 @@ namespace LiveKit.Proto {
       if (UseSinglePeerConnection != false) hash ^= UseSinglePeerConnection.GetHashCode();
       if (TokenExpiresAt != 0L) hash ^= TokenExpiresAt.GetHashCode();
       if (ApiKey.Length != 0) hash ^= ApiKey.GetHashCode();
+      if (CandidateProtocol != global::LiveKit.Proto.CandidateProtocol.Udp) hash ^= CandidateProtocol.GetHashCode();
+      if (LastPongTimestamp != 0L) hash ^= LastPongTimestamp.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -4707,6 +4749,14 @@ namespace LiveKit.Proto {
         output.WriteRawTag(218, 1);
         output.WriteString(ApiKey);
       }
+      if (CandidateProtocol != global::LiveKit.Proto.CandidateProtocol.Udp) {
+        output.WriteRawTag(224, 1);
+        output.WriteEnum((int) CandidateProtocol);
+      }
+      if (LastPongTimestamp != 0L) {
+        output.WriteRawTag(232, 1);
+        output.WriteInt64(LastPongTimestamp);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -4806,6 +4856,14 @@ namespace LiveKit.Proto {
         output.WriteRawTag(218, 1);
         output.WriteString(ApiKey);
       }
+      if (CandidateProtocol != global::LiveKit.Proto.CandidateProtocol.Udp) {
+        output.WriteRawTag(224, 1);
+        output.WriteEnum((int) CandidateProtocol);
+      }
+      if (LastPongTimestamp != 0L) {
+        output.WriteRawTag(232, 1);
+        output.WriteInt64(LastPongTimestamp);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4882,6 +4940,12 @@ namespace LiveKit.Proto {
       }
       if (ApiKey.Length != 0) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(ApiKey);
+      }
+      if (CandidateProtocol != global::LiveKit.Proto.CandidateProtocol.Udp) {
+        size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) CandidateProtocol);
+      }
+      if (LastPongTimestamp != 0L) {
+        size += 2 + pb::CodedOutputStream.ComputeInt64Size(LastPongTimestamp);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -4973,6 +5037,12 @@ namespace LiveKit.Proto {
       }
       if (other.ApiKey.Length != 0) {
         ApiKey = other.ApiKey;
+      }
+      if (other.CandidateProtocol != global::LiveKit.Proto.CandidateProtocol.Udp) {
+        CandidateProtocol = other.CandidateProtocol;
+      }
+      if (other.LastPongTimestamp != 0L) {
+        LastPongTimestamp = other.LastPongTimestamp;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -5095,6 +5165,14 @@ namespace LiveKit.Proto {
           }
           case 218: {
             ApiKey = input.ReadString();
+            break;
+          }
+          case 224: {
+            CandidateProtocol = (global::LiveKit.Proto.CandidateProtocol) input.ReadEnum();
+            break;
+          }
+          case 232: {
+            LastPongTimestamp = input.ReadInt64();
             break;
           }
         }
@@ -5220,6 +5298,14 @@ namespace LiveKit.Proto {
             ApiKey = input.ReadString();
             break;
           }
+          case 224: {
+            CandidateProtocol = (global::LiveKit.Proto.CandidateProtocol) input.ReadEnum();
+            break;
+          }
+          case 232: {
+            LastPongTimestamp = input.ReadInt64();
+            break;
+          }
         }
       }
     }
@@ -5273,6 +5359,8 @@ namespace LiveKit.Proto {
       replayEnabled_ = other.replayEnabled_;
       exportRoom_ = other.exportRoom_;
       tags_ = other.tags_.Clone();
+      participantEgressConfig_ = other.participantEgressConfig_ != null ? other.participantEgressConfig_.Clone() : null;
+      trackEgressConfig_ = other.trackEgressConfig_ != null ? other.trackEgressConfig_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -5376,6 +5464,30 @@ namespace LiveKit.Proto {
       get { return tags_; }
     }
 
+    /// <summary>Field number for the "participant_egress_config" field.</summary>
+    public const int ParticipantEgressConfigFieldNumber = 9;
+    private global::LiveKit.Proto.ParticipantEgressConfig participantEgressConfig_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.ParticipantEgressConfig ParticipantEgressConfig {
+      get { return participantEgressConfig_; }
+      set {
+        participantEgressConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "track_egress_config" field.</summary>
+    public const int TrackEgressConfigFieldNumber = 10;
+    private global::LiveKit.Proto.TrackEgressConfig trackEgressConfig_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.TrackEgressConfig TrackEgressConfig {
+      get { return trackEgressConfig_; }
+      set {
+        trackEgressConfig_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -5399,6 +5511,8 @@ namespace LiveKit.Proto {
       if (ReplayEnabled != other.ReplayEnabled) return false;
       if (ExportRoom != other.ExportRoom) return false;
       if (!Tags.Equals(other.Tags)) return false;
+      if (!object.Equals(ParticipantEgressConfig, other.ParticipantEgressConfig)) return false;
+      if (!object.Equals(TrackEgressConfig, other.TrackEgressConfig)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -5414,6 +5528,8 @@ namespace LiveKit.Proto {
       if (ReplayEnabled != false) hash ^= ReplayEnabled.GetHashCode();
       if (ExportRoom != false) hash ^= ExportRoom.GetHashCode();
       hash ^= Tags.GetHashCode();
+      if (participantEgressConfig_ != null) hash ^= ParticipantEgressConfig.GetHashCode();
+      if (trackEgressConfig_ != null) hash ^= TrackEgressConfig.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -5458,6 +5574,14 @@ namespace LiveKit.Proto {
         output.WriteBool(ExportRoom);
       }
       tags_.WriteTo(output, _map_tags_codec);
+      if (participantEgressConfig_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(ParticipantEgressConfig);
+      }
+      if (trackEgressConfig_ != null) {
+        output.WriteRawTag(82);
+        output.WriteMessage(TrackEgressConfig);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -5494,6 +5618,14 @@ namespace LiveKit.Proto {
         output.WriteBool(ExportRoom);
       }
       tags_.WriteTo(ref output, _map_tags_codec);
+      if (participantEgressConfig_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(ParticipantEgressConfig);
+      }
+      if (trackEgressConfig_ != null) {
+        output.WriteRawTag(82);
+        output.WriteMessage(TrackEgressConfig);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -5524,6 +5656,12 @@ namespace LiveKit.Proto {
         size += 1 + 1;
       }
       size += tags_.CalculateSize(_map_tags_codec);
+      if (participantEgressConfig_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ParticipantEgressConfig);
+      }
+      if (trackEgressConfig_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(TrackEgressConfig);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -5565,6 +5703,18 @@ namespace LiveKit.Proto {
         ExportRoom = other.ExportRoom;
       }
       tags_.MergeFrom(other.tags_);
+      if (other.participantEgressConfig_ != null) {
+        if (participantEgressConfig_ == null) {
+          ParticipantEgressConfig = new global::LiveKit.Proto.ParticipantEgressConfig();
+        }
+        ParticipantEgressConfig.MergeFrom(other.ParticipantEgressConfig);
+      }
+      if (other.trackEgressConfig_ != null) {
+        if (trackEgressConfig_ == null) {
+          TrackEgressConfig = new global::LiveKit.Proto.TrackEgressConfig();
+        }
+        TrackEgressConfig.MergeFrom(other.TrackEgressConfig);
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -5625,6 +5775,20 @@ namespace LiveKit.Proto {
             tags_.AddEntriesFrom(input, _map_tags_codec);
             break;
           }
+          case 74: {
+            if (participantEgressConfig_ == null) {
+              ParticipantEgressConfig = new global::LiveKit.Proto.ParticipantEgressConfig();
+            }
+            input.ReadMessage(ParticipantEgressConfig);
+            break;
+          }
+          case 82: {
+            if (trackEgressConfig_ == null) {
+              TrackEgressConfig = new global::LiveKit.Proto.TrackEgressConfig();
+            }
+            input.ReadMessage(TrackEgressConfig);
+            break;
+          }
         }
       }
     #endif
@@ -5683,6 +5847,20 @@ namespace LiveKit.Proto {
           }
           case 66: {
             tags_.AddEntriesFrom(ref input, _map_tags_codec);
+            break;
+          }
+          case 74: {
+            if (participantEgressConfig_ == null) {
+              ParticipantEgressConfig = new global::LiveKit.Proto.ParticipantEgressConfig();
+            }
+            input.ReadMessage(ParticipantEgressConfig);
+            break;
+          }
+          case 82: {
+            if (trackEgressConfig_ == null) {
+              TrackEgressConfig = new global::LiveKit.Proto.TrackEgressConfig();
+            }
+            input.ReadMessage(TrackEgressConfig);
             break;
           }
         }

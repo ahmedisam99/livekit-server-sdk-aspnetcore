@@ -54,4 +54,25 @@ public sealed class LiveKitConnectorService : TwirpClient, ILiveKitConnectorServ
     {
         return await MakeRequestAsync<ConnectTwilioCallResponse>("ConnectTwilioCall", request.RoomName, request, cancellationToken).ConfigureAwait(false);
     }
+
+    /// <inheritdoc/>
+    public async Task<SensitiveInputInfo> StartConnectorSensitiveInputAsync(StartConnectorSensitiveInputRequest request,
+        CancellationToken cancellationToken = default)
+    {
+        return await MakeRequestAsync<SensitiveInputInfo>("StartConnectorSensitiveInput", null, request, cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <inheritdoc/>
+    public async Task<StopSensitiveInputResponse> StopConnectorSensitiveInputAsync(StopConnectorSensitiveInputRequest request,
+        CancellationToken cancellationToken = default)
+    {
+        return await MakeRequestAsync<StopSensitiveInputResponse>("StopConnectorSensitiveInput", null, request, cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <inheritdoc/>
+    public async Task<ListSensitiveInputsResponse> ListConnectorSensitiveInputsAsync(ListConnectorSensitiveInputsRequest request,
+        CancellationToken cancellationToken = default)
+    {
+        return await MakeRequestAsync<ListSensitiveInputsResponse>("ListConnectorSensitiveInputs", null, request, cancellationToken).ConfigureAwait(false);
+    }
 }

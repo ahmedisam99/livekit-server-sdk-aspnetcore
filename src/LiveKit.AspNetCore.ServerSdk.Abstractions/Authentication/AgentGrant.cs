@@ -3,7 +3,7 @@ namespace LiveKit.Authentication;
 /// <summary>
 /// Agent grant containing permissions for LiveKit Cloud agent APIs.
 /// <para>
-/// In order to interact with the Cloud Agent and Agent Simulation services, or to manage agent databases or the agent dispatch queue, permission must be granted in the agent field of the JWT.
+/// In order to interact with the Cloud Agent and Agent Simulation services, or to manage the agent dispatch queue, permission must be granted in the agent field of the JWT.
 /// See <see href="https://docs.livekit.io/home/get-started/authentication/">LiveKit Authentication Documentation</see> for more information.
 /// </para>
 /// </summary>
@@ -18,11 +18,6 @@ public sealed class AgentGrant
     /// Permission to manage simulations and scenarios for evaluating agents.
     /// </summary>
     public bool? SimulationAdmin { get; set; }
-
-    /// <summary>
-    /// Permission to manage a project's agent databases.
-    /// </summary>
-    public bool? DatabaseAdmin { get; set; }
 
     /// <summary>
     /// Permission to manage a project's agent dispatch queue.

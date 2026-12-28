@@ -130,4 +130,25 @@ public sealed class LiveKitSipService : TwirpClient, ILiveKitSipService
     {
         await MakeRequestAsync<Empty>("TransferSIPParticipant", request.RoomName, request, cancellationToken).ConfigureAwait(false);
     }
+
+    /// <inheritdoc/>
+    public async Task<SensitiveInputInfo> StartSIPSensitiveInputAsync(StartSIPSensitiveInputRequest request,
+        CancellationToken cancellationToken = default)
+    {
+        return await MakeRequestAsync<SensitiveInputInfo>("StartSIPSensitiveInput", null, request, cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <inheritdoc/>
+    public async Task<StopSensitiveInputResponse> StopSIPSensitiveInputAsync(StopSIPSensitiveInputRequest request,
+        CancellationToken cancellationToken = default)
+    {
+        return await MakeRequestAsync<StopSensitiveInputResponse>("StopSIPSensitiveInput", null, request, cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <inheritdoc/>
+    public async Task<ListSensitiveInputsResponse> ListSIPSensitiveInputsAsync(ListSIPSensitiveInputsRequest request,
+        CancellationToken cancellationToken = default)
+    {
+        return await MakeRequestAsync<ListSensitiveInputsResponse>("ListSIPSensitiveInputs", null, request, cancellationToken).ConfigureAwait(false);
+    }
 }

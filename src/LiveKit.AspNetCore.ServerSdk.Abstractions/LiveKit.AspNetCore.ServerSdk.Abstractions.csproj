@@ -41,6 +41,16 @@
     </PackageReference>
   </ItemGroup>
 
+  <PropertyGroup>
+    <PatchedProtoRoot>$(BaseIntermediateOutputPath)protobufs</PatchedProtoRoot>
+  </PropertyGroup>
+
+  <ItemDefinitionGroup>
+    <Protobuf>
+      <AdditionalImportDirs>$(PatchedProtoRoot)</AdditionalImportDirs>
+    </Protobuf>
+  </ItemDefinitionGroup>
+
   <ItemGroup>
     <Protobuf ProtoRoot="..\..\livekit-protocol\protobufs"
               Include="..\..\livekit-protocol\protobufs\livekit_*.proto"
@@ -53,6 +63,12 @@
               GrpcServices="None"
               CompileOutputs="false"
               OutputDir="Proto\logger" />
+
+    <Protobuf ProtoRoot="$(PatchedProtoRoot)"
+              Include="$(PatchedProtoRoot)\exposure\options.proto"
+              GrpcServices="None"
+              CompileOutputs="false"
+              OutputDir="Proto\exposure" />
 
     <Protobuf ProtoRoot="..\..\livekit-protocol\protobufs"
               Include="..\..\livekit-protocol\protobufs\agent\livekit_*.proto"
@@ -67,5 +83,21 @@
     collides with `ServerMessage` in livekit_agent.proto under the same C# namespace. Re-include
     once upstream isolates this proto into its own csharp_namespace.
   -->
+
+  <!--
+    exposure/options.proto (added in livekit-protocol v1.56.0) generates an `OptionsReflection` in
+    `LiveKit.Proto`, and so does logger/options.proto. The egress, SIP and cloud agent protos import
+    it, so it cannot be excluded. Every proto is compiled against a copy of it whose C# namespace is
+    `LiveKit.Proto.Exposure` instead. Drop the copy once upstream gives it a namespace of its own.
+  -->
+  <Target Name="PatchExposureProto" BeforeTargets="Protobuf_BeforeCompile">
+    <PropertyGroup>
+      <ExposureProto>$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/../../livekit-protocol/protobufs/exposure/options.proto').Replace('"LiveKit.Proto"', '"LiveKit.Proto.Exposure"'))</ExposureProto>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(PatchedProtoRoot)\exposure\options.proto"
+                      Lines="$([MSBuild]::Escape($(ExposureProto)))"
+                      Overwrite="true"
+                      WriteOnlyWhenDifferent="true" />
+  </Target>
 </Project>
 

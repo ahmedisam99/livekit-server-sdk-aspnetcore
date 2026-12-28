@@ -25,26 +25,30 @@ namespace Livekit.Agent {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Ch1hZ2VudC9saXZla2l0X2FnZW50X2Rldi5wcm90bxINbGl2ZWtpdC5hZ2Vu",
-            "dBoUbG9nZ2VyL29wdGlvbnMucHJvdG8i7gEKD0FnZW50RGV2TWVzc2FnZRJN",
+            "dBoUbG9nZ2VyL29wdGlvbnMucHJvdG8ioQIKD0FnZW50RGV2TWVzc2FnZRJN",
             "ChhnZXRfcnVubmluZ19qb2JzX3JlcXVlc3QYASABKAsyKS5saXZla2l0LmFn",
             "ZW50LkdldFJ1bm5pbmdBZ2VudEpvYnNSZXF1ZXN0SAASTwoZZ2V0X3J1bm5p",
             "bmdfam9ic19yZXNwb25zZRgCIAEoCzIqLmxpdmVraXQuYWdlbnQuR2V0UnVu",
             "bmluZ0FnZW50Sm9ic1Jlc3BvbnNlSAASMAoLc2VydmVyX2luZm8YAyABKAsy",
-            "GS5saXZla2l0LmFnZW50LlNlcnZlckluZm9IAEIJCgdtZXNzYWdlIi0KClNl",
-            "cnZlckluZm8SEgoKYWdlbnRfbmFtZRgBIAEoCRILCgN1cmwYAiABKAkiHAoa",
-            "R2V0UnVubmluZ0FnZW50Sm9ic1JlcXVlc3QiTwobR2V0UnVubmluZ0FnZW50",
-            "Sm9ic1Jlc3BvbnNlEjAKBGpvYnMYASADKAsyIi5saXZla2l0LmFnZW50LlJ1",
-            "bm5pbmdBZ2VudEpvYkluZm8irwEKE1J1bm5pbmdBZ2VudEpvYkluZm8SCwoD",
-            "am9iGAEgASgMEhMKC2FjY2VwdF9uYW1lGAIgASgJEhcKD2FjY2VwdF9pZGVu",
-            "dGl0eRgDIAEoCRIXCg9hY2NlcHRfbWV0YWRhdGEYBCABKAkSCwoDdXJsGAUg",
-            "ASgJEhIKBXRva2VuGAYgASgJQgPAUAISEQoJd29ya2VyX2lkGAcgASgJEhAK",
-            "CG1vY2tfam9iGAggASgIQitaKWdpdGh1Yi5jb20vbGl2ZWtpdC9wcm90b2Nv",
-            "bC9saXZla2l0L2FnZW50YgZwcm90bzM="));
+            "GS5saXZla2l0LmFnZW50LlNlcnZlckluZm9IABIxCgtjcmVkZW50aWFscxgE",
+            "IAEoCzIaLmxpdmVraXQuYWdlbnQuQ3JlZGVudGlhbHNIAEIJCgdtZXNzYWdl",
+            "IkoKClNlcnZlckluZm8SEgoKYWdlbnRfbmFtZRgBIAEoCRILCgN1cmwYAiAB",
+            "KAkSGwoTc3VwcG9ydHNfdG9rZW5fbW9kZRgDIAEoCCJCCgtDcmVkZW50aWFs",
+            "cxILCgN1cmwYASABKAkSEgoFdG9rZW4YAiABKAlCA8BQAhISCgpleHBpcmVz",
+            "X2F0GAMgASgDIhwKGkdldFJ1bm5pbmdBZ2VudEpvYnNSZXF1ZXN0Ik8KG0dl",
+            "dFJ1bm5pbmdBZ2VudEpvYnNSZXNwb25zZRIwCgRqb2JzGAEgAygLMiIubGl2",
+            "ZWtpdC5hZ2VudC5SdW5uaW5nQWdlbnRKb2JJbmZvIq8BChNSdW5uaW5nQWdl",
+            "bnRKb2JJbmZvEgsKA2pvYhgBIAEoDBITCgthY2NlcHRfbmFtZRgCIAEoCRIX",
+            "Cg9hY2NlcHRfaWRlbnRpdHkYAyABKAkSFwoPYWNjZXB0X21ldGFkYXRhGAQg",
+            "ASgJEgsKA3VybBgFIAEoCRISCgV0b2tlbhgGIAEoCUIDwFACEhEKCXdvcmtl",
+            "cl9pZBgHIAEoCRIQCghtb2NrX2pvYhgIIAEoCEIrWilnaXRodWIuY29tL2xp",
+            "dmVraXQvcHJvdG9jb2wvbGl2ZWtpdC9hZ2VudGIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::LiveKit.Proto.OptionsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentDevMessage), global::Livekit.Agent.AgentDevMessage.Parser, new[]{ "GetRunningJobsRequest", "GetRunningJobsResponse", "ServerInfo" }, new[]{ "Message" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.ServerInfo), global::Livekit.Agent.ServerInfo.Parser, new[]{ "AgentName", "Url" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentDevMessage), global::Livekit.Agent.AgentDevMessage.Parser, new[]{ "GetRunningJobsRequest", "GetRunningJobsResponse", "ServerInfo", "Credentials" }, new[]{ "Message" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.ServerInfo), global::Livekit.Agent.ServerInfo.Parser, new[]{ "AgentName", "Url", "SupportsTokenMode" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.Credentials), global::Livekit.Agent.Credentials.Parser, new[]{ "Url", "Token", "ExpiresAt" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.GetRunningAgentJobsRequest), global::Livekit.Agent.GetRunningAgentJobsRequest.Parser, null, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.GetRunningAgentJobsResponse), global::Livekit.Agent.GetRunningAgentJobsResponse.Parser, new[]{ "Jobs" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.RunningAgentJobInfo), global::Livekit.Agent.RunningAgentJobInfo.Parser, new[]{ "Job", "AcceptName", "AcceptIdentity", "AcceptMetadata", "Url", "Token", "WorkerId", "MockJob" }, null, null, null, null)
@@ -103,6 +107,9 @@ namespace Livekit.Agent {
         case MessageOneofCase.ServerInfo:
           ServerInfo = other.ServerInfo.Clone();
           break;
+        case MessageOneofCase.Credentials:
+          Credentials = other.Credentials.Clone();
+          break;
       }
 
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
@@ -150,6 +157,18 @@ namespace Livekit.Agent {
       }
     }
 
+    /// <summary>Field number for the "credentials" field.</summary>
+    public const int CredentialsFieldNumber = 4;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Livekit.Agent.Credentials Credentials {
+      get { return messageCase_ == MessageOneofCase.Credentials ? (global::Livekit.Agent.Credentials) message_ : null; }
+      set {
+        message_ = value;
+        messageCase_ = value == null ? MessageOneofCase.None : MessageOneofCase.Credentials;
+      }
+    }
+
     private object message_;
     /// <summary>Enum of possible cases for the "message" oneof.</summary>
     public enum MessageOneofCase {
@@ -157,6 +176,7 @@ namespace Livekit.Agent {
       GetRunningJobsRequest = 1,
       GetRunningJobsResponse = 2,
       ServerInfo = 3,
+      Credentials = 4,
     }
     private MessageOneofCase messageCase_ = MessageOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -190,6 +210,7 @@ namespace Livekit.Agent {
       if (!object.Equals(GetRunningJobsRequest, other.GetRunningJobsRequest)) return false;
       if (!object.Equals(GetRunningJobsResponse, other.GetRunningJobsResponse)) return false;
       if (!object.Equals(ServerInfo, other.ServerInfo)) return false;
+      if (!object.Equals(Credentials, other.Credentials)) return false;
       if (MessageCase != other.MessageCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -201,6 +222,7 @@ namespace Livekit.Agent {
       if (messageCase_ == MessageOneofCase.GetRunningJobsRequest) hash ^= GetRunningJobsRequest.GetHashCode();
       if (messageCase_ == MessageOneofCase.GetRunningJobsResponse) hash ^= GetRunningJobsResponse.GetHashCode();
       if (messageCase_ == MessageOneofCase.ServerInfo) hash ^= ServerInfo.GetHashCode();
+      if (messageCase_ == MessageOneofCase.Credentials) hash ^= Credentials.GetHashCode();
       hash ^= (int) messageCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -232,6 +254,10 @@ namespace Livekit.Agent {
         output.WriteRawTag(26);
         output.WriteMessage(ServerInfo);
       }
+      if (messageCase_ == MessageOneofCase.Credentials) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Credentials);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -254,6 +280,10 @@ namespace Livekit.Agent {
         output.WriteRawTag(26);
         output.WriteMessage(ServerInfo);
       }
+      if (messageCase_ == MessageOneofCase.Credentials) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Credentials);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -272,6 +302,9 @@ namespace Livekit.Agent {
       }
       if (messageCase_ == MessageOneofCase.ServerInfo) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ServerInfo);
+      }
+      if (messageCase_ == MessageOneofCase.Credentials) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Credentials);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -303,6 +336,12 @@ namespace Livekit.Agent {
             ServerInfo = new global::Livekit.Agent.ServerInfo();
           }
           ServerInfo.MergeFrom(other.ServerInfo);
+          break;
+        case MessageOneofCase.Credentials:
+          if (Credentials == null) {
+            Credentials = new global::Livekit.Agent.Credentials();
+          }
+          Credentials.MergeFrom(other.Credentials);
           break;
       }
 
@@ -352,6 +391,15 @@ namespace Livekit.Agent {
             ServerInfo = subBuilder;
             break;
           }
+          case 34: {
+            global::Livekit.Agent.Credentials subBuilder = new global::Livekit.Agent.Credentials();
+            if (messageCase_ == MessageOneofCase.Credentials) {
+              subBuilder.MergeFrom(Credentials);
+            }
+            input.ReadMessage(subBuilder);
+            Credentials = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -396,6 +444,15 @@ namespace Livekit.Agent {
             }
             input.ReadMessage(subBuilder);
             ServerInfo = subBuilder;
+            break;
+          }
+          case 34: {
+            global::Livekit.Agent.Credentials subBuilder = new global::Livekit.Agent.Credentials();
+            if (messageCase_ == MessageOneofCase.Credentials) {
+              subBuilder.MergeFrom(Credentials);
+            }
+            input.ReadMessage(subBuilder);
+            Credentials = subBuilder;
             break;
           }
         }
@@ -445,6 +502,7 @@ namespace Livekit.Agent {
     public ServerInfo(ServerInfo other) : this() {
       agentName_ = other.agentName_;
       url_ = other.url_;
+      supportsTokenMode_ = other.supportsTokenMode_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -478,6 +536,22 @@ namespace Livekit.Agent {
       }
     }
 
+    /// <summary>Field number for the "supports_token_mode" field.</summary>
+    public const int SupportsTokenModeFieldNumber = 3;
+    private bool supportsTokenMode_;
+    /// <summary>
+    /// set by an agent SDK that runs on LIVEKIT_TOKEN without an API key and secret
+    /// (token mode) and accepts Credentials
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool SupportsTokenMode {
+      get { return supportsTokenMode_; }
+      set {
+        supportsTokenMode_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -495,6 +569,7 @@ namespace Livekit.Agent {
       }
       if (AgentName != other.AgentName) return false;
       if (Url != other.Url) return false;
+      if (SupportsTokenMode != other.SupportsTokenMode) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -504,6 +579,7 @@ namespace Livekit.Agent {
       int hash = 1;
       if (AgentName.Length != 0) hash ^= AgentName.GetHashCode();
       if (Url.Length != 0) hash ^= Url.GetHashCode();
+      if (SupportsTokenMode != false) hash ^= SupportsTokenMode.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -530,6 +606,10 @@ namespace Livekit.Agent {
         output.WriteRawTag(18);
         output.WriteString(Url);
       }
+      if (SupportsTokenMode != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(SupportsTokenMode);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -548,6 +628,10 @@ namespace Livekit.Agent {
         output.WriteRawTag(18);
         output.WriteString(Url);
       }
+      if (SupportsTokenMode != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(SupportsTokenMode);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -563,6 +647,9 @@ namespace Livekit.Agent {
       }
       if (Url.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Url);
+      }
+      if (SupportsTokenMode != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -581,6 +668,9 @@ namespace Livekit.Agent {
       }
       if (other.Url.Length != 0) {
         Url = other.Url;
+      }
+      if (other.SupportsTokenMode != false) {
+        SupportsTokenMode = other.SupportsTokenMode;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -607,6 +697,10 @@ namespace Livekit.Agent {
           }
           case 18: {
             Url = input.ReadString();
+            break;
+          }
+          case 24: {
+            SupportsTokenMode = input.ReadBool();
             break;
           }
         }
@@ -636,6 +730,289 @@ namespace Livekit.Agent {
             Url = input.ReadString();
             break;
           }
+          case 24: {
+            SupportsTokenMode = input.ReadBool();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Credentials is sent by the CLI to an agent in token mode: a new worker token that
+  /// replaces the one the agent runs with.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class Credentials : pb::IMessage<Credentials>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<Credentials> _parser = new pb::MessageParser<Credentials>(() => new Credentials());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<Credentials> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Livekit.Agent.LivekitAgentDevReflection.Descriptor.MessageTypes[2]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Credentials() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Credentials(Credentials other) : this() {
+      url_ = other.url_;
+      token_ = other.token_;
+      expiresAt_ = other.expiresAt_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Credentials Clone() {
+      return new Credentials(this);
+    }
+
+    /// <summary>Field number for the "url" field.</summary>
+    public const int UrlFieldNumber = 1;
+    private string url_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Url {
+      get { return url_; }
+      set {
+        url_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "token" field.</summary>
+    public const int TokenFieldNumber = 2;
+    private string token_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Token {
+      get { return token_; }
+      set {
+        token_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "expires_at" field.</summary>
+    public const int ExpiresAtFieldNumber = 3;
+    private long expiresAt_;
+    /// <summary>
+    /// Unix seconds
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long ExpiresAt {
+      get { return expiresAt_; }
+      set {
+        expiresAt_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as Credentials);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(Credentials other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Url != other.Url) return false;
+      if (Token != other.Token) return false;
+      if (ExpiresAt != other.ExpiresAt) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Url.Length != 0) hash ^= Url.GetHashCode();
+      if (Token.Length != 0) hash ^= Token.GetHashCode();
+      if (ExpiresAt != 0L) hash ^= ExpiresAt.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Url.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Url);
+      }
+      if (Token.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Token);
+      }
+      if (ExpiresAt != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExpiresAt);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Url.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Url);
+      }
+      if (Token.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Token);
+      }
+      if (ExpiresAt != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExpiresAt);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Url.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Url);
+      }
+      if (Token.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Token);
+      }
+      if (ExpiresAt != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(ExpiresAt);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(Credentials other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Url.Length != 0) {
+        Url = other.Url;
+      }
+      if (other.Token.Length != 0) {
+        Token = other.Token;
+      }
+      if (other.ExpiresAt != 0L) {
+        ExpiresAt = other.ExpiresAt;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Url = input.ReadString();
+            break;
+          }
+          case 18: {
+            Token = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExpiresAt = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Url = input.ReadString();
+            break;
+          }
+          case 18: {
+            Token = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExpiresAt = input.ReadInt64();
+            break;
+          }
         }
       }
     }
@@ -658,7 +1035,7 @@ namespace Livekit.Agent {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Livekit.Agent.LivekitAgentDevReflection.Descriptor.MessageTypes[2]; }
+      get { return global::Livekit.Agent.LivekitAgentDevReflection.Descriptor.MessageTypes[3]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -819,7 +1196,7 @@ namespace Livekit.Agent {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Livekit.Agent.LivekitAgentDevReflection.Descriptor.MessageTypes[3]; }
+      get { return global::Livekit.Agent.LivekitAgentDevReflection.Descriptor.MessageTypes[4]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1006,7 +1383,7 @@ namespace Livekit.Agent {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Livekit.Agent.LivekitAgentDevReflection.Descriptor.MessageTypes[4]; }
+      get { return global::Livekit.Agent.LivekitAgentDevReflection.Descriptor.MessageTypes[5]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

@@ -1,3 +1,5 @@
+using System.Net;
+using System.Text.Json;
 using FluentAssertions;
 using LiveKit.Authentication;
 using LiveKit.Services;
@@ -39,5 +41,33 @@ public class LiveKitSipServiceTests
 
         await act.Should().NotThrowAsync();
         handler.LastRequest!.RequestUri!.PathAndQuery.Should().Be("/twirp/livekit.SIP/TransferSIPParticipant");
+    }
+
+    [Fact]
+    public async Task StartSIPSensitiveInputAsync_SendsCallIdAndParsesResponse()
+    {
+        var handler = MockHttpMessageHandler.WithJsonResponse("{\"sensitiveInputId\": \"SI_123\"}");
+        var service = CreateService(handler);
+
+        var response = await service.StartSIPSensitiveInputAsync(new StartSIPSensitiveInputRequest { SipCallId = "SCL_123" });
+
+        handler.LastRequest!.RequestUri!.PathAndQuery.Should().Be("/twirp/livekit.SIP/StartSIPSensitiveInput");
+        JsonDocument.Parse(handler.LastRequestBody!).RootElement.GetProperty("sipCallId").GetString().Should().Be("SCL_123");
+        response.SensitiveInputId.Should().Be("SI_123");
+    }
+
+    [Fact]
+    public async Task StartSIPSensitiveInputAsync_WhenRefused_ExposesReasonInMeta()
+    {
+        var handler = MockHttpMessageHandler.WithJsonResponse(
+            "{\"code\": \"failed_precondition\", \"msg\": \"refused\", \"meta\": {\"sensitive_input_reason\": \"SIE_CALL_NOT_ANSWERED\"}}",
+            HttpStatusCode.PreconditionFailed);
+        var service = CreateService(handler);
+
+        var act = () => service.StartSIPSensitiveInputAsync(new StartSIPSensitiveInputRequest { SipCallId = "SCL_123" });
+
+        var exception = (await act.Should().ThrowAsync<LiveKitApiException>()).Which;
+        exception.Code.Should().Be(TwirpErrorCode.FailedPrecondition);
+        exception.Meta.Should().Contain("sensitive_input_reason", "SIE_CALL_NOT_ANSWERED");
     }
 }

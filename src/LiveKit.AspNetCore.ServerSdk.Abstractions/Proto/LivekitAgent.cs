@@ -25,7 +25,7 @@ namespace LiveKit.Proto {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "ChNsaXZla2l0X2FnZW50LnByb3RvEgdsaXZla2l0GhRsaXZla2l0X21vZGVs",
-            "cy5wcm90bxoUbG9nZ2VyL29wdGlvbnMucHJvdG8i4AMKA0pvYhIKCgJpZBgB",
+            "cy5wcm90bxoUbG9nZ2VyL29wdGlvbnMucHJvdG8i8wMKA0pvYhIKCgJpZBgB",
             "IAEoCRIiCgtkaXNwYXRjaF9pZBgJIAEoCUINulAKZGlzcGF0Y2hJRBIeCgR0",
             "eXBlGAIgASgOMhAubGl2ZWtpdC5Kb2JUeXBlEhsKBHJvb20YAyABKAsyDS5s",
             "aXZla2l0LlJvb20SMgoLcGFydGljaXBhbnQYBCABKAsyGC5saXZla2l0LlBh",
@@ -34,102 +34,113 @@ namespace LiveKit.Proto {
             "YXRlGAggASgLMhEubGl2ZWtpdC5Kb2JTdGF0ZRIYChBlbmFibGVfcmVjb3Jk",
             "aW5nGAogASgIEhIKCmRlcGxveW1lbnQYCyABKAkSNQoKYXR0cmlidXRlcxgM",
             "IAMoCzIcLmxpdmVraXQuSm9iLkF0dHJpYnV0ZXNFbnRyeUIDwFABEhgKEGVu",
-            "YWJsZV9yZWRhY3Rpb24YDSABKAgSEgoKY3JlYXRlZF9hdBgOIAEoAxoxCg9B",
-            "dHRyaWJ1dGVzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4",
-            "AUIOCgxfcGFydGljaXBhbnQipgIKCEpvYlN0YXRlEiIKBnN0YXR1cxgBIAEo",
-            "DjISLmxpdmVraXQuSm9iU3RhdHVzEg0KBWVycm9yGAIgASgJEhIKCnN0YXJ0",
-            "ZWRfYXQYAyABKAMSEAoIZW5kZWRfYXQYBCABKAMSEgoKdXBkYXRlZF9hdBgF",
-            "IAEoAxIcChRwYXJ0aWNpcGFudF9pZGVudGl0eRgGIAEoCRIeCgl3b3JrZXJf",
-            "aWQYByABKAlCC7pQCHdvcmtlcklEEhwKCGFnZW50X2lkGAggASgJQgq6UAdh",
-            "Z2VudElEEicKBnJlYXNvbhgJIAEoDjIXLmxpdmVraXQuSm9iU3RhdGVSZWFz",
-            "b24SEwoLYWNjZXB0ZWRfYXQYCiABKAMSEwoLYXNzaWduZWRfYXQYCyABKAMi",
-            "+AIKDVdvcmtlck1lc3NhZ2USMgoIcmVnaXN0ZXIYASABKAsyHi5saXZla2l0",
-            "LlJlZ2lzdGVyV29ya2VyUmVxdWVzdEgAEjUKDGF2YWlsYWJpbGl0eRgCIAEo",
-            "CzIdLmxpdmVraXQuQXZhaWxhYmlsaXR5UmVzcG9uc2VIABI0Cg11cGRhdGVf",
-            "d29ya2VyGAMgASgLMhsubGl2ZWtpdC5VcGRhdGVXb3JrZXJTdGF0dXNIABIu",
-            "Cgp1cGRhdGVfam9iGAQgASgLMhgubGl2ZWtpdC5VcGRhdGVKb2JTdGF0dXNI",
-            "ABIjCgRwaW5nGAUgASgLMhMubGl2ZWtpdC5Xb3JrZXJQaW5nSAASMwoMc2lt",
-            "dWxhdGVfam9iGAYgASgLMhsubGl2ZWtpdC5TaW11bGF0ZUpvYlJlcXVlc3RI",
-            "ABIxCgttaWdyYXRlX2pvYhgHIAEoCzIaLmxpdmVraXQuTWlncmF0ZUpvYlJl",
-            "cXVlc3RIAEIJCgdtZXNzYWdlIrYCCg1TZXJ2ZXJNZXNzYWdlEjMKCHJlZ2lz",
-            "dGVyGAEgASgLMh8ubGl2ZWtpdC5SZWdpc3RlcldvcmtlclJlc3BvbnNlSAAS",
-            "NAoMYXZhaWxhYmlsaXR5GAIgASgLMhwubGl2ZWtpdC5BdmFpbGFiaWxpdHlS",
-            "ZXF1ZXN0SAASLAoKYXNzaWdubWVudBgDIAEoCzIWLmxpdmVraXQuSm9iQXNz",
-            "aWdubWVudEgAEi4KC3Rlcm1pbmF0aW9uGAUgASgLMhcubGl2ZWtpdC5Kb2JU",
-            "ZXJtaW5hdGlvbkgAEiMKBHBvbmcYBCABKAsyEy5saXZla2l0LldvcmtlclBv",
-            "bmdIABIsCgdnb19hd2F5GAYgASgLMhkubGl2ZWtpdC5BZ2VudEh0dHAuR29B",
-            "d2F5SABCCQoHbWVzc2FnZSKAAQoSU2ltdWxhdGVKb2JSZXF1ZXN0Eh4KBHR5",
-            "cGUYASABKA4yEC5saXZla2l0LkpvYlR5cGUSGwoEcm9vbRgCIAEoCzINLmxp",
-            "dmVraXQuUm9vbRItCgtwYXJ0aWNpcGFudBgDIAEoCzIYLmxpdmVraXQuUGFy",
-            "dGljaXBhbnRJbmZvIh8KCldvcmtlclBpbmcSEQoJdGltZXN0YW1wGAEgASgD",
-            "IjcKCldvcmtlclBvbmcSFgoObGFzdF90aW1lc3RhbXAYASABKAMSEQoJdGlt",
-            "ZXN0YW1wGAIgASgDIuoCChVSZWdpc3RlcldvcmtlclJlcXVlc3QSHgoEdHlw",
-            "ZRgBIAEoDjIQLmxpdmVraXQuSm9iVHlwZRISCgphZ2VudF9uYW1lGAggASgJ",
-            "Eg8KB3ZlcnNpb24YAyABKAkSFQoNcGluZ19pbnRlcnZhbBgFIAEoDRIWCglu",
-            "YW1lc3BhY2UYBiABKAlIAIgBARI7ChNhbGxvd2VkX3Blcm1pc3Npb25zGAcg",
-            "ASgLMh4ubGl2ZWtpdC5QYXJ0aWNpcGFudFBlcm1pc3Npb24SEgoKZGVwbG95",
-            "bWVudBgJIAEoCRIzCgllbmRwb2ludHMYCiADKAsyIC5saXZla2l0LkFnZW50",
-            "SHR0cC5BZ2VudEVuZHBvaW50EiIKC2luc3RhbmNlX2lkGAsgASgJQg26UApp",
-            "bnN0YW5jZUlEEhkKEWVuZHBvaW50X3Byb3RvY29sGAwgASgNQgwKCl9uYW1l",
-            "c3BhY2VKBAgCEANKBAgEEAUirQEKFlJlZ2lzdGVyV29ya2VyUmVzcG9uc2US",
-            "HgoJd29ya2VyX2lkGAEgASgJQgu6UAh3b3JrZXJJRBIoCgtzZXJ2ZXJfaW5m",
-            "bxgDIAEoCzITLmxpdmVraXQuU2VydmVySW5mbxJDChFlbmRwb2ludF9zZXR0",
-            "aW5ncxgEIAEoCzIoLmxpdmVraXQuQWdlbnRIdHRwLkFnZW50RW5kcG9pbnRT",
-            "ZXR0aW5nc0oECAIQAyJAChFNaWdyYXRlSm9iUmVxdWVzdBIPCgdqb2JfaWRz",
-            "GAIgAygJEhoKBGpvYnMYAyADKAsyDC5saXZla2l0LkpvYiJCChNBdmFpbGFi",
-            "aWxpdHlSZXF1ZXN0EhkKA2pvYhgBIAEoCzIMLmxpdmVraXQuSm9iEhAKCHJl",
-            "c3VtaW5nGAIgASgIIt0CChRBdmFpbGFiaWxpdHlSZXNwb25zZRIYCgZqb2Jf",
-            "aWQYASABKAlCCLpQBWpvYklEEhEKCWF2YWlsYWJsZRgCIAEoCBIXCg9zdXBw",
-            "b3J0c19yZXN1bWUYAyABKAgSEQoJdGVybWluYXRlGAggASgIEhgKEHBhcnRp",
-            "Y2lwYW50X25hbWUYBCABKAkSHAoUcGFydGljaXBhbnRfaWRlbnRpdHkYBSAB",
-            "KAkSHAoUcGFydGljaXBhbnRfbWV0YWRhdGEYBiABKAkSWAoWcGFydGljaXBh",
-            "bnRfYXR0cmlidXRlcxgHIAMoCzI4LmxpdmVraXQuQXZhaWxhYmlsaXR5UmVz",
-            "cG9uc2UuUGFydGljaXBhbnRBdHRyaWJ1dGVzRW50cnkaPAoaUGFydGljaXBh",
-            "bnRBdHRyaWJ1dGVzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJ",
-            "OgI4ASKLAQoPVXBkYXRlSm9iU3RhdHVzEhgKBmpvYl9pZBgBIAEoCUIIulAF",
-            "am9iSUQSIgoGc3RhdHVzGAIgASgOMhIubGl2ZWtpdC5Kb2JTdGF0dXMSDQoF",
-            "ZXJyb3IYAyABKAkSKwoLam9pbl90aW1pbmcYBCABKAsyFi5saXZla2l0Lkpv",
-            "YkpvaW5UaW1pbmci2QEKDUpvYkpvaW5UaW1pbmcSGQoRb2ZmZXJfcmVjZWl2",
-            "ZWRfdXMYASABKAMSEwoLYWNjZXB0ZWRfdXMYAiABKAMSHgoWYXNzaWdubWVu",
-            "dF9yZWNlaXZlZF91cxgDIAEoAxITCgtsYXVuY2hlZF91cxgEIAEoAxITCgts",
-            "YXVuY2hfd2FybRgFIAEoCBIdChVlbnRyeXBvaW50X3N0YXJ0ZWRfdXMYBiAB",
-            "KAMSGQoRY29ubmVjdF9jYWxsZWRfdXMYByABKAMSFAoMY29ubmVjdGVkX3Vz",
-            "GAggASgDIpEBChJVcGRhdGVXb3JrZXJTdGF0dXMSKgoGc3RhdHVzGAEgASgO",
-            "MhUubGl2ZWtpdC5Xb3JrZXJTdGF0dXNIAIgBARIMCgRsb2FkGAMgASgCEhEK",
-            "CWpvYl9jb3VudBgEIAEoDRIQCghkcmFpbmluZxgFIAEoCBILCgNzZXEYBiAB",
-            "KARCCQoHX3N0YXR1c0oECAIQAyJYCg1Kb2JBc3NpZ25tZW50EhkKA2pvYhgB",
-            "IAEoCzIMLmxpdmVraXQuSm9iEhAKA3VybBgCIAEoCUgAiAEBEhIKBXRva2Vu",
-            "GAMgASgJQgPAUAJCBgoEX3VybCIqCg5Kb2JUZXJtaW5hdGlvbhIYCgZqb2Jf",
-            "aWQYASABKAlCCLpQBWpvYklEIrcECglBZ2VudEh0dHAacgoNQWdlbnRFbmRw",
-            "b2ludBIMCgRwYXRoGAEgASgJEg8KB21ldGhvZHMYAiADKAkSMgoEa2luZBgD",
-            "IAEoDjIkLmxpdmVraXQuQWdlbnRIdHRwLkFnZW50RW5kcG9pbnRLaW5kEg4K",
-            "BnB1YmxpYxgEIAEoCBo1ChVBZ2VudEVuZHBvaW50U2V0dGluZ3MSEAoIcHJv",
-            "dG9jb2wYASABKA1KBAgCEANKBAgDEAQaxwEKDlN0cmVhbVByZWFtYmxlEjIK",
-            "BGtpbmQYASABKA4yJC5saXZla2l0LkFnZW50SHR0cC5BZ2VudEVuZHBvaW50",
-            "S2luZBIgCgpyZXF1ZXN0X2lkGAIgASgJQgy6UAlyZXF1ZXN0SUQSEgoKYXV0",
-            "aG9yaXplZBgDIAEoCBINCgVyb3V0ZRgEIAEoCRISCgp0aW1lb3V0X21zGAUg",
-            "ASgNEhgKC2NsaWVudF9hZGRyGAYgASgJQgPAUAESDgoGc2NoZW1lGAcgASgJ",
-            "GhgKBkdvQXdheRIOCgZyZWFzb24YASABKAkiLwoRQWdlbnRFbmRwb2ludEtp",
-            "bmQSDAoIQUVLX0hUVFAQABIMCghBRUtfVEVYVBABImoKE0h0dHBTdHJlYW1S",
-            "ZXNldENvZGUSDQoJSFNSX0FCT1JUEAASDwoLSFNSX1JFRlVTRUQQARIQCgxI",
-            "U1JfSU5URVJOQUwQAhIPCgtIU1JfVElNRU9VVBADEhAKDEhTUl9QUk9UT0NP",
-            "TBAEKjwKB0pvYlR5cGUSCwoHSlRfUk9PTRAAEhAKDEpUX1BVQkxJU0hFUhAB",
-            "EhIKDkpUX1BBUlRJQ0lQQU5UEAIqLQoMV29ya2VyU3RhdHVzEhAKDFdTX0FW",
-            "QUlMQUJMRRAAEgsKB1dTX0ZVTEwQASpcCglKb2JTdGF0dXMSDgoKSlNfUEVO",
-            "RElORxAAEg4KCkpTX1JVTk5JTkcQARIOCgpKU19TVUNDRVNTEAISDQoJSlNf",
-            "RkFJTEVEEAMSEAoMSlNfQ0FOQ0VMTEVEEAQqewoOSm9iU3RhdGVSZWFzb24S",
-            "EwoPSlNSX1VOU1BFQ0lGSUVEEAASEwoPSlNSX05PX0NBUEFDSVRZEAESEwoP",
-            "SlNSX1JPT01fQ0xPU0VEEAISGAoUSlNSX0RJU1BBVENIX0RFTEVURUQQAxIQ",
-            "CgxKU1JfUkVUUllJTkcQBEJGWiNnaXRodWIuY29tL2xpdmVraXQvcHJvdG9j",
-            "b2wvbGl2ZWtpdKoCDUxpdmVLaXQuUHJvdG/qAg5MaXZlS2l0OjpQcm90b2IG",
-            "cHJvdG8z"));
+            "YWJsZV9yZWRhY3Rpb24YDSABKAgSEgoKY3JlYXRlZF9hdBgOIAEoAxIRCgl0",
+            "aHJlYWRfaWQYDyABKAkaMQoPQXR0cmlidXRlc0VudHJ5EgsKA2tleRgBIAEo",
+            "CRINCgV2YWx1ZRgCIAEoCToCOAFCDgoMX3BhcnRpY2lwYW50IsADCghKb2JT",
+            "dGF0ZRIiCgZzdGF0dXMYASABKA4yEi5saXZla2l0LkpvYlN0YXR1cxINCgVl",
+            "cnJvchgCIAEoCRISCgpzdGFydGVkX2F0GAMgASgDEhAKCGVuZGVkX2F0GAQg",
+            "ASgDEhIKCnVwZGF0ZWRfYXQYBSABKAMSHAoUcGFydGljaXBhbnRfaWRlbnRp",
+            "dHkYBiABKAkSHgoJd29ya2VyX2lkGAcgASgJQgu6UAh3b3JrZXJJRBIcCghh",
+            "Z2VudF9pZBgIIAEoCUIKulAHYWdlbnRJRBInCgZyZWFzb24YCSABKA4yFy5s",
+            "aXZla2l0LkpvYlN0YXRlUmVhc29uEhMKC2FjY2VwdGVkX2F0GAogASgDEhMK",
+            "C2Fzc2lnbmVkX2F0GAsgASgDEhAKCGF0dGVtcHRzGAwgASgNEhgKEGZpcnN0",
+            "X3N0YXJ0ZWRfYXQYDSABKAMSIAoYYWdlbnRfZmFpbGVkX2F0dGVtcHRzX25z",
+            "GA4gASgDEhUKDXdvcmtlcnNfYXNrZWQYDyABKA0SGAoQam9pbl9yZXBvcnRl",
+            "ZF9hdBgQIAEoAxIZChFqb2luX2FiYW5kb25lZF9hdBgRIAEoAyK0AwoNV29y",
+            "a2VyTWVzc2FnZRIyCghyZWdpc3RlchgBIAEoCzIeLmxpdmVraXQuUmVnaXN0",
+            "ZXJXb3JrZXJSZXF1ZXN0SAASNQoMYXZhaWxhYmlsaXR5GAIgASgLMh0ubGl2",
+            "ZWtpdC5BdmFpbGFiaWxpdHlSZXNwb25zZUgAEjQKDXVwZGF0ZV93b3JrZXIY",
+            "AyABKAsyGy5saXZla2l0LlVwZGF0ZVdvcmtlclN0YXR1c0gAEi4KCnVwZGF0",
+            "ZV9qb2IYBCABKAsyGC5saXZla2l0LlVwZGF0ZUpvYlN0YXR1c0gAEiMKBHBp",
+            "bmcYBSABKAsyEy5saXZla2l0LldvcmtlclBpbmdIABIzCgxzaW11bGF0ZV9q",
+            "b2IYBiABKAsyGy5saXZla2l0LlNpbXVsYXRlSm9iUmVxdWVzdEgAEjEKC21p",
+            "Z3JhdGVfam9iGAcgASgLMhoubGl2ZWtpdC5NaWdyYXRlSm9iUmVxdWVzdEgA",
+            "EjoKEGNyZWF0ZV9qb2JfdG9rZW4YCCABKAsyHi5saXZla2l0LkNyZWF0ZUpv",
+            "YlRva2VuUmVxdWVzdEgAQgkKB21lc3NhZ2Ui8wIKDVNlcnZlck1lc3NhZ2US",
+            "MwoIcmVnaXN0ZXIYASABKAsyHy5saXZla2l0LlJlZ2lzdGVyV29ya2VyUmVz",
+            "cG9uc2VIABI0CgxhdmFpbGFiaWxpdHkYAiABKAsyHC5saXZla2l0LkF2YWls",
+            "YWJpbGl0eVJlcXVlc3RIABIsCgphc3NpZ25tZW50GAMgASgLMhYubGl2ZWtp",
+            "dC5Kb2JBc3NpZ25tZW50SAASLgoLdGVybWluYXRpb24YBSABKAsyFy5saXZl",
+            "a2l0LkpvYlRlcm1pbmF0aW9uSAASIwoEcG9uZxgEIAEoCzITLmxpdmVraXQu",
+            "V29ya2VyUG9uZ0gAEiwKB2dvX2F3YXkYBiABKAsyGS5saXZla2l0LkFnZW50",
+            "SHR0cC5Hb0F3YXlIABI7ChBjcmVhdGVfam9iX3Rva2VuGAcgASgLMh8ubGl2",
+            "ZWtpdC5DcmVhdGVKb2JUb2tlblJlc3BvbnNlSABCCQoHbWVzc2FnZSKAAQoS",
+            "U2ltdWxhdGVKb2JSZXF1ZXN0Eh4KBHR5cGUYASABKA4yEC5saXZla2l0Lkpv",
+            "YlR5cGUSGwoEcm9vbRgCIAEoCzINLmxpdmVraXQuUm9vbRItCgtwYXJ0aWNp",
+            "cGFudBgDIAEoCzIYLmxpdmVraXQuUGFydGljaXBhbnRJbmZvIh8KCldvcmtl",
+            "clBpbmcSEQoJdGltZXN0YW1wGAEgASgDIjcKCldvcmtlclBvbmcSFgoObGFz",
+            "dF90aW1lc3RhbXAYASABKAMSEQoJdGltZXN0YW1wGAIgASgDIuoCChVSZWdp",
+            "c3RlcldvcmtlclJlcXVlc3QSHgoEdHlwZRgBIAEoDjIQLmxpdmVraXQuSm9i",
+            "VHlwZRISCgphZ2VudF9uYW1lGAggASgJEg8KB3ZlcnNpb24YAyABKAkSFQoN",
+            "cGluZ19pbnRlcnZhbBgFIAEoDRIWCgluYW1lc3BhY2UYBiABKAlIAIgBARI7",
+            "ChNhbGxvd2VkX3Blcm1pc3Npb25zGAcgASgLMh4ubGl2ZWtpdC5QYXJ0aWNp",
+            "cGFudFBlcm1pc3Npb24SEgoKZGVwbG95bWVudBgJIAEoCRIzCgllbmRwb2lu",
+            "dHMYCiADKAsyIC5saXZla2l0LkFnZW50SHR0cC5BZ2VudEVuZHBvaW50EiIK",
+            "C2luc3RhbmNlX2lkGAsgASgJQg26UAppbnN0YW5jZUlEEhkKEWVuZHBvaW50",
+            "X3Byb3RvY29sGAwgASgNQgwKCl9uYW1lc3BhY2VKBAgCEANKBAgEEAUirQEK",
+            "FlJlZ2lzdGVyV29ya2VyUmVzcG9uc2USHgoJd29ya2VyX2lkGAEgASgJQgu6",
+            "UAh3b3JrZXJJRBIoCgtzZXJ2ZXJfaW5mbxgDIAEoCzITLmxpdmVraXQuU2Vy",
+            "dmVySW5mbxJDChFlbmRwb2ludF9zZXR0aW5ncxgEIAEoCzIoLmxpdmVraXQu",
+            "QWdlbnRIdHRwLkFnZW50RW5kcG9pbnRTZXR0aW5nc0oECAIQAyJAChFNaWdy",
+            "YXRlSm9iUmVxdWVzdBIPCgdqb2JfaWRzGAIgAygJEhoKBGpvYnMYAyADKAsy",
+            "DC5saXZla2l0LkpvYiJCChNBdmFpbGFiaWxpdHlSZXF1ZXN0EhkKA2pvYhgB",
+            "IAEoCzIMLmxpdmVraXQuSm9iEhAKCHJlc3VtaW5nGAIgASgIIt0CChRBdmFp",
+            "bGFiaWxpdHlSZXNwb25zZRIYCgZqb2JfaWQYASABKAlCCLpQBWpvYklEEhEK",
+            "CWF2YWlsYWJsZRgCIAEoCBIXCg9zdXBwb3J0c19yZXN1bWUYAyABKAgSEQoJ",
+            "dGVybWluYXRlGAggASgIEhgKEHBhcnRpY2lwYW50X25hbWUYBCABKAkSHAoU",
+            "cGFydGljaXBhbnRfaWRlbnRpdHkYBSABKAkSHAoUcGFydGljaXBhbnRfbWV0",
+            "YWRhdGEYBiABKAkSWAoWcGFydGljaXBhbnRfYXR0cmlidXRlcxgHIAMoCzI4",
+            "LmxpdmVraXQuQXZhaWxhYmlsaXR5UmVzcG9uc2UuUGFydGljaXBhbnRBdHRy",
+            "aWJ1dGVzRW50cnkaPAoaUGFydGljaXBhbnRBdHRyaWJ1dGVzRW50cnkSCwoD",
+            "a2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ASKLAQoPVXBkYXRlSm9iU3Rh",
+            "dHVzEhgKBmpvYl9pZBgBIAEoCUIIulAFam9iSUQSIgoGc3RhdHVzGAIgASgO",
+            "MhIubGl2ZWtpdC5Kb2JTdGF0dXMSDQoFZXJyb3IYAyABKAkSKwoLam9pbl90",
+            "aW1pbmcYBCABKAsyFi5saXZla2l0LkpvYkpvaW5UaW1pbmci2QEKDUpvYkpv",
+            "aW5UaW1pbmcSGQoRb2ZmZXJfcmVjZWl2ZWRfdXMYASABKAMSEwoLYWNjZXB0",
+            "ZWRfdXMYAiABKAMSHgoWYXNzaWdubWVudF9yZWNlaXZlZF91cxgDIAEoAxIT",
+            "CgtsYXVuY2hlZF91cxgEIAEoAxITCgtsYXVuY2hfd2FybRgFIAEoCBIdChVl",
+            "bnRyeXBvaW50X3N0YXJ0ZWRfdXMYBiABKAMSGQoRY29ubmVjdF9jYWxsZWRf",
+            "dXMYByABKAMSFAoMY29ubmVjdGVkX3VzGAggASgDIpEBChJVcGRhdGVXb3Jr",
+            "ZXJTdGF0dXMSKgoGc3RhdHVzGAEgASgOMhUubGl2ZWtpdC5Xb3JrZXJTdGF0",
+            "dXNIAIgBARIMCgRsb2FkGAMgASgCEhEKCWpvYl9jb3VudBgEIAEoDRIQCghk",
+            "cmFpbmluZxgFIAEoCBILCgNzZXEYBiABKARCCQoHX3N0YXR1c0oECAIQAyJY",
+            "Cg1Kb2JBc3NpZ25tZW50EhkKA2pvYhgBIAEoCzIMLmxpdmVraXQuSm9iEhAK",
+            "A3VybBgCIAEoCUgAiAEBEhIKBXRva2VuGAMgASgJQgPAUAJCBgoEX3VybCIq",
+            "Cg5Kb2JUZXJtaW5hdGlvbhIYCgZqb2JfaWQYASABKAlCCLpQBWpvYklEImMK",
+            "FUNyZWF0ZUpvYlRva2VuUmVxdWVzdBIgCgpyZXF1ZXN0X2lkGAEgASgJQgy6",
+            "UAlyZXF1ZXN0SUQSGAoGam9iX2lkGAIgASgJQgi6UAVqb2JJRBIOCgZjbGFp",
+            "bXMYAyABKAkicQoWQ3JlYXRlSm9iVG9rZW5SZXNwb25zZRIgCgpyZXF1ZXN0",
+            "X2lkGAEgASgJQgy6UAlyZXF1ZXN0SUQSEgoFdG9rZW4YAiABKAlCA8BQAhIS",
+            "CgpleHBpcmVzX2F0GAMgASgDEg0KBWVycm9yGAQgASgJIrcECglBZ2VudEh0",
+            "dHAacgoNQWdlbnRFbmRwb2ludBIMCgRwYXRoGAEgASgJEg8KB21ldGhvZHMY",
+            "AiADKAkSMgoEa2luZBgDIAEoDjIkLmxpdmVraXQuQWdlbnRIdHRwLkFnZW50",
+            "RW5kcG9pbnRLaW5kEg4KBnB1YmxpYxgEIAEoCBo1ChVBZ2VudEVuZHBvaW50",
+            "U2V0dGluZ3MSEAoIcHJvdG9jb2wYASABKA1KBAgCEANKBAgDEAQaxwEKDlN0",
+            "cmVhbVByZWFtYmxlEjIKBGtpbmQYASABKA4yJC5saXZla2l0LkFnZW50SHR0",
+            "cC5BZ2VudEVuZHBvaW50S2luZBIgCgpyZXF1ZXN0X2lkGAIgASgJQgy6UAly",
+            "ZXF1ZXN0SUQSEgoKYXV0aG9yaXplZBgDIAEoCBINCgVyb3V0ZRgEIAEoCRIS",
+            "Cgp0aW1lb3V0X21zGAUgASgNEhgKC2NsaWVudF9hZGRyGAYgASgJQgPAUAES",
+            "DgoGc2NoZW1lGAcgASgJGhgKBkdvQXdheRIOCgZyZWFzb24YASABKAkiLwoR",
+            "QWdlbnRFbmRwb2ludEtpbmQSDAoIQUVLX0hUVFAQABIMCghBRUtfVEVYVBAB",
+            "ImoKE0h0dHBTdHJlYW1SZXNldENvZGUSDQoJSFNSX0FCT1JUEAASDwoLSFNS",
+            "X1JFRlVTRUQQARIQCgxIU1JfSU5URVJOQUwQAhIPCgtIU1JfVElNRU9VVBAD",
+            "EhAKDEhTUl9QUk9UT0NPTBAEKjwKB0pvYlR5cGUSCwoHSlRfUk9PTRAAEhAK",
+            "DEpUX1BVQkxJU0hFUhABEhIKDkpUX1BBUlRJQ0lQQU5UEAIqLQoMV29ya2Vy",
+            "U3RhdHVzEhAKDFdTX0FWQUlMQUJMRRAAEgsKB1dTX0ZVTEwQASpcCglKb2JT",
+            "dGF0dXMSDgoKSlNfUEVORElORxAAEg4KCkpTX1JVTk5JTkcQARIOCgpKU19T",
+            "VUNDRVNTEAISDQoJSlNfRkFJTEVEEAMSEAoMSlNfQ0FOQ0VMTEVEEAQqewoO",
+            "Sm9iU3RhdGVSZWFzb24SEwoPSlNSX1VOU1BFQ0lGSUVEEAASEwoPSlNSX05P",
+            "X0NBUEFDSVRZEAESEwoPSlNSX1JPT01fQ0xPU0VEEAISGAoUSlNSX0RJU1BB",
+            "VENIX0RFTEVURUQQAxIQCgxKU1JfUkVUUllJTkcQBEJGWiNnaXRodWIuY29t",
+            "L2xpdmVraXQvcHJvdG9jb2wvbGl2ZWtpdKoCDUxpdmVLaXQuUHJvdG/qAg5M",
+            "aXZlS2l0OjpQcm90b2IGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::LiveKit.Proto.LivekitModelsReflection.Descriptor, global::LiveKit.Proto.OptionsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::LiveKit.Proto.JobType), typeof(global::LiveKit.Proto.WorkerStatus), typeof(global::LiveKit.Proto.JobStatus), typeof(global::LiveKit.Proto.JobStateReason), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.Job), global::LiveKit.Proto.Job.Parser, new[]{ "Id", "DispatchId", "Type", "Room", "Participant", "Namespace", "Metadata", "AgentName", "State", "EnableRecording", "Deployment", "Attributes", "EnableRedaction", "CreatedAt" }, new[]{ "Participant" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.JobState), global::LiveKit.Proto.JobState.Parser, new[]{ "Status", "Error", "StartedAt", "EndedAt", "UpdatedAt", "ParticipantIdentity", "WorkerId", "AgentId", "Reason", "AcceptedAt", "AssignedAt" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.WorkerMessage), global::LiveKit.Proto.WorkerMessage.Parser, new[]{ "Register", "Availability", "UpdateWorker", "UpdateJob", "Ping", "SimulateJob", "MigrateJob" }, new[]{ "Message" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.ServerMessage), global::LiveKit.Proto.ServerMessage.Parser, new[]{ "Register", "Availability", "Assignment", "Termination", "Pong", "GoAway" }, new[]{ "Message" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.Job), global::LiveKit.Proto.Job.Parser, new[]{ "Id", "DispatchId", "Type", "Room", "Participant", "Namespace", "Metadata", "AgentName", "State", "EnableRecording", "Deployment", "Attributes", "EnableRedaction", "CreatedAt", "ThreadId" }, new[]{ "Participant" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.JobState), global::LiveKit.Proto.JobState.Parser, new[]{ "Status", "Error", "StartedAt", "EndedAt", "UpdatedAt", "ParticipantIdentity", "WorkerId", "AgentId", "Reason", "AcceptedAt", "AssignedAt", "Attempts", "FirstStartedAt", "AgentFailedAttemptsNs", "WorkersAsked", "JoinReportedAt", "JoinAbandonedAt" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.WorkerMessage), global::LiveKit.Proto.WorkerMessage.Parser, new[]{ "Register", "Availability", "UpdateWorker", "UpdateJob", "Ping", "SimulateJob", "MigrateJob", "CreateJobToken" }, new[]{ "Message" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.ServerMessage), global::LiveKit.Proto.ServerMessage.Parser, new[]{ "Register", "Availability", "Assignment", "Termination", "Pong", "GoAway", "CreateJobToken" }, new[]{ "Message" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.SimulateJobRequest), global::LiveKit.Proto.SimulateJobRequest.Parser, new[]{ "Type", "Room", "Participant" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.WorkerPing), global::LiveKit.Proto.WorkerPing.Parser, new[]{ "Timestamp" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.WorkerPong), global::LiveKit.Proto.WorkerPong.Parser, new[]{ "LastTimestamp", "Timestamp" }, null, null, null, null),
@@ -143,6 +154,8 @@ namespace LiveKit.Proto {
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.UpdateWorkerStatus), global::LiveKit.Proto.UpdateWorkerStatus.Parser, new[]{ "Status", "Load", "JobCount", "Draining", "Seq" }, new[]{ "Status" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.JobAssignment), global::LiveKit.Proto.JobAssignment.Parser, new[]{ "Job", "Url", "Token" }, new[]{ "Url" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.JobTermination), global::LiveKit.Proto.JobTermination.Parser, new[]{ "JobId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.CreateJobTokenRequest), global::LiveKit.Proto.CreateJobTokenRequest.Parser, new[]{ "RequestId", "JobId", "Claims" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.CreateJobTokenResponse), global::LiveKit.Proto.CreateJobTokenResponse.Parser, new[]{ "RequestId", "Token", "ExpiresAt", "Error" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentHttp), global::LiveKit.Proto.AgentHttp.Parser, null, null, new[]{ typeof(global::LiveKit.Proto.AgentHttp.Types.AgentEndpointKind), typeof(global::LiveKit.Proto.AgentHttp.Types.HttpStreamResetCode) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentHttp.Types.AgentEndpoint), global::LiveKit.Proto.AgentHttp.Types.AgentEndpoint.Parser, new[]{ "Path", "Methods", "Kind", "Public" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentHttp.Types.AgentEndpointSettings), global::LiveKit.Proto.AgentHttp.Types.AgentEndpointSettings.Parser, new[]{ "Protocol" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentHttp.Types.StreamPreamble), global::LiveKit.Proto.AgentHttp.Types.StreamPreamble.Parser, new[]{ "Kind", "RequestId", "Authorized", "Route", "TimeoutMs", "ClientAddr", "Scheme" }, null, null, null, null),
@@ -247,6 +260,7 @@ namespace LiveKit.Proto {
       attributes_ = other.attributes_.Clone();
       enableRedaction_ = other.enableRedaction_;
       createdAt_ = other.createdAt_;
+      threadId_ = other.threadId_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -427,6 +441,22 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "thread_id" field.</summary>
+    public const int ThreadIdFieldNumber = 15;
+    private string threadId_ = "";
+    /// <summary>
+    /// The agent thread (an AT_ id, see agent/livekit_agent_thread.proto) the dispatched job's
+    /// call reads and writes. Empty means the call keeps no durable thread.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ThreadId {
+      get { return threadId_; }
+      set {
+        threadId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -456,6 +486,7 @@ namespace LiveKit.Proto {
       if (!Attributes.Equals(other.Attributes)) return false;
       if (EnableRedaction != other.EnableRedaction) return false;
       if (CreatedAt != other.CreatedAt) return false;
+      if (ThreadId != other.ThreadId) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -477,6 +508,7 @@ namespace LiveKit.Proto {
       hash ^= Attributes.GetHashCode();
       if (EnableRedaction != false) hash ^= EnableRedaction.GetHashCode();
       if (CreatedAt != 0L) hash ^= CreatedAt.GetHashCode();
+      if (ThreadId.Length != 0) hash ^= ThreadId.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -548,6 +580,10 @@ namespace LiveKit.Proto {
         output.WriteRawTag(112);
         output.WriteInt64(CreatedAt);
       }
+      if (ThreadId.Length != 0) {
+        output.WriteRawTag(122);
+        output.WriteString(ThreadId);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -611,6 +647,10 @@ namespace LiveKit.Proto {
         output.WriteRawTag(112);
         output.WriteInt64(CreatedAt);
       }
+      if (ThreadId.Length != 0) {
+        output.WriteRawTag(122);
+        output.WriteString(ThreadId);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -660,6 +700,9 @@ namespace LiveKit.Proto {
       }
       if (CreatedAt != 0L) {
         size += 1 + pb::CodedOutputStream.ComputeInt64Size(CreatedAt);
+      }
+      if (ThreadId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ThreadId);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -721,6 +764,9 @@ namespace LiveKit.Proto {
       }
       if (other.CreatedAt != 0L) {
         CreatedAt = other.CreatedAt;
+      }
+      if (other.ThreadId.Length != 0) {
+        ThreadId = other.ThreadId;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -804,6 +850,10 @@ namespace LiveKit.Proto {
           }
           case 112: {
             CreatedAt = input.ReadInt64();
+            break;
+          }
+          case 122: {
+            ThreadId = input.ReadString();
             break;
           }
         }
@@ -890,6 +940,10 @@ namespace LiveKit.Proto {
             CreatedAt = input.ReadInt64();
             break;
           }
+          case 122: {
+            ThreadId = input.ReadString();
+            break;
+          }
         }
       }
     }
@@ -943,6 +997,12 @@ namespace LiveKit.Proto {
       reason_ = other.reason_;
       acceptedAt_ = other.acceptedAt_;
       assignedAt_ = other.assignedAt_;
+      attempts_ = other.attempts_;
+      firstStartedAt_ = other.firstStartedAt_;
+      agentFailedAttemptsNs_ = other.agentFailedAttemptsNs_;
+      workersAsked_ = other.workersAsked_;
+      joinReportedAt_ = other.joinReportedAt_;
+      joinAbandonedAt_ = other.joinAbandonedAt_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1093,6 +1153,101 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "attempts" field.</summary>
+    public const int AttemptsFieldNumber = 12;
+    private uint attempts_;
+    /// <summary>
+    /// attempts assigned to a worker so far, the current one included
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public uint Attempts {
+      get { return attempts_; }
+      set {
+        attempts_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "first_started_at" field.</summary>
+    public const int FirstStartedAtFieldNumber = 13;
+    private long firstStartedAt_;
+    /// <summary>
+    /// started_at of the first attempt assigned to a worker, in Unix nanoseconds
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long FirstStartedAt {
+      get { return firstStartedAt_; }
+      set {
+        firstStartedAt_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "agent_failed_attempts_ns" field.</summary>
+    public const int AgentFailedAttemptsNsFieldNumber = 14;
+    private long agentFailedAttemptsNs_;
+    /// <summary>
+    /// time spent in attempts the agent's own code failed before the agent
+    /// joined, as an entrypoint that fails before it connects: from each such
+    /// attempt's start to the next attempt's start, in nanoseconds
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long AgentFailedAttemptsNs {
+      get { return agentFailedAttemptsNs_; }
+      set {
+        agentFailedAttemptsNs_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "workers_asked" field.</summary>
+    public const int WorkersAskedFieldNumber = 15;
+    private uint workersAsked_;
+    /// <summary>
+    /// workers asked to take this attempt, the one that took it included
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public uint WorkersAsked {
+      get { return workersAsked_; }
+      set {
+        workersAsked_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "join_reported_at" field.</summary>
+    public const int JoinReportedAtFieldNumber = 16;
+    private long joinReportedAt_;
+    /// <summary>
+    /// when a room node wrote the job's join report as connected, cancelled or
+    /// failed, in Unix nanoseconds. Another room node does not write it again.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long JoinReportedAt {
+      get { return joinReportedAt_; }
+      set {
+        joinReportedAt_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "join_abandoned_at" field.</summary>
+    public const int JoinAbandonedAtFieldNumber = 17;
+    private long joinAbandonedAt_;
+    /// <summary>
+    /// when a room node wrote the job's join report as an abandoned join that
+    /// counts, in Unix nanoseconds. Another room node does not write a second
+    /// abandoned join, but still writes a connected one.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long JoinAbandonedAt {
+      get { return joinAbandonedAt_; }
+      set {
+        joinAbandonedAt_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1119,6 +1274,12 @@ namespace LiveKit.Proto {
       if (Reason != other.Reason) return false;
       if (AcceptedAt != other.AcceptedAt) return false;
       if (AssignedAt != other.AssignedAt) return false;
+      if (Attempts != other.Attempts) return false;
+      if (FirstStartedAt != other.FirstStartedAt) return false;
+      if (AgentFailedAttemptsNs != other.AgentFailedAttemptsNs) return false;
+      if (WorkersAsked != other.WorkersAsked) return false;
+      if (JoinReportedAt != other.JoinReportedAt) return false;
+      if (JoinAbandonedAt != other.JoinAbandonedAt) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1137,6 +1298,12 @@ namespace LiveKit.Proto {
       if (Reason != global::LiveKit.Proto.JobStateReason.JsrUnspecified) hash ^= Reason.GetHashCode();
       if (AcceptedAt != 0L) hash ^= AcceptedAt.GetHashCode();
       if (AssignedAt != 0L) hash ^= AssignedAt.GetHashCode();
+      if (Attempts != 0) hash ^= Attempts.GetHashCode();
+      if (FirstStartedAt != 0L) hash ^= FirstStartedAt.GetHashCode();
+      if (AgentFailedAttemptsNs != 0L) hash ^= AgentFailedAttemptsNs.GetHashCode();
+      if (WorkersAsked != 0) hash ^= WorkersAsked.GetHashCode();
+      if (JoinReportedAt != 0L) hash ^= JoinReportedAt.GetHashCode();
+      if (JoinAbandonedAt != 0L) hash ^= JoinAbandonedAt.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1199,6 +1366,30 @@ namespace LiveKit.Proto {
         output.WriteRawTag(88);
         output.WriteInt64(AssignedAt);
       }
+      if (Attempts != 0) {
+        output.WriteRawTag(96);
+        output.WriteUInt32(Attempts);
+      }
+      if (FirstStartedAt != 0L) {
+        output.WriteRawTag(104);
+        output.WriteInt64(FirstStartedAt);
+      }
+      if (AgentFailedAttemptsNs != 0L) {
+        output.WriteRawTag(112);
+        output.WriteInt64(AgentFailedAttemptsNs);
+      }
+      if (WorkersAsked != 0) {
+        output.WriteRawTag(120);
+        output.WriteUInt32(WorkersAsked);
+      }
+      if (JoinReportedAt != 0L) {
+        output.WriteRawTag(128, 1);
+        output.WriteInt64(JoinReportedAt);
+      }
+      if (JoinAbandonedAt != 0L) {
+        output.WriteRawTag(136, 1);
+        output.WriteInt64(JoinAbandonedAt);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1253,6 +1444,30 @@ namespace LiveKit.Proto {
         output.WriteRawTag(88);
         output.WriteInt64(AssignedAt);
       }
+      if (Attempts != 0) {
+        output.WriteRawTag(96);
+        output.WriteUInt32(Attempts);
+      }
+      if (FirstStartedAt != 0L) {
+        output.WriteRawTag(104);
+        output.WriteInt64(FirstStartedAt);
+      }
+      if (AgentFailedAttemptsNs != 0L) {
+        output.WriteRawTag(112);
+        output.WriteInt64(AgentFailedAttemptsNs);
+      }
+      if (WorkersAsked != 0) {
+        output.WriteRawTag(120);
+        output.WriteUInt32(WorkersAsked);
+      }
+      if (JoinReportedAt != 0L) {
+        output.WriteRawTag(128, 1);
+        output.WriteInt64(JoinReportedAt);
+      }
+      if (JoinAbandonedAt != 0L) {
+        output.WriteRawTag(136, 1);
+        output.WriteInt64(JoinAbandonedAt);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1295,6 +1510,24 @@ namespace LiveKit.Proto {
       }
       if (AssignedAt != 0L) {
         size += 1 + pb::CodedOutputStream.ComputeInt64Size(AssignedAt);
+      }
+      if (Attempts != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeUInt32Size(Attempts);
+      }
+      if (FirstStartedAt != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(FirstStartedAt);
+      }
+      if (AgentFailedAttemptsNs != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(AgentFailedAttemptsNs);
+      }
+      if (WorkersAsked != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeUInt32Size(WorkersAsked);
+      }
+      if (JoinReportedAt != 0L) {
+        size += 2 + pb::CodedOutputStream.ComputeInt64Size(JoinReportedAt);
+      }
+      if (JoinAbandonedAt != 0L) {
+        size += 2 + pb::CodedOutputStream.ComputeInt64Size(JoinAbandonedAt);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1340,6 +1573,24 @@ namespace LiveKit.Proto {
       }
       if (other.AssignedAt != 0L) {
         AssignedAt = other.AssignedAt;
+      }
+      if (other.Attempts != 0) {
+        Attempts = other.Attempts;
+      }
+      if (other.FirstStartedAt != 0L) {
+        FirstStartedAt = other.FirstStartedAt;
+      }
+      if (other.AgentFailedAttemptsNs != 0L) {
+        AgentFailedAttemptsNs = other.AgentFailedAttemptsNs;
+      }
+      if (other.WorkersAsked != 0) {
+        WorkersAsked = other.WorkersAsked;
+      }
+      if (other.JoinReportedAt != 0L) {
+        JoinReportedAt = other.JoinReportedAt;
+      }
+      if (other.JoinAbandonedAt != 0L) {
+        JoinAbandonedAt = other.JoinAbandonedAt;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -1404,6 +1655,30 @@ namespace LiveKit.Proto {
             AssignedAt = input.ReadInt64();
             break;
           }
+          case 96: {
+            Attempts = input.ReadUInt32();
+            break;
+          }
+          case 104: {
+            FirstStartedAt = input.ReadInt64();
+            break;
+          }
+          case 112: {
+            AgentFailedAttemptsNs = input.ReadInt64();
+            break;
+          }
+          case 120: {
+            WorkersAsked = input.ReadUInt32();
+            break;
+          }
+          case 128: {
+            JoinReportedAt = input.ReadInt64();
+            break;
+          }
+          case 136: {
+            JoinAbandonedAt = input.ReadInt64();
+            break;
+          }
         }
       }
     #endif
@@ -1465,6 +1740,30 @@ namespace LiveKit.Proto {
           }
           case 88: {
             AssignedAt = input.ReadInt64();
+            break;
+          }
+          case 96: {
+            Attempts = input.ReadUInt32();
+            break;
+          }
+          case 104: {
+            FirstStartedAt = input.ReadInt64();
+            break;
+          }
+          case 112: {
+            AgentFailedAttemptsNs = input.ReadInt64();
+            break;
+          }
+          case 120: {
+            WorkersAsked = input.ReadUInt32();
+            break;
+          }
+          case 128: {
+            JoinReportedAt = input.ReadInt64();
+            break;
+          }
+          case 136: {
+            JoinAbandonedAt = input.ReadInt64();
             break;
           }
         }
@@ -1533,6 +1832,9 @@ namespace LiveKit.Proto {
           break;
         case MessageOneofCase.MigrateJob:
           MigrateJob = other.MigrateJob.Clone();
+          break;
+        case MessageOneofCase.CreateJobToken:
+          CreateJobToken = other.CreateJobToken.Clone();
           break;
       }
 
@@ -1641,6 +1943,21 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "create_job_token" field.</summary>
+    public const int CreateJobTokenFieldNumber = 8;
+    /// <summary>
+    /// a running job asks the server to sign an access token for it
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.CreateJobTokenRequest CreateJobToken {
+      get { return messageCase_ == MessageOneofCase.CreateJobToken ? (global::LiveKit.Proto.CreateJobTokenRequest) message_ : null; }
+      set {
+        message_ = value;
+        messageCase_ = value == null ? MessageOneofCase.None : MessageOneofCase.CreateJobToken;
+      }
+    }
+
     private object message_;
     /// <summary>Enum of possible cases for the "message" oneof.</summary>
     public enum MessageOneofCase {
@@ -1652,6 +1969,7 @@ namespace LiveKit.Proto {
       Ping = 5,
       SimulateJob = 6,
       MigrateJob = 7,
+      CreateJobToken = 8,
     }
     private MessageOneofCase messageCase_ = MessageOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1689,6 +2007,7 @@ namespace LiveKit.Proto {
       if (!object.Equals(Ping, other.Ping)) return false;
       if (!object.Equals(SimulateJob, other.SimulateJob)) return false;
       if (!object.Equals(MigrateJob, other.MigrateJob)) return false;
+      if (!object.Equals(CreateJobToken, other.CreateJobToken)) return false;
       if (MessageCase != other.MessageCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -1704,6 +2023,7 @@ namespace LiveKit.Proto {
       if (messageCase_ == MessageOneofCase.Ping) hash ^= Ping.GetHashCode();
       if (messageCase_ == MessageOneofCase.SimulateJob) hash ^= SimulateJob.GetHashCode();
       if (messageCase_ == MessageOneofCase.MigrateJob) hash ^= MigrateJob.GetHashCode();
+      if (messageCase_ == MessageOneofCase.CreateJobToken) hash ^= CreateJobToken.GetHashCode();
       hash ^= (int) messageCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -1751,6 +2071,10 @@ namespace LiveKit.Proto {
         output.WriteRawTag(58);
         output.WriteMessage(MigrateJob);
       }
+      if (messageCase_ == MessageOneofCase.CreateJobToken) {
+        output.WriteRawTag(66);
+        output.WriteMessage(CreateJobToken);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1789,6 +2113,10 @@ namespace LiveKit.Proto {
         output.WriteRawTag(58);
         output.WriteMessage(MigrateJob);
       }
+      if (messageCase_ == MessageOneofCase.CreateJobToken) {
+        output.WriteRawTag(66);
+        output.WriteMessage(CreateJobToken);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1819,6 +2147,9 @@ namespace LiveKit.Proto {
       }
       if (messageCase_ == MessageOneofCase.MigrateJob) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(MigrateJob);
+      }
+      if (messageCase_ == MessageOneofCase.CreateJobToken) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateJobToken);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1874,6 +2205,12 @@ namespace LiveKit.Proto {
             MigrateJob = new global::LiveKit.Proto.MigrateJobRequest();
           }
           MigrateJob.MergeFrom(other.MigrateJob);
+          break;
+        case MessageOneofCase.CreateJobToken:
+          if (CreateJobToken == null) {
+            CreateJobToken = new global::LiveKit.Proto.CreateJobTokenRequest();
+          }
+          CreateJobToken.MergeFrom(other.CreateJobToken);
           break;
       }
 
@@ -1959,6 +2296,15 @@ namespace LiveKit.Proto {
             MigrateJob = subBuilder;
             break;
           }
+          case 66: {
+            global::LiveKit.Proto.CreateJobTokenRequest subBuilder = new global::LiveKit.Proto.CreateJobTokenRequest();
+            if (messageCase_ == MessageOneofCase.CreateJobToken) {
+              subBuilder.MergeFrom(CreateJobToken);
+            }
+            input.ReadMessage(subBuilder);
+            CreateJobToken = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -2041,6 +2387,15 @@ namespace LiveKit.Proto {
             MigrateJob = subBuilder;
             break;
           }
+          case 66: {
+            global::LiveKit.Proto.CreateJobTokenRequest subBuilder = new global::LiveKit.Proto.CreateJobTokenRequest();
+            if (messageCase_ == MessageOneofCase.CreateJobToken) {
+              subBuilder.MergeFrom(CreateJobToken);
+            }
+            input.ReadMessage(subBuilder);
+            CreateJobToken = subBuilder;
+            break;
+          }
         }
       }
     }
@@ -2104,6 +2459,9 @@ namespace LiveKit.Proto {
           break;
         case MessageOneofCase.GoAway:
           GoAway = other.GoAway.Clone();
+          break;
+        case MessageOneofCase.CreateJobToken:
+          CreateJobToken = other.CreateJobToken.Clone();
           break;
       }
 
@@ -2198,6 +2556,18 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "create_job_token" field.</summary>
+    public const int CreateJobTokenFieldNumber = 7;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.CreateJobTokenResponse CreateJobToken {
+      get { return messageCase_ == MessageOneofCase.CreateJobToken ? (global::LiveKit.Proto.CreateJobTokenResponse) message_ : null; }
+      set {
+        message_ = value;
+        messageCase_ = value == null ? MessageOneofCase.None : MessageOneofCase.CreateJobToken;
+      }
+    }
+
     private object message_;
     /// <summary>Enum of possible cases for the "message" oneof.</summary>
     public enum MessageOneofCase {
@@ -2208,6 +2578,7 @@ namespace LiveKit.Proto {
       Termination = 5,
       Pong = 4,
       GoAway = 6,
+      CreateJobToken = 7,
     }
     private MessageOneofCase messageCase_ = MessageOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2244,6 +2615,7 @@ namespace LiveKit.Proto {
       if (!object.Equals(Termination, other.Termination)) return false;
       if (!object.Equals(Pong, other.Pong)) return false;
       if (!object.Equals(GoAway, other.GoAway)) return false;
+      if (!object.Equals(CreateJobToken, other.CreateJobToken)) return false;
       if (MessageCase != other.MessageCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -2258,6 +2630,7 @@ namespace LiveKit.Proto {
       if (messageCase_ == MessageOneofCase.Termination) hash ^= Termination.GetHashCode();
       if (messageCase_ == MessageOneofCase.Pong) hash ^= Pong.GetHashCode();
       if (messageCase_ == MessageOneofCase.GoAway) hash ^= GoAway.GetHashCode();
+      if (messageCase_ == MessageOneofCase.CreateJobToken) hash ^= CreateJobToken.GetHashCode();
       hash ^= (int) messageCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -2301,6 +2674,10 @@ namespace LiveKit.Proto {
         output.WriteRawTag(50);
         output.WriteMessage(GoAway);
       }
+      if (messageCase_ == MessageOneofCase.CreateJobToken) {
+        output.WriteRawTag(58);
+        output.WriteMessage(CreateJobToken);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2335,6 +2712,10 @@ namespace LiveKit.Proto {
         output.WriteRawTag(50);
         output.WriteMessage(GoAway);
       }
+      if (messageCase_ == MessageOneofCase.CreateJobToken) {
+        output.WriteRawTag(58);
+        output.WriteMessage(CreateJobToken);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2362,6 +2743,9 @@ namespace LiveKit.Proto {
       }
       if (messageCase_ == MessageOneofCase.GoAway) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(GoAway);
+      }
+      if (messageCase_ == MessageOneofCase.CreateJobToken) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateJobToken);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2411,6 +2795,12 @@ namespace LiveKit.Proto {
             GoAway = new global::LiveKit.Proto.AgentHttp.Types.GoAway();
           }
           GoAway.MergeFrom(other.GoAway);
+          break;
+        case MessageOneofCase.CreateJobToken:
+          if (CreateJobToken == null) {
+            CreateJobToken = new global::LiveKit.Proto.CreateJobTokenResponse();
+          }
+          CreateJobToken.MergeFrom(other.CreateJobToken);
           break;
       }
 
@@ -2487,6 +2877,15 @@ namespace LiveKit.Proto {
             GoAway = subBuilder;
             break;
           }
+          case 58: {
+            global::LiveKit.Proto.CreateJobTokenResponse subBuilder = new global::LiveKit.Proto.CreateJobTokenResponse();
+            if (messageCase_ == MessageOneofCase.CreateJobToken) {
+              subBuilder.MergeFrom(CreateJobToken);
+            }
+            input.ReadMessage(subBuilder);
+            CreateJobToken = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -2558,6 +2957,15 @@ namespace LiveKit.Proto {
             }
             input.ReadMessage(subBuilder);
             GoAway = subBuilder;
+            break;
+          }
+          case 58: {
+            global::LiveKit.Proto.CreateJobTokenResponse subBuilder = new global::LiveKit.Proto.CreateJobTokenResponse();
+            if (messageCase_ == MessageOneofCase.CreateJobToken) {
+              subBuilder.MergeFrom(CreateJobToken);
+            }
+            input.ReadMessage(subBuilder);
+            CreateJobToken = subBuilder;
             break;
           }
         }
@@ -6730,6 +7138,600 @@ namespace LiveKit.Proto {
 
   }
 
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreateJobTokenRequest : pb::IMessage<CreateJobTokenRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreateJobTokenRequest> _parser = new pb::MessageParser<CreateJobTokenRequest>(() => new CreateJobTokenRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreateJobTokenRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::LiveKit.Proto.LivekitAgentReflection.Descriptor.MessageTypes[17]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateJobTokenRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateJobTokenRequest(CreateJobTokenRequest other) : this() {
+      requestId_ = other.requestId_;
+      jobId_ = other.jobId_;
+      claims_ = other.claims_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateJobTokenRequest Clone() {
+      return new CreateJobTokenRequest(this);
+    }
+
+    /// <summary>Field number for the "request_id" field.</summary>
+    public const int RequestIdFieldNumber = 1;
+    private string requestId_ = "";
+    /// <summary>
+    /// echoed in the response
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RequestId {
+      get { return requestId_; }
+      set {
+        requestId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "job_id" field.</summary>
+    public const int JobIdFieldNumber = 2;
+    private string jobId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string JobId {
+      get { return jobId_; }
+      set {
+        jobId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "claims" field.</summary>
+    public const int ClaimsFieldNumber = 3;
+    private string claims_ = "";
+    /// <summary>
+    /// The claims of the token the job wants, as JSON, in the same shape as an
+    /// access token's payload: identity, name, attributes, video, sip, and so on.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Claims {
+      get { return claims_; }
+      set {
+        claims_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreateJobTokenRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreateJobTokenRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (RequestId != other.RequestId) return false;
+      if (JobId != other.JobId) return false;
+      if (Claims != other.Claims) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (RequestId.Length != 0) hash ^= RequestId.GetHashCode();
+      if (JobId.Length != 0) hash ^= JobId.GetHashCode();
+      if (Claims.Length != 0) hash ^= Claims.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(RequestId);
+      }
+      if (JobId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(JobId);
+      }
+      if (Claims.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Claims);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(RequestId);
+      }
+      if (JobId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(JobId);
+      }
+      if (Claims.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Claims);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (RequestId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RequestId);
+      }
+      if (JobId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(JobId);
+      }
+      if (Claims.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Claims);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreateJobTokenRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.RequestId.Length != 0) {
+        RequestId = other.RequestId;
+      }
+      if (other.JobId.Length != 0) {
+        JobId = other.JobId;
+      }
+      if (other.Claims.Length != 0) {
+        Claims = other.Claims;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            RequestId = input.ReadString();
+            break;
+          }
+          case 18: {
+            JobId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Claims = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            RequestId = input.ReadString();
+            break;
+          }
+          case 18: {
+            JobId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Claims = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreateJobTokenResponse : pb::IMessage<CreateJobTokenResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreateJobTokenResponse> _parser = new pb::MessageParser<CreateJobTokenResponse>(() => new CreateJobTokenResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreateJobTokenResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::LiveKit.Proto.LivekitAgentReflection.Descriptor.MessageTypes[18]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateJobTokenResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateJobTokenResponse(CreateJobTokenResponse other) : this() {
+      requestId_ = other.requestId_;
+      token_ = other.token_;
+      expiresAt_ = other.expiresAt_;
+      error_ = other.error_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateJobTokenResponse Clone() {
+      return new CreateJobTokenResponse(this);
+    }
+
+    /// <summary>Field number for the "request_id" field.</summary>
+    public const int RequestIdFieldNumber = 1;
+    private string requestId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RequestId {
+      get { return requestId_; }
+      set {
+        requestId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "token" field.</summary>
+    public const int TokenFieldNumber = 2;
+    private string token_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Token {
+      get { return token_; }
+      set {
+        token_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "expires_at" field.</summary>
+    public const int ExpiresAtFieldNumber = 3;
+    private long expiresAt_;
+    /// <summary>
+    /// Unix seconds
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long ExpiresAt {
+      get { return expiresAt_; }
+      set {
+        expiresAt_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "error" field.</summary>
+    public const int ErrorFieldNumber = 4;
+    private string error_ = "";
+    /// <summary>
+    /// empty on success; otherwise why the token was refused, naming any refused claim
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Error {
+      get { return error_; }
+      set {
+        error_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreateJobTokenResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreateJobTokenResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (RequestId != other.RequestId) return false;
+      if (Token != other.Token) return false;
+      if (ExpiresAt != other.ExpiresAt) return false;
+      if (Error != other.Error) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (RequestId.Length != 0) hash ^= RequestId.GetHashCode();
+      if (Token.Length != 0) hash ^= Token.GetHashCode();
+      if (ExpiresAt != 0L) hash ^= ExpiresAt.GetHashCode();
+      if (Error.Length != 0) hash ^= Error.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(RequestId);
+      }
+      if (Token.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Token);
+      }
+      if (ExpiresAt != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExpiresAt);
+      }
+      if (Error.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(Error);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(RequestId);
+      }
+      if (Token.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Token);
+      }
+      if (ExpiresAt != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(ExpiresAt);
+      }
+      if (Error.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(Error);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (RequestId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RequestId);
+      }
+      if (Token.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Token);
+      }
+      if (ExpiresAt != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(ExpiresAt);
+      }
+      if (Error.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Error);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreateJobTokenResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.RequestId.Length != 0) {
+        RequestId = other.RequestId;
+      }
+      if (other.Token.Length != 0) {
+        Token = other.Token;
+      }
+      if (other.ExpiresAt != 0L) {
+        ExpiresAt = other.ExpiresAt;
+      }
+      if (other.Error.Length != 0) {
+        Error = other.Error;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            RequestId = input.ReadString();
+            break;
+          }
+          case 18: {
+            Token = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExpiresAt = input.ReadInt64();
+            break;
+          }
+          case 34: {
+            Error = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            RequestId = input.ReadString();
+            break;
+          }
+          case 18: {
+            Token = input.ReadString();
+            break;
+          }
+          case 24: {
+            ExpiresAt = input.ReadInt64();
+            break;
+          }
+          case 34: {
+            Error = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
   /// <summary>
   /// ----- agent HTTP endpoints data plane -----
   ///
@@ -6789,7 +7791,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitAgentReflection.Descriptor.MessageTypes[17]; }
+      get { return global::LiveKit.Proto.LivekitAgentReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

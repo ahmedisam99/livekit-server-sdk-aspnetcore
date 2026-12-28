@@ -95,6 +95,18 @@ public sealed class VideoGrant
     public bool? CanSubscribeMetrics { get; set; }
 
     /// <summary>
+    /// Allow participant to manage an agent session, by controlling it and reading its state.
+    /// </summary>
+    public bool? CanManageAgentSession { get; set; }
+
+    /// <summary>
+    /// Classes of sensitive data that the participant is allowed to receive, such as <c>call_input</c> for the keypad digits of a call with a sensitive input.
+    /// LiveKit Cloud delivers data of a class only to participants that list it here.
+    /// <see cref="LiveKit.Proto.SensitivityClass"/>
+    /// </summary>
+    public List<string>? CanReceiveSensitiveData { get; set; }
+
+    /// <summary>
     /// Destination room which this participant can forward to.
     /// </summary>
     public string? DestinationRoom { get; set; }
