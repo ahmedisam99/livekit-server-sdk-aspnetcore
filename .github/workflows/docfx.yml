@@ -37,8 +37,8 @@ jobs:
       with:
         dotnet-version: 9.x
 
-    - run: dotnet tool update -g docfx
-    - run: docfx ./docfx/docfx.json
+    - run: dotnet tool restore
+    - run: dotnet docfx ./docfx/docfx.json
 
     - name: Upload artifact
       uses: actions/upload-pages-artifact@v3
