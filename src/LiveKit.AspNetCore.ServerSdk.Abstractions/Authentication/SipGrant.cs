@@ -15,7 +15,7 @@ public sealed class SipGrant
     public bool? Admin { get; set; }
 
     /// <summary>
-    /// Permission to make SIP calls via CreateSIPParticipant.
+    /// Permission to make SIP calls via CreateSIPParticipant, and to manage the sensitive inputs of a call.
     /// </summary>
     public bool? Call { get; set; }
 }

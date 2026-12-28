@@ -3,6 +3,7 @@ using FluentAssertions;
 using LiveKit.Authentication;
 using LiveKit.Proto;
 using Microsoft.IdentityModel.JsonWebTokens;
+using Microsoft.IdentityModel.Tokens;
 
 namespace LiveKit.Tests.Authentication;
 
@@ -18,6 +19,9 @@ public class LiveKitTokenBuilderTests
 
     private static string? GetClaim(JsonWebToken token, string type) =>
         token.Claims.FirstOrDefault(c => c.Type == type)?.Value;
+
+    private static string GetClaimJson(string jwt, string type) =>
+        JsonDocument.Parse(Base64UrlEncoder.Decode(jwt.Split('.')[1])).RootElement.GetProperty(type).GetRawText();
 
     [Fact]
     public void ToJwt_WithIdentityOnly_ReturnsValidJwtString()
@@ -82,11 +86,17 @@ public class LiveKitTokenBuilderTests
         GetClaim(token, "name").Should().BeNull();
         GetClaim(token, "metadata").Should().BeNull();
         GetClaim(token, "kind").Should().BeNull();
+        GetClaim(token, "kindDetails").Should().BeNull();
         GetClaim(token, "roomPreset").Should().BeNull();
         GetClaim(token, "attributes").Should().BeNull();
         GetClaim(token, "video").Should().BeNull();
         GetClaim(token, "sip").Should().BeNull();
         GetClaim(token, "agent").Should().BeNull();
+        GetClaim(token, "inference").Should().BeNull();
+        GetClaim(token, "observability").Should().BeNull();
+        GetClaim(token, "agentEndpoint").Should().BeNull();
+        GetClaim(token, "agentThread").Should().BeNull();
+        GetClaim(token, "agentDatabase").Should().BeNull();
         GetClaim(token, "roomConfig").Should().BeNull();
     }
 
@@ -115,6 +125,22 @@ public class LiveKitTokenBuilderTests
         var token = ReadToken(jwt);
 
         GetClaim(token, "kind").Should().Be("agent");
+    }
+
+    [Fact]
+    public void ToJwt_WithKindDetails_SerializesAsList()
+    {
+        var jwt = CreateBuilder().WithKindDetails("cloud_agent", "forwarded").ToJwt();
+
+        GetClaimJson(jwt, "kindDetails").Should().Be("""["cloud_agent","forwarded"]""");
+    }
+
+    [Fact]
+    public void ToJwt_WithOneKindDetail_StillSerializesAsList()
+    {
+        var jwt = CreateBuilder().WithKindDetails("cloud_agent").ToJwt();
+
+        GetClaimJson(jwt, "kindDetails").Should().Be("""["cloud_agent"]""");
     }
 
     [Fact]
@@ -243,8 +269,10 @@ public class LiveKitTokenBuilderTests
                 g.Recorder = true;
                 g.Agent = true;
                 g.CanSubscribeMetrics = true;
+                g.CanManageAgentSession = true;
                 g.DestinationRoom = "dest-room";
                 g.CanPublishSources = new List<string> { "camera", "microphone" };
+                g.CanReceiveSensitiveData = new List<string> { "call_input" };
             })
             .ToJwt();
         var token = ReadToken(jwt);
@@ -268,6 +296,8 @@ public class LiveKitTokenBuilderTests
         root.GetProperty("recorder").GetBoolean().Should().BeTrue();
         root.GetProperty("agent").GetBoolean().Should().BeTrue();
         root.GetProperty("canSubscribeMetrics").GetBoolean().Should().BeTrue();
+        root.GetProperty("canManageAgentSession").GetBoolean().Should().BeTrue();
+        root.GetProperty("canReceiveSensitiveData").EnumerateArray().Select(c => c.GetString()).Should().Equal("call_input");
         root.GetProperty("destinationRoom").GetString().Should().Be("dest-room");
     }
 
@@ -316,7 +346,6 @@ public class LiveKitTokenBuilderTests
             {
                 a.Admin = true;
                 a.SimulationAdmin = true;
-                a.DatabaseAdmin = true;
                 a.DispatchAdmin = true;
             })
             .ToJwt();
@@ -328,7 +357,6 @@ public class LiveKitTokenBuilderTests
         var doc = JsonDocument.Parse(agentJson);
         doc.RootElement.GetProperty("admin").GetBoolean().Should().BeTrue();
         doc.RootElement.GetProperty("simulationAdmin").GetBoolean().Should().BeTrue();
-        doc.RootElement.GetProperty("databaseAdmin").GetBoolean().Should().BeTrue();
         doc.RootElement.GetProperty("dispatchAdmin").GetBoolean().Should().BeTrue();
     }
 
@@ -343,8 +371,128 @@ public class LiveKitTokenBuilderTests
         var doc = JsonDocument.Parse(GetClaim(token, "agent")!);
         doc.RootElement.GetProperty("simulationAdmin").GetBoolean().Should().BeTrue();
         doc.RootElement.TryGetProperty("admin", out _).Should().BeFalse();
-        doc.RootElement.TryGetProperty("databaseAdmin", out _).Should().BeFalse();
         doc.RootElement.TryGetProperty("dispatchAdmin", out _).Should().BeFalse();
+    }
+
+    [Fact]
+    public void ToJwt_WithInferenceGrant_SerializesToJson()
+    {
+        var jwt = CreateBuilder()
+            .WithInferenceGrant(g =>
+            {
+                g.Perform = true;
+            })
+            .ToJwt();
+
+        GetClaimJson(jwt, "inference").Should().Be("""{"perform":true}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithInferenceGrant_InstanceOverload_OmitsNullProperties()
+    {
+        var jwt = CreateBuilder().WithInferenceGrant(new InferenceGrant { Perform = true }).ToJwt();
+
+        GetClaimJson(jwt, "inference").Should().Be("""{"perform":true}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithObservabilityGrant_SerializesToJson()
+    {
+        var jwt = CreateBuilder()
+            .WithObservabilityGrant(g =>
+            {
+                g.Write = true;
+                g.ClientWrite = true;
+            })
+            .ToJwt();
+
+        GetClaimJson(jwt, "observability").Should().Be("""{"write":true,"clientWrite":true}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithObservabilityGrant_InstanceOverload_OmitsNullProperties()
+    {
+        var jwt = CreateBuilder().WithObservabilityGrant(new ObservabilityGrant { ClientWrite = true }).ToJwt();
+
+        GetClaimJson(jwt, "observability").Should().Be("""{"clientWrite":true}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithAgentEndpointGrant_SerializesToJson()
+    {
+        var jwt = CreateBuilder()
+            .WithAgentEndpointGrant(g =>
+            {
+                g.Call = true;
+                g.AgentName = "my-agent";
+                g.Deployment = "staging";
+            })
+            .ToJwt();
+
+        GetClaimJson(jwt, "agentEndpoint").Should().Be("""{"call":true,"agentName":"my-agent","deployment":"staging"}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithAgentEndpointGrant_InstanceOverload_OmitsNullProperties()
+    {
+        var jwt = CreateBuilder().WithAgentEndpointGrant(new AgentEndpointGrant { Call = true }).ToJwt();
+
+        GetClaimJson(jwt, "agentEndpoint").Should().Be("""{"call":true}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithAgentThreadGrant_SerializesToJson()
+    {
+        var jwt = CreateBuilder()
+            .WithAgentThreadGrant(g =>
+            {
+                g.All = true;
+                g.Scope = "my-scope";
+                g.ThreadIds = ["AT_123"];
+                g.List = true;
+                g.Create = true;
+                g.Write = true;
+                g.Read = true;
+                g.Delete = true;
+                g.Sql = true;
+            })
+            .ToJwt();
+
+        GetClaimJson(jwt, "agentThread").Should().Be("""{"all":true,"scope":"my-scope","threadIds":["AT_123"],"list":true,"create":true,"write":true,"read":true,"delete":true,"sql":true}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithAgentThreadGrant_InstanceOverload_OmitsNullProperties()
+    {
+        var jwt = CreateBuilder().WithAgentThreadGrant(new AgentThreadGrant { Sql = true }).ToJwt();
+
+        GetClaimJson(jwt, "agentThread").Should().Be("""{"sql":true}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithAgentDatabaseGrant_SerializesToJson()
+    {
+        var jwt = CreateBuilder()
+            .WithAgentDatabaseGrant(g =>
+            {
+                g.DatabaseIds = ["DB_123"];
+                g.Read = true;
+                g.Write = true;
+                g.Delete = true;
+                g.Create = true;
+                g.List = true;
+            })
+            .ToJwt();
+
+        GetClaimJson(jwt, "agentDatabase").Should().Be("""{"databaseIds":["DB_123"],"read":true,"write":true,"delete":true,"create":true,"list":true}""");
+    }
+
+    [Fact]
+    public void ToJwt_WithAgentDatabaseGrant_InstanceOverload_OmitsNullProperties()
+    {
+        var jwt = CreateBuilder().WithAgentDatabaseGrant(new AgentDatabaseGrant { List = true }).ToJwt();
+
+        GetClaimJson(jwt, "agentDatabase").Should().Be("""{"list":true}""");
     }
 
     [Fact]

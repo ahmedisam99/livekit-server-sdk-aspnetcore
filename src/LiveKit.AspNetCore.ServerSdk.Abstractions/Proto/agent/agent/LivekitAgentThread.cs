@@ -27,7 +27,7 @@ namespace Livekit.Agent {
             "CiBhZ2VudC9saXZla2l0X2FnZW50X3RocmVhZC5wcm90bxINbGl2ZWtpdC5h",
             "Z2VudBoeZ29vZ2xlL3Byb3RvYnVmL2R1cmF0aW9uLnByb3RvGh9nb29nbGUv",
             "cHJvdG9idWYvdGltZXN0YW1wLnByb3RvGiFhZ2VudC9saXZla2l0X2FnZW50",
-            "X3Nlc3Npb24ucHJvdG8aFGxvZ2dlci9vcHRpb25zLnByb3RvIq8MCgtBZ2Vu",
+            "X3Nlc3Npb24ucHJvdG8aFGxvZ2dlci9vcHRpb25zLnByb3RvIpoMCgtBZ2Vu",
             "dFRocmVhZBrWAQoNQ3JlYXRlUmVxdWVzdBISCgVzY29wZRgBIAEoCUIDwFAB",
             "ElEKCmF0dHJpYnV0ZXMYAiADKAsyOC5saXZla2l0LmFnZW50LkFnZW50VGhy",
             "ZWFkLkNyZWF0ZVJlcXVlc3QuQXR0cmlidXRlc0VudHJ5QgPAUAESKwoIaWRs",
@@ -52,30 +52,31 @@ namespace Livekit.Agent {
             "dFRocmVhZC5JdGVtEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCRpuCgRJdGVt",
             "Eg0KBWFnZW50GAEgASgJEgsKA3NlcRgCIAEoAxISCgptZXNzYWdlX2lkGAMg",
             "ASgJEjYKBGl0ZW0YBCABKAsyIy5saXZla2l0LmFnZW50LkNoYXRDb250ZXh0",
-            "LkNoYXRJdGVtQgPAUAEajgMKBlRocmVhZBIeCgl0aHJlYWRfaWQYASABKAlC",
+            "LkNoYXRJdGVtQgPAUAEa+QIKBlRocmVhZBIeCgl0aHJlYWRfaWQYASABKAlC",
             "C7pQCHRocmVhZElEEhIKBXNjb3BlGAIgASgJQgPAUAESSgoKYXR0cmlidXRl",
             "cxgDIAMoCzIxLmxpdmVraXQuYWdlbnQuQWdlbnRUaHJlYWQuVGhyZWFkLkF0",
             "dHJpYnV0ZXNFbnRyeUIDwFABEi4KCmNyZWF0ZWRfYXQYBCABKAsyGi5nb29n",
             "bGUucHJvdG9idWYuVGltZXN0YW1wEi8KC2xhc3RfYWN0aXZlGAUgASgLMhou",
             "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIuCgpleHBpcmVzX2F0GAYgASgL",
             "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIrCghpZGxlX3R0bBgHIAEo",
-            "CzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhITCgtkYXRhYmFzZV9pZBgI",
-            "IAEoCRoxCg9BdHRyaWJ1dGVzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVl",
-            "GAIgASgJOgI4ASJQCglTb3J0T3JkZXISGgoWU09SVF9PUkRFUl9VTlNQRUNJ",
-            "RklFRBAAEhIKDlNPUlRfT1JERVJfQVNDEAESEwoPU09SVF9PUkRFUl9ERVND",
-            "EAIi+AMKCUFnZW50VGFzaxqVAQoPR2V0VGFza3NSZXF1ZXN0Eh4KCXRocmVh",
-            "ZF9pZBgBIAEoCUILulAIdGhyZWFkSUQSNAoGc3RhdHVzGAIgASgOMh8ubGl2",
-            "ZWtpdC5hZ2VudC5BZ2VudFRhc2suU3RhdHVzSACIAQESEgoKcGFnZV90b2tl",
-            "bhgDIAEoCRINCgVsaW1pdBgEIAEoBUIJCgdfc3RhdHVzGlkKEEdldFRhc2tz",
-            "UmVzcG9uc2USLAoFdGFza3MYASADKAsyHS5saXZla2l0LmFnZW50LkFnZW50",
-            "VGFzay5UYXNrEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCRqmAQoEVGFzaxIP",
-            "Cgd0YXNrX2lkGAEgASgJEh4KCXRocmVhZF9pZBgCIAEoCUILulAIdGhyZWFk",
-            "SUQSDAoEbmFtZRgDIAEoCRIvCgZzdGF0dXMYBCABKA4yHy5saXZla2l0LmFn",
-            "ZW50LkFnZW50VGFzay5TdGF0dXMSLgoKdXBkYXRlZF9hdBgFIAEoCzIaLmdv",
-            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAiTwoGU3RhdHVzEg8KC1VOU1BFQ0lG",
-            "SUVEEAASCwoHUlVOTklORxABEg0KCUNPTVBMRVRFRBACEgoKBkZBSUxFRBAD",
-            "EgwKCENBTkNFTEVEEARCK1opZ2l0aHViLmNvbS9saXZla2l0L3Byb3RvY29s",
-            "L2xpdmVraXQvYWdlbnRiBnByb3RvMw=="));
+            "CzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbhoxCg9BdHRyaWJ1dGVzRW50",
+            "cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ASJQCglTb3J0T3Jk",
+            "ZXISGgoWU09SVF9PUkRFUl9VTlNQRUNJRklFRBAAEhIKDlNPUlRfT1JERVJf",
+            "QVNDEAESEwoPU09SVF9PUkRFUl9ERVNDEAIiuAQKCUFnZW50VGFzaxqVAQoP",
+            "R2V0VGFza3NSZXF1ZXN0Eh4KCXRocmVhZF9pZBgBIAEoCUILulAIdGhyZWFk",
+            "SUQSNAoGc3RhdHVzGAIgASgOMh8ubGl2ZWtpdC5hZ2VudC5BZ2VudFRhc2su",
+            "U3RhdHVzSACIAQESEgoKcGFnZV90b2tlbhgDIAEoCRINCgVsaW1pdBgEIAEo",
+            "BUIJCgdfc3RhdHVzGlkKEEdldFRhc2tzUmVzcG9uc2USLAoFdGFza3MYASAD",
+            "KAsyHS5saXZla2l0LmFnZW50LkFnZW50VGFzay5UYXNrEhcKD25leHRfcGFn",
+            "ZV90b2tlbhgCIAEoCRq0AQoEVGFzaxIPCgd0YXNrX2lkGAEgASgJEh4KCXRo",
+            "cmVhZF9pZBgCIAEoCUILulAIdGhyZWFkSUQSEQoEbmFtZRgDIAEoCUgAiAEB",
+            "Ei8KBnN0YXR1cxgEIAEoDjIfLmxpdmVraXQuYWdlbnQuQWdlbnRUYXNrLlN0",
+            "YXR1cxIuCgp1cGRhdGVkX2F0GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRp",
+            "bWVzdGFtcEIHCgVfbmFtZSKAAQoGU3RhdHVzEg8KC1VOU1BFQ0lGSUVEEAAS",
+            "CwoHV09SS0lORxABEg0KCUNPTVBMRVRFRBACEgoKBkZBSUxFRBADEgwKCENB",
+            "TkNFTEVEEAQSDQoJU1VCTUlUVEVEEAUSEgoOSU5QVVRfUkVRVUlSRUQQBhIM",
+            "CghSRUpFQ1RFRBAHQitaKWdpdGh1Yi5jb20vbGl2ZWtpdC9wcm90b2NvbC9s",
+            "aXZla2l0L2FnZW50YgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Livekit.Agent.LivekitAgentSessionReflection.Descriptor, global::LiveKit.Proto.OptionsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -89,10 +90,10 @@ namespace Livekit.Agent {
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentThread.Types.GetItemsRequest), global::Livekit.Agent.AgentThread.Types.GetItemsRequest.Parser, new[]{ "ThreadId", "Agent", "PageToken", "Limit", "SortOrder" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentThread.Types.GetItemsResponse), global::Livekit.Agent.AgentThread.Types.GetItemsResponse.Parser, new[]{ "Items", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentThread.Types.Item), global::Livekit.Agent.AgentThread.Types.Item.Parser, new[]{ "Agent", "Seq", "MessageId", "Item_" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentThread.Types.Thread), global::Livekit.Agent.AgentThread.Types.Thread.Parser, new[]{ "ThreadId", "Scope", "Attributes", "CreatedAt", "LastActive", "ExpiresAt", "IdleTtl", "DatabaseId" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, })}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentThread.Types.Thread), global::Livekit.Agent.AgentThread.Types.Thread.Parser, new[]{ "ThreadId", "Scope", "Attributes", "CreatedAt", "LastActive", "ExpiresAt", "IdleTtl" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, })}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentTask), global::Livekit.Agent.AgentTask.Parser, null, null, new[]{ typeof(global::Livekit.Agent.AgentTask.Types.Status) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentTask.Types.GetTasksRequest), global::Livekit.Agent.AgentTask.Types.GetTasksRequest.Parser, new[]{ "ThreadId", "Status", "PageToken", "Limit" }, new[]{ "Status" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentTask.Types.GetTasksResponse), global::Livekit.Agent.AgentTask.Types.GetTasksResponse.Parser, new[]{ "Tasks", "NextPageToken" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentTask.Types.Task), global::Livekit.Agent.AgentTask.Types.Task.Parser, new[]{ "TaskId", "ThreadId", "Name", "Status", "UpdatedAt" }, null, null, null, null)})
+            new pbr::GeneratedClrTypeInfo(typeof(global::Livekit.Agent.AgentTask.Types.Task), global::Livekit.Agent.AgentTask.Types.Task.Parser, new[]{ "TaskId", "ThreadId", "Name", "Status", "UpdatedAt" }, new[]{ "Name" }, null, null, null)})
           }));
     }
     #endregion
@@ -2843,7 +2844,6 @@ namespace Livekit.Agent {
           lastActive_ = other.lastActive_ != null ? other.lastActive_.Clone() : null;
           expiresAt_ = other.expiresAt_ != null ? other.expiresAt_.Clone() : null;
           idleTtl_ = other.idleTtl_ != null ? other.idleTtl_.Clone() : null;
-          databaseId_ = other.databaseId_;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -2940,21 +2940,6 @@ namespace Livekit.Agent {
           }
         }
 
-        /// <summary>Field number for the "database_id" field.</summary>
-        public const int DatabaseIdFieldNumber = 8;
-        private string databaseId_ = "";
-        /// <summary>
-        /// The thread's database ("DB_..."), created with the thread.
-        /// </summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public string DatabaseId {
-          get { return databaseId_; }
-          set {
-            databaseId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
-          }
-        }
-
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -2977,7 +2962,6 @@ namespace Livekit.Agent {
           if (!object.Equals(LastActive, other.LastActive)) return false;
           if (!object.Equals(ExpiresAt, other.ExpiresAt)) return false;
           if (!object.Equals(IdleTtl, other.IdleTtl)) return false;
-          if (DatabaseId != other.DatabaseId) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -2992,7 +2976,6 @@ namespace Livekit.Agent {
           if (lastActive_ != null) hash ^= LastActive.GetHashCode();
           if (expiresAt_ != null) hash ^= ExpiresAt.GetHashCode();
           if (idleTtl_ != null) hash ^= IdleTtl.GetHashCode();
-          if (DatabaseId.Length != 0) hash ^= DatabaseId.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -3036,10 +3019,6 @@ namespace Livekit.Agent {
             output.WriteRawTag(58);
             output.WriteMessage(IdleTtl);
           }
-          if (DatabaseId.Length != 0) {
-            output.WriteRawTag(66);
-            output.WriteString(DatabaseId);
-          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -3075,10 +3054,6 @@ namespace Livekit.Agent {
             output.WriteRawTag(58);
             output.WriteMessage(IdleTtl);
           }
-          if (DatabaseId.Length != 0) {
-            output.WriteRawTag(66);
-            output.WriteString(DatabaseId);
-          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -3107,9 +3082,6 @@ namespace Livekit.Agent {
           }
           if (idleTtl_ != null) {
             size += 1 + pb::CodedOutputStream.ComputeMessageSize(IdleTtl);
-          }
-          if (DatabaseId.Length != 0) {
-            size += 1 + pb::CodedOutputStream.ComputeStringSize(DatabaseId);
           }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
@@ -3153,9 +3125,6 @@ namespace Livekit.Agent {
               IdleTtl = new global::Google.Protobuf.WellKnownTypes.Duration();
             }
             IdleTtl.MergeFrom(other.IdleTtl);
-          }
-          if (other.DatabaseId.Length != 0) {
-            DatabaseId = other.DatabaseId;
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -3214,10 +3183,6 @@ namespace Livekit.Agent {
                   IdleTtl = new global::Google.Protobuf.WellKnownTypes.Duration();
                 }
                 input.ReadMessage(IdleTtl);
-                break;
-              }
-              case 66: {
-                DatabaseId = input.ReadString();
                 break;
               }
             }
@@ -3279,10 +3244,6 @@ namespace Livekit.Agent {
                 input.ReadMessage(IdleTtl);
                 break;
               }
-              case 66: {
-                DatabaseId = input.ReadString();
-                break;
-              }
             }
           }
         }
@@ -3296,8 +3257,8 @@ namespace Livekit.Agent {
   }
 
   /// <summary>
-  /// AgentTask: background work an agent runs within a thread, such as a booking
-  /// that takes minutes.
+  /// AgentTask: a framework task in a thread, including an incoming message's task.
+  /// The application may label it with an optional name.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AgentTask : pb::IMessage<AgentTask>
@@ -3464,14 +3425,18 @@ namespace Livekit.Agent {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static partial class Types {
       /// <summary>
-      /// A task is never UNSPECIFIED.
+      /// The framework's A2A task state. A task is never UNSPECIFIED.
+      /// Keep the existing completed, failed and canceled wire numbers.
       /// </summary>
       public enum Status {
         [pbr::OriginalName("UNSPECIFIED")] Unspecified = 0,
-        [pbr::OriginalName("RUNNING")] Running = 1,
+        [pbr::OriginalName("WORKING")] Working = 1,
         [pbr::OriginalName("COMPLETED")] Completed = 2,
         [pbr::OriginalName("FAILED")] Failed = 3,
         [pbr::OriginalName("CANCELED")] Canceled = 4,
+        [pbr::OriginalName("SUBMITTED")] Submitted = 5,
+        [pbr::OriginalName("INPUT_REQUIRED")] InputRequired = 6,
+        [pbr::OriginalName("REJECTED")] Rejected = 7,
       }
 
       /// <summary>
@@ -4111,22 +4076,40 @@ namespace Livekit.Agent {
 
         /// <summary>Field number for the "name" field.</summary>
         public const int NameFieldNumber = 3;
-        private string name_ = "";
+        private readonly static string NameDefaultValue = "";
+
+        private string name_;
         /// <summary>
         /// The task's name, as the agent defines it.
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public string Name {
-          get { return name_; }
+          get { return name_ ?? NameDefaultValue; }
           set {
             name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
           }
+        }
+        /// <summary>Gets whether the "name" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasName {
+          get { return name_ != null; }
+        }
+        /// <summary>Clears the value of the "name" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearName() {
+          name_ = null;
         }
 
         /// <summary>Field number for the "status" field.</summary>
         public const int StatusFieldNumber = 4;
         private global::Livekit.Agent.AgentTask.Types.Status status_ = global::Livekit.Agent.AgentTask.Types.Status.Unspecified;
+        /// <summary>
+        /// The framework's A2A state: submitted, working, input-required, completed, failed,
+        /// canceled or rejected.
+        /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public global::Livekit.Agent.AgentTask.Types.Status Status {
@@ -4177,7 +4160,7 @@ namespace Livekit.Agent {
           int hash = 1;
           if (TaskId.Length != 0) hash ^= TaskId.GetHashCode();
           if (ThreadId.Length != 0) hash ^= ThreadId.GetHashCode();
-          if (Name.Length != 0) hash ^= Name.GetHashCode();
+          if (HasName) hash ^= Name.GetHashCode();
           if (Status != global::Livekit.Agent.AgentTask.Types.Status.Unspecified) hash ^= Status.GetHashCode();
           if (updatedAt_ != null) hash ^= UpdatedAt.GetHashCode();
           if (_unknownFields != null) {
@@ -4206,7 +4189,7 @@ namespace Livekit.Agent {
             output.WriteRawTag(18);
             output.WriteString(ThreadId);
           }
-          if (Name.Length != 0) {
+          if (HasName) {
             output.WriteRawTag(26);
             output.WriteString(Name);
           }
@@ -4236,7 +4219,7 @@ namespace Livekit.Agent {
             output.WriteRawTag(18);
             output.WriteString(ThreadId);
           }
-          if (Name.Length != 0) {
+          if (HasName) {
             output.WriteRawTag(26);
             output.WriteString(Name);
           }
@@ -4264,7 +4247,7 @@ namespace Livekit.Agent {
           if (ThreadId.Length != 0) {
             size += 1 + pb::CodedOutputStream.ComputeStringSize(ThreadId);
           }
-          if (Name.Length != 0) {
+          if (HasName) {
             size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
           }
           if (Status != global::Livekit.Agent.AgentTask.Types.Status.Unspecified) {
@@ -4291,7 +4274,7 @@ namespace Livekit.Agent {
           if (other.ThreadId.Length != 0) {
             ThreadId = other.ThreadId;
           }
-          if (other.Name.Length != 0) {
+          if (other.HasName) {
             Name = other.Name;
           }
           if (other.Status != global::Livekit.Agent.AgentTask.Types.Status.Unspecified) {

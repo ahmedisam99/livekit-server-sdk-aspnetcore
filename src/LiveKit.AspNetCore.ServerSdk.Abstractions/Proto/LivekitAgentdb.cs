@@ -26,7 +26,7 @@ namespace LiveKit.Proto {
           string.Concat(
             "ChVsaXZla2l0X2FnZW50ZGIucHJvdG8SB2xpdmVraXQaHmdvb2dsZS9wcm90",
             "b2J1Zi9kdXJhdGlvbi5wcm90bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFt",
-            "cC5wcm90bxoUbG9nZ2VyL29wdGlvbnMucHJvdG8iyRUKB0FnZW50REIaNwoN",
+            "cC5wcm90bxoUbG9nZ2VyL29wdGlvbnMucHJvdG8i8xUKB0FnZW50REIaNwoN",
             "Q3JlYXRlUmVxdWVzdBImCgN0dGwYASABKAsyGS5nb29nbGUucHJvdG9idWYu",
             "RHVyYXRpb24aVQoOQ3JlYXRlUmVzcG9uc2USEwoLZGF0YWJhc2VfaWQYASAB",
             "KAkSLgoKZXhwaXJlc19hdBgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
@@ -42,7 +42,7 @@ namespace LiveKit.Proto {
             "ZRokCg1FeHBvcnRSZXF1ZXN0EhMKC2RhdGFiYXNlX2lkGAEgASgJGmMKDkV4",
             "cG9ydFJlc3BvbnNlEhQKDGRvd25sb2FkX3VybBgBIAEoCRIuCgpleHBpcmVz",
             "X2F0GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBILCgN0aXAY",
-            "AyABKAMakRAKBFdpcmUaiwQKDUNsaWVudE1lc3NhZ2USEgoKcmVxdWVzdF9p",
+            "AyABKAMauxAKBFdpcmUaiwQKDUNsaWVudE1lc3NhZ2USEgoKcmVxdWVzdF9p",
             "ZBgBIAEoDRIsCgVoZWxsbxgCIAEoCzIbLmxpdmVraXQuQWdlbnREQi5XaXJl",
             "LkhlbGxvSAASLwoEZXhlYxgDIAEoCzIfLmxpdmVraXQuQWdlbnREQi5XaXJl",
             "LlN0YXRlbWVudEgAEjAKBXF1ZXJ5GAQgASgLMh8ubGl2ZWtpdC5BZ2VudERC",
@@ -73,23 +73,24 @@ namespace LiveKit.Proto {
             "CgZDb21taXQaCgoIUm9sbGJhY2saCAoGQ2FuY2VsGhkKBkNyZWRpdBIPCgdi",
             "YXRjaGVzGAEgASgNGhwKBFBpbmcSFAoMdGltZXN0YW1wX21zGAEgASgDGjwK",
             "BFBvbmcSHgoWbGFzdF9waW5nX3RpbWVzdGFtcF9tcxgBIAEoAxIUCgx0aW1l",
-            "c3RhbXBfbXMYAiABKAMaMAoFSGVsbG8SEgoFdG9rZW4YASABKAlCA8BQAhIT",
-            "CgtkYXRhYmFzZV9pZBgCIAEoCRpJCgdIZWxsb09rEgsKA3RpcBgBIAEoAxIY",
-            "ChBwaW5nX2ludGVydmFsX21zGAIgASgNEhcKD3BpbmdfdGltZW91dF9tcxgD",
-            "IAEoDRorCgdDb2x1bW5zEg0KBW5hbWVzGAEgAygJEhEKCXN0YXRlbWVudBgC",
-            "IAEoDRqCAQoGQ29sdW1uEg0KBXR5cGVzGAEgASgMEgwKBGludHMYAiADKBIS",
-            "DwoHZG91YmxlcxgDIAMoARIRCgl0ZXh0X2RhdGEYBCABKAwSEQoJdGV4dF9l",
-            "bmRzGAUgAygNEhEKCWJsb2JfZGF0YRgGIAEoDBIRCglibG9iX2VuZHMYByAD",
-            "KA0aXQoLQ29sdW1uQmF0Y2gSLQoHY29sdW1ucxgBIAMoCzIcLmxpdmVraXQu",
-            "QWdlbnREQi5XaXJlLkNvbHVtbhIMCgRyb3dzGAIgASgNEhEKCXN0YXRlbWVu",
-            "dBgDIAEoDRpbCgpFeGVjUmVzdWx0EhUKDXJvd3NfYWZmZWN0ZWQYASABKAMS",
-            "FgoObGFzdF9pbnNlcnRfaWQYAiABKAMSCwoDdGlwGAMgASgDEhEKCXN0YXRl",
-            "bWVudBgEIAEoDRonCgREb25lEgsKA3RpcBgBIAEoAxISCgp0b3RhbF9yb3dz",
-            "GAIgASgEGiYKBUVycm9yEgwKBGNvZGUYASABKAkSDwoHbWVzc2FnZRgCIAEo",
-            "CSIaCglRdWVyeUxhbmcSBwoDU1FMEAAiBAgBEAEiPgoJVmFsdWVUeXBlEggK",
-            "BE5VTEwQABIHCgNJTlQQARIKCgZET1VCTEUQAhIICgRURVhUEAMSCAoEQkxP",
-            "QhAEQkZaI2dpdGh1Yi5jb20vbGl2ZWtpdC9wcm90b2NvbC9saXZla2l0qgIN",
-            "TGl2ZUtpdC5Qcm90b+oCDkxpdmVLaXQ6OlByb3RvYgZwcm90bzM="));
+            "c3RhbXBfbXMYAiABKAMaSAoFSGVsbG8SEgoFdG9rZW4YASABKAlCA8BQAhIT",
+            "CgtkYXRhYmFzZV9pZBgCIAEoCRIWCg5jbGllbnRfdmVyc2lvbhgEIAEoCRpJ",
+            "CgdIZWxsb09rEgsKA3RpcBgBIAEoAxIYChBwaW5nX2ludGVydmFsX21zGAIg",
+            "ASgNEhcKD3BpbmdfdGltZW91dF9tcxgDIAEoDRorCgdDb2x1bW5zEg0KBW5h",
+            "bWVzGAEgAygJEhEKCXN0YXRlbWVudBgCIAEoDRqCAQoGQ29sdW1uEg0KBXR5",
+            "cGVzGAEgASgMEgwKBGludHMYAiADKBISDwoHZG91YmxlcxgDIAMoARIRCgl0",
+            "ZXh0X2RhdGEYBCABKAwSEQoJdGV4dF9lbmRzGAUgAygNEhEKCWJsb2JfZGF0",
+            "YRgGIAEoDBIRCglibG9iX2VuZHMYByADKA0aXQoLQ29sdW1uQmF0Y2gSLQoH",
+            "Y29sdW1ucxgBIAMoCzIcLmxpdmVraXQuQWdlbnREQi5XaXJlLkNvbHVtbhIM",
+            "CgRyb3dzGAIgASgNEhEKCXN0YXRlbWVudBgDIAEoDRpbCgpFeGVjUmVzdWx0",
+            "EhUKDXJvd3NfYWZmZWN0ZWQYASABKAMSFgoObGFzdF9pbnNlcnRfaWQYAiAB",
+            "KAMSCwoDdGlwGAMgASgDEhEKCXN0YXRlbWVudBgEIAEoDRonCgREb25lEgsK",
+            "A3RpcBgBIAEoAxISCgp0b3RhbF9yb3dzGAIgASgEGjgKBUVycm9yEgwKBGNv",
+            "ZGUYAyABKA0SDAoEbmFtZRgBIAEoCRITCgtkZXNjcmlwdGlvbhgCIAEoCSIa",
+            "CglRdWVyeUxhbmcSBwoDU1FMEAAiBAgBEAEiPgoJVmFsdWVUeXBlEggKBE5V",
+            "TEwQABIHCgNJTlQQARIKCgZET1VCTEUQAhIICgRURVhUEAMSCAoEQkxPQhAE",
+            "QkZaI2dpdGh1Yi5jb20vbGl2ZWtpdC9wcm90b2NvbC9saXZla2l0qgINTGl2",
+            "ZUtpdC5Qcm90b+oCDkxpdmVLaXQ6OlByb3RvYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::LiveKit.Proto.OptionsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -115,14 +116,14 @@ namespace LiveKit.Proto {
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Credit), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Credit.Parser, new[]{ "Batches" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Ping), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Ping.Parser, new[]{ "TimestampMs" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Pong), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Pong.Parser, new[]{ "LastPingTimestampMs", "TimestampMs" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Hello), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Hello.Parser, new[]{ "Token", "DatabaseId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Hello), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Hello.Parser, new[]{ "Token", "DatabaseId", "ClientVersion" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.HelloOk), global::LiveKit.Proto.AgentDB.Types.Wire.Types.HelloOk.Parser, new[]{ "Tip", "PingIntervalMs", "PingTimeoutMs" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Columns), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Columns.Parser, new[]{ "Names", "Statement" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Column), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Column.Parser, new[]{ "Types_", "Ints", "Doubles", "TextData", "TextEnds", "BlobData", "BlobEnds" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.ColumnBatch), global::LiveKit.Proto.AgentDB.Types.Wire.Types.ColumnBatch.Parser, new[]{ "Columns", "Rows", "Statement" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.ExecResult), global::LiveKit.Proto.AgentDB.Types.Wire.Types.ExecResult.Parser, new[]{ "RowsAffected", "LastInsertId", "Tip", "Statement" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Done), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Done.Parser, new[]{ "Tip", "TotalRows" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Error), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Error.Parser, new[]{ "Code", "Message" }, null, null, null, null)})})
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AgentDB.Types.Wire.Types.Error), global::LiveKit.Proto.AgentDB.Types.Wire.Types.Error.Parser, new[]{ "Code", "Name", "Description" }, null, null, null, null)})})
           }));
     }
     #endregion
@@ -558,7 +559,7 @@ namespace LiveKit.Proto {
         public const int DatabaseIdFieldNumber = 1;
         private string databaseId_ = "";
         /// <summary>
-        /// "DB_..."
+        /// "DB_..." for a standalone database, the thread id ("AT_...") for a thread's
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2635,7 +2636,8 @@ namespace LiveKit.Proto {
       /// <summary>
       /// Data plane: one WebSocket per database, one message per frame, correlated
       /// by a client-chosen request_id. Result batches are paced by Credit, so the
-      /// server never sends more un-consumed batches than granted.
+      /// server never sends more un-consumed batches than granted. A frame is at
+      /// most 16 MiB, both ways.
       /// </summary>
       [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
       public sealed partial class Wire : pb::IMessage<Wire>
@@ -5099,6 +5101,10 @@ namespace LiveKit.Proto {
 
           }
 
+          /// <summary>
+          /// Unsupported: a request is one transaction and none spans requests, so
+          /// these are refused. Send the statements as one Batch.
+          /// </summary>
           [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
           public sealed partial class Begin : pb::IMessage<Begin>
           #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -6414,6 +6420,7 @@ namespace LiveKit.Proto {
             public Hello(Hello other) : this() {
               token_ = other.token_;
               databaseId_ = other.databaseId_;
+              clientVersion_ = other.clientVersion_;
               _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
             }
 
@@ -6447,6 +6454,18 @@ namespace LiveKit.Proto {
               }
             }
 
+            /// <summary>Field number for the "client_version" field.</summary>
+            public const int ClientVersionFieldNumber = 4;
+            private string clientVersion_ = "";
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public string ClientVersion {
+              get { return clientVersion_; }
+              set {
+                clientVersion_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+              }
+            }
+
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
             [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
             public override bool Equals(object other) {
@@ -6464,6 +6483,7 @@ namespace LiveKit.Proto {
               }
               if (Token != other.Token) return false;
               if (DatabaseId != other.DatabaseId) return false;
+              if (ClientVersion != other.ClientVersion) return false;
               return Equals(_unknownFields, other._unknownFields);
             }
 
@@ -6473,6 +6493,7 @@ namespace LiveKit.Proto {
               int hash = 1;
               if (Token.Length != 0) hash ^= Token.GetHashCode();
               if (DatabaseId.Length != 0) hash ^= DatabaseId.GetHashCode();
+              if (ClientVersion.Length != 0) hash ^= ClientVersion.GetHashCode();
               if (_unknownFields != null) {
                 hash ^= _unknownFields.GetHashCode();
               }
@@ -6499,6 +6520,10 @@ namespace LiveKit.Proto {
                 output.WriteRawTag(18);
                 output.WriteString(DatabaseId);
               }
+              if (ClientVersion.Length != 0) {
+                output.WriteRawTag(34);
+                output.WriteString(ClientVersion);
+              }
               if (_unknownFields != null) {
                 _unknownFields.WriteTo(output);
               }
@@ -6517,6 +6542,10 @@ namespace LiveKit.Proto {
                 output.WriteRawTag(18);
                 output.WriteString(DatabaseId);
               }
+              if (ClientVersion.Length != 0) {
+                output.WriteRawTag(34);
+                output.WriteString(ClientVersion);
+              }
               if (_unknownFields != null) {
                 _unknownFields.WriteTo(ref output);
               }
@@ -6532,6 +6561,9 @@ namespace LiveKit.Proto {
               }
               if (DatabaseId.Length != 0) {
                 size += 1 + pb::CodedOutputStream.ComputeStringSize(DatabaseId);
+              }
+              if (ClientVersion.Length != 0) {
+                size += 1 + pb::CodedOutputStream.ComputeStringSize(ClientVersion);
               }
               if (_unknownFields != null) {
                 size += _unknownFields.CalculateSize();
@@ -6550,6 +6582,9 @@ namespace LiveKit.Proto {
               }
               if (other.DatabaseId.Length != 0) {
                 DatabaseId = other.DatabaseId;
+              }
+              if (other.ClientVersion.Length != 0) {
+                ClientVersion = other.ClientVersion;
               }
               _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
             }
@@ -6578,6 +6613,10 @@ namespace LiveKit.Proto {
                     DatabaseId = input.ReadString();
                     break;
                   }
+                  case 34: {
+                    ClientVersion = input.ReadString();
+                    break;
+                  }
                 }
               }
             #endif
@@ -6603,6 +6642,10 @@ namespace LiveKit.Proto {
                   }
                   case 18: {
                     DatabaseId = input.ReadString();
+                    break;
+                  }
+                  case 34: {
+                    ClientVersion = input.ReadString();
                     break;
                   }
                 }
@@ -8322,6 +8365,11 @@ namespace LiveKit.Proto {
 
           }
 
+          /// <summary>
+          /// A failed request. The server's table of codes says, for each, whether
+          /// the request may have applied and whether it may be sent again: a client
+          /// branches on code alone. Name and description are for people.
+          /// </summary>
           [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
           public sealed partial class Error : pb::IMessage<Error>
           #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -8358,7 +8406,8 @@ namespace LiveKit.Proto {
             [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
             public Error(Error other) : this() {
               code_ = other.code_;
-              message_ = other.message_;
+              name_ = other.name_;
+              description_ = other.description_;
               _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
             }
 
@@ -8369,29 +8418,38 @@ namespace LiveKit.Proto {
             }
 
             /// <summary>Field number for the "code" field.</summary>
-            public const int CodeFieldNumber = 1;
-            private string code_ = "";
-            /// <summary>
-            /// stable, machine-readable
-            /// </summary>
+            public const int CodeFieldNumber = 3;
+            private uint code_;
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
             [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-            public string Code {
+            public uint Code {
               get { return code_; }
               set {
-                code_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+                code_ = value;
               }
             }
 
-            /// <summary>Field number for the "message" field.</summary>
-            public const int MessageFieldNumber = 2;
-            private string message_ = "";
+            /// <summary>Field number for the "name" field.</summary>
+            public const int NameFieldNumber = 1;
+            private string name_ = "";
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
             [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-            public string Message {
-              get { return message_; }
+            public string Name {
+              get { return name_; }
               set {
-                message_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+                name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+              }
+            }
+
+            /// <summary>Field number for the "description" field.</summary>
+            public const int DescriptionFieldNumber = 2;
+            private string description_ = "";
+            [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+            [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+            public string Description {
+              get { return description_; }
+              set {
+                description_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
               }
             }
 
@@ -8411,7 +8469,8 @@ namespace LiveKit.Proto {
                 return true;
               }
               if (Code != other.Code) return false;
-              if (Message != other.Message) return false;
+              if (Name != other.Name) return false;
+              if (Description != other.Description) return false;
               return Equals(_unknownFields, other._unknownFields);
             }
 
@@ -8419,8 +8478,9 @@ namespace LiveKit.Proto {
             [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
             public override int GetHashCode() {
               int hash = 1;
-              if (Code.Length != 0) hash ^= Code.GetHashCode();
-              if (Message.Length != 0) hash ^= Message.GetHashCode();
+              if (Code != 0) hash ^= Code.GetHashCode();
+              if (Name.Length != 0) hash ^= Name.GetHashCode();
+              if (Description.Length != 0) hash ^= Description.GetHashCode();
               if (_unknownFields != null) {
                 hash ^= _unknownFields.GetHashCode();
               }
@@ -8439,13 +8499,17 @@ namespace LiveKit.Proto {
             #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
               output.WriteRawMessage(this);
             #else
-              if (Code.Length != 0) {
+              if (Name.Length != 0) {
                 output.WriteRawTag(10);
-                output.WriteString(Code);
+                output.WriteString(Name);
               }
-              if (Message.Length != 0) {
+              if (Description.Length != 0) {
                 output.WriteRawTag(18);
-                output.WriteString(Message);
+                output.WriteString(Description);
+              }
+              if (Code != 0) {
+                output.WriteRawTag(24);
+                output.WriteUInt32(Code);
               }
               if (_unknownFields != null) {
                 _unknownFields.WriteTo(output);
@@ -8457,13 +8521,17 @@ namespace LiveKit.Proto {
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
             [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
             void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-              if (Code.Length != 0) {
+              if (Name.Length != 0) {
                 output.WriteRawTag(10);
-                output.WriteString(Code);
+                output.WriteString(Name);
               }
-              if (Message.Length != 0) {
+              if (Description.Length != 0) {
                 output.WriteRawTag(18);
-                output.WriteString(Message);
+                output.WriteString(Description);
+              }
+              if (Code != 0) {
+                output.WriteRawTag(24);
+                output.WriteUInt32(Code);
               }
               if (_unknownFields != null) {
                 _unknownFields.WriteTo(ref output);
@@ -8475,11 +8543,14 @@ namespace LiveKit.Proto {
             [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
             public int CalculateSize() {
               int size = 0;
-              if (Code.Length != 0) {
-                size += 1 + pb::CodedOutputStream.ComputeStringSize(Code);
+              if (Code != 0) {
+                size += 1 + pb::CodedOutputStream.ComputeUInt32Size(Code);
               }
-              if (Message.Length != 0) {
-                size += 1 + pb::CodedOutputStream.ComputeStringSize(Message);
+              if (Name.Length != 0) {
+                size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+              }
+              if (Description.Length != 0) {
+                size += 1 + pb::CodedOutputStream.ComputeStringSize(Description);
               }
               if (_unknownFields != null) {
                 size += _unknownFields.CalculateSize();
@@ -8493,11 +8564,14 @@ namespace LiveKit.Proto {
               if (other == null) {
                 return;
               }
-              if (other.Code.Length != 0) {
+              if (other.Code != 0) {
                 Code = other.Code;
               }
-              if (other.Message.Length != 0) {
-                Message = other.Message;
+              if (other.Name.Length != 0) {
+                Name = other.Name;
+              }
+              if (other.Description.Length != 0) {
+                Description = other.Description;
               }
               _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
             }
@@ -8519,11 +8593,15 @@ namespace LiveKit.Proto {
                     _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
                     break;
                   case 10: {
-                    Code = input.ReadString();
+                    Name = input.ReadString();
                     break;
                   }
                   case 18: {
-                    Message = input.ReadString();
+                    Description = input.ReadString();
+                    break;
+                  }
+                  case 24: {
+                    Code = input.ReadUInt32();
                     break;
                   }
                 }
@@ -8546,11 +8624,15 @@ namespace LiveKit.Proto {
                     _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
                     break;
                   case 10: {
-                    Code = input.ReadString();
+                    Name = input.ReadString();
                     break;
                   }
                   case 18: {
-                    Message = input.ReadString();
+                    Description = input.ReadString();
+                    break;
+                  }
+                  case 24: {
+                    Code = input.ReadUInt32();
                     break;
                   }
                 }

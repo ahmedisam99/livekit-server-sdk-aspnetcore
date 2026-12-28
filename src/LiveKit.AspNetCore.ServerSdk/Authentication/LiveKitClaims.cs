@@ -28,6 +28,11 @@ public static class LiveKitClaims
     public const string Kind = "kind";
 
     /// <summary>
+    /// The participant kind details claim.
+    /// </summary>
+    public const string KindDetails = "kindDetails";
+
+    /// <summary>
     /// The attributes claim.
     /// </summary>
     public const string Attributes = "attributes";
@@ -46,6 +51,31 @@ public static class LiveKitClaims
     /// The agent grant claim.
     /// </summary>
     public const string Agent = "agent";
+
+    /// <summary>
+    /// The inference grant claim.
+    /// </summary>
+    public const string Inference = "inference";
+
+    /// <summary>
+    /// The observability grant claim.
+    /// </summary>
+    public const string Observability = "observability";
+
+    /// <summary>
+    /// The agent endpoint grant claim.
+    /// </summary>
+    public const string AgentEndpoint = "agentEndpoint";
+
+    /// <summary>
+    /// The agent thread grant claim.
+    /// </summary>
+    public const string AgentThread = "agentThread";
+
+    /// <summary>
+    /// The agent database grant claim.
+    /// </summary>
+    public const string AgentDatabase = "agentDatabase";
 
     /// <summary>
     /// The room configuration claim.

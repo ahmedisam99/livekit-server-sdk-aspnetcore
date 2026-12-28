@@ -25,286 +25,310 @@ namespace LiveKit.Proto {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "ChRsaXZla2l0X2VncmVzcy5wcm90bxIHbGl2ZWtpdBoUbGl2ZWtpdF9tb2Rl",
-            "bHMucHJvdG8aFGxvZ2dlci9vcHRpb25zLnByb3RvIokDChJTdGFydEVncmVz",
-            "c1JlcXVlc3QSEQoJcm9vbV9uYW1lGAEgASgJEisKCHRlbXBsYXRlGAIgASgL",
-            "MhcubGl2ZWtpdC5UZW1wbGF0ZVNvdXJjZUgAEiEKA3dlYhgDIAEoCzISLmxp",
-            "dmVraXQuV2ViU291cmNlSAASJQoFbWVkaWEYBCABKAsyFC5saXZla2l0Lk1l",
-            "ZGlhU291cmNlSAASMAoGcHJlc2V0GAUgASgOMh4ubGl2ZWtpdC5FbmNvZGlu",
-            "Z09wdGlvbnNQcmVzZXRIARIsCghhZHZhbmNlZBgGIAEoCzIYLmxpdmVraXQu",
-            "RW5jb2RpbmdPcHRpb25zSAESIAoHb3V0cHV0cxgHIAMoCzIPLmxpdmVraXQu",
-            "T3V0cHV0EicKB3N0b3JhZ2UYCCABKAsyFi5saXZla2l0LlN0b3JhZ2VDb25m",
-            "aWcSKAoId2ViaG9va3MYCSADKAsyFi5saXZla2l0LldlYmhvb2tDb25maWdC",
-            "CAoGc291cmNlQgoKCGVuY29kaW5nImEKDlRlbXBsYXRlU291cmNlEg4KBmxh",
-            "eW91dBgBIAEoCRISCgphdWRpb19vbmx5GAIgASgIEhIKCnZpZGVvX29ubHkY",
-            "AyABKAgSFwoPY3VzdG9tX2Jhc2VfdXJsGAQgASgJIlwKCVdlYlNvdXJjZRIL",
-            "CgN1cmwYASABKAkSEgoKYXVkaW9fb25seRgCIAEoCBISCgp2aWRlb19vbmx5",
-            "GAMgASgIEhoKEmF3YWl0X3N0YXJ0X3NpZ25hbBgEIAEoCCKeAQoLTWVkaWFT",
-            "b3VyY2USKQoOdmlkZW9fdHJhY2tfaWQYASABKAlCD7pQDHZpZGVvVHJhY2tJ",
-            "REgAEjYKEXBhcnRpY2lwYW50X3ZpZGVvGAIgASgLMhkubGl2ZWtpdC5QYXJ0",
-            "aWNpcGFudFZpZGVvSAASIwoFYXVkaW8YAyABKAsyFC5saXZla2l0LkF1ZGlv",
-            "Q29uZmlnQgcKBXZpZGVvIkEKEFBhcnRpY2lwYW50VmlkZW8SEAoIaWRlbnRp",
-            "dHkYASABKAkSGwoTcHJlZmVyX3NjcmVlbl9zaGFyZRgCIAEoCCJHCgtBdWRp",
-            "b0NvbmZpZxITCgtjYXB0dXJlX2FsbBgBIAEoCBIjCgZyb3V0ZXMYAiADKAsy",
-            "Ey5saXZla2l0LkF1ZGlvUm91dGUiuAEKCkF1ZGlvUm91dGUSHgoIdHJhY2tf",
-            "aWQYASABKAlCCrpQB3RyYWNrSURIABIeChRwYXJ0aWNpcGFudF9pZGVudGl0",
-            "eRgCIAEoCUgAEjkKEHBhcnRpY2lwYW50X2tpbmQYAyABKA4yHS5saXZla2l0",
-            "LlBhcnRpY2lwYW50SW5mby5LaW5kSAASJgoHY2hhbm5lbBgEIAEoDjIVLmxp",
-            "dmVraXQuQXVkaW9DaGFubmVsQgcKBW1hdGNoIksKCkRhdGFDb25maWcSEwoL",
-            "Y2FwdHVyZV9hbGwYASABKAgSKAoJc2VsZWN0b3JzGAIgAygLMhUubGl2ZWtp",
-            "dC5EYXRhU2VsZWN0b3IiVwoMRGF0YVNlbGVjdG9yEh4KCHRyYWNrX2lkGAEg",
-            "ASgJQgq6UAd0cmFja0lESAASHgoUcGFydGljaXBhbnRfaWRlbnRpdHkYAiAB",
-            "KAlIAEIHCgVtYXRjaCK/AgoPRW5jb2RpbmdPcHRpb25zEg0KBXdpZHRoGAEg",
-            "ASgFEg4KBmhlaWdodBgCIAEoBRINCgVkZXB0aBgDIAEoBRIRCglmcmFtZXJh",
-            "dGUYBCABKAUSKAoLYXVkaW9fY29kZWMYBSABKA4yEy5saXZla2l0LkF1ZGlv",
-            "Q29kZWMSFQoNYXVkaW9fYml0cmF0ZRgGIAEoBRIXCg9hdWRpb19mcmVxdWVu",
-            "Y3kYByABKAUSKAoLdmlkZW9fY29kZWMYCCABKA4yEy5saXZla2l0LlZpZGVv",
-            "Q29kZWMSFQoNdmlkZW9fYml0cmF0ZRgJIAEoBRIaChJrZXlfZnJhbWVfaW50",
-            "ZXJ2YWwYCiABKAESGQoNYXVkaW9fcXVhbGl0eRgLIAEoBUICGAESGQoNdmlk",
-            "ZW9fcXVhbGl0eRgMIAEoBUICGAEi4wEKBk91dHB1dBIjCgRmaWxlGAEgASgL",
-            "MhMubGl2ZWtpdC5GaWxlT3V0cHV0SAASJwoGc3RyZWFtGAIgASgLMhUubGl2",
-            "ZWtpdC5TdHJlYW1PdXRwdXRIABIwCghzZWdtZW50cxgDIAEoCzIcLmxpdmVr",
-            "aXQuU2VnbWVudGVkRmlsZU91dHB1dEgAEiYKBmltYWdlcxgEIAEoCzIULmxp",
-            "dmVraXQuSW1hZ2VPdXRwdXRIABInCgdzdG9yYWdlGAYgASgLMhYubGl2ZWtp",
-            "dC5TdG9yYWdlQ29uZmlnQggKBmNvbmZpZyJlCgpGaWxlT3V0cHV0EisKCWZp",
-            "bGVfdHlwZRgBIAEoDjIYLmxpdmVraXQuRW5jb2RlZEZpbGVUeXBlEhAKCGZp",
-            "bGVwYXRoGAIgASgJEhgKEGRpc2FibGVfbWFuaWZlc3QYAyABKAgieQoMU3Ry",
-            "ZWFtT3V0cHV0EikKCHByb3RvY29sGAEgASgOMhcubGl2ZWtpdC5TdHJlYW1Q",
-            "cm90b2NvbBIMCgR1cmxzGAIgAygJEjAKDGRlc3RpbmF0aW9ucxgDIAMoCzIa",
-            "LmxpdmVraXQuU3RyZWFtRGVzdGluYXRpb24iLAoRU3RyZWFtRGVzdGluYXRp",
-            "b24SCgoCaWQYASABKAkSCwoDdXJsGAIgASgJIqADChNTZWdtZW50ZWRGaWxl",
-            "T3V0cHV0EjAKCHByb3RvY29sGAEgASgOMh4ubGl2ZWtpdC5TZWdtZW50ZWRG",
-            "aWxlUHJvdG9jb2wSFwoPZmlsZW5hbWVfcHJlZml4GAIgASgJEhUKDXBsYXls",
-            "aXN0X25hbWUYAyABKAkSGgoSbGl2ZV9wbGF5bGlzdF9uYW1lGAsgASgJEhgK",
-            "EHNlZ21lbnRfZHVyYXRpb24YBCABKA0SNQoPZmlsZW5hbWVfc3VmZml4GAog",
-            "ASgOMhwubGl2ZWtpdC5TZWdtZW50ZWRGaWxlU3VmZml4EhgKEGRpc2FibGVf",
-            "bWFuaWZlc3QYCCABKAgSHwoCczMYBSABKAsyES5saXZla2l0LlMzVXBsb2Fk",
-            "SAASIQoDZ2NwGAYgASgLMhIubGl2ZWtpdC5HQ1BVcGxvYWRIABIpCgVhenVy",
-            "ZRgHIAEoCzIYLmxpdmVraXQuQXp1cmVCbG9iVXBsb2FkSAASJwoGYWxpT1NT",
-            "GAkgASgLMhUubGl2ZWtpdC5BbGlPU1NVcGxvYWRIAEIICgZvdXRwdXQi+AIK",
-            "C0ltYWdlT3V0cHV0EhgKEGNhcHR1cmVfaW50ZXJ2YWwYASABKA0SDQoFd2lk",
-            "dGgYAiABKAUSDgoGaGVpZ2h0GAMgASgFEhcKD2ZpbGVuYW1lX3ByZWZpeBgE",
-            "IAEoCRIxCg9maWxlbmFtZV9zdWZmaXgYBSABKA4yGC5saXZla2l0LkltYWdl",
-            "RmlsZVN1ZmZpeBIoCgtpbWFnZV9jb2RlYxgGIAEoDjITLmxpdmVraXQuSW1h",
-            "Z2VDb2RlYxIYChBkaXNhYmxlX21hbmlmZXN0GAcgASgIEh8KAnMzGAggASgL",
-            "MhEubGl2ZWtpdC5TM1VwbG9hZEgAEiEKA2djcBgJIAEoCzISLmxpdmVraXQu",
-            "R0NQVXBsb2FkSAASKQoFYXp1cmUYCiABKAsyGC5saXZla2l0LkF6dXJlQmxv",
-            "YlVwbG9hZEgAEicKBmFsaU9TUxgLIAEoCzIVLmxpdmVraXQuQWxpT1NTVXBs",
-            "b2FkSABCCAoGb3V0cHV0IrMBCg1TdG9yYWdlQ29uZmlnEh8KAnMzGAEgASgL",
-            "MhEubGl2ZWtpdC5TM1VwbG9hZEgAEiEKA2djcBgCIAEoCzISLmxpdmVraXQu",
-            "R0NQVXBsb2FkSAASKQoFYXp1cmUYAyABKAsyGC5saXZla2l0LkF6dXJlQmxv",
-            "YlVwbG9hZEgAEicKBmFsaU9TUxgEIAEoCzIVLmxpdmVraXQuQWxpT1NTVXBs",
-            "b2FkSABCCgoIcHJvdmlkZXIiwQMKCFMzVXBsb2FkEhcKCmFjY2Vzc19rZXkY",
-            "ASABKAlCA8BQAhITCgZzZWNyZXQYAiABKAlCA8BQAhIaCg1zZXNzaW9uX3Rv",
-            "a2VuGAsgASgJQgPAUAISHAoPYXNzdW1lX3JvbGVfYXJuGAwgASgJQgPAUAES",
-            "OwoXYXNzdW1lX3JvbGVfZXh0ZXJuYWxfaWQYDSABKAlCGrpQFGFzc3VtZVJv",
-            "bGVFeHRlcm5hbElEwFACEg4KBnJlZ2lvbhgDIAEoCRIQCghlbmRwb2ludBgE",
-            "IAEoCRIOCgZidWNrZXQYBSABKAkSGAoQZm9yY2VfcGF0aF9zdHlsZRgGIAEo",
-            "CBI2CghtZXRhZGF0YRgHIAMoCzIfLmxpdmVraXQuUzNVcGxvYWQuTWV0YWRh",
-            "dGFFbnRyeUIDwFABEhQKB3RhZ2dpbmcYCCABKAlCA8BQARIgChNjb250ZW50",
-            "X2Rpc3Bvc2l0aW9uGAkgASgJQgPAUAESIwoFcHJveHkYCiABKAsyFC5saXZl",
-            "a2l0LlByb3h5Q29uZmlnGi8KDU1ldGFkYXRhRW50cnkSCwoDa2V5GAEgASgJ",
-            "Eg0KBXZhbHVlGAIgASgJOgI4ASJaCglHQ1BVcGxvYWQSGAoLY3JlZGVudGlh",
-            "bHMYASABKAlCA8BQAhIOCgZidWNrZXQYAiABKAkSIwoFcHJveHkYAyABKAsy",
-            "FC5saXZla2l0LlByb3h5Q29uZmlnIl4KD0F6dXJlQmxvYlVwbG9hZBIZCgxh",
-            "Y2NvdW50X25hbWUYASABKAlCA8BQARIYCgthY2NvdW50X2tleRgCIAEoCUID",
-            "wFACEhYKDmNvbnRhaW5lcl9uYW1lGAMgASgJIm4KDEFsaU9TU1VwbG9hZBIX",
-            "CgphY2Nlc3Nfa2V5GAEgASgJQgPAUAISEwoGc2VjcmV0GAIgASgJQgPAUAIS",
-            "DgoGcmVnaW9uGAMgASgJEhAKCGVuZHBvaW50GAQgASgJEg4KBmJ1Y2tldBgF",
-            "IAEoCSJDCgtQcm94eUNvbmZpZxILCgN1cmwYASABKAkSEAoIdXNlcm5hbWUY",
-            "AiABKAkSFQoIcGFzc3dvcmQYAyABKAlCA8BQAiKEAQoRTGlzdEVncmVzc1Jl",
-            "cXVlc3QSEQoJcm9vbV9uYW1lGAEgASgJEh4KCWVncmVzc19pZBgCIAEoCUIL",
-            "ulAIZWdyZXNzSUQSDgoGYWN0aXZlGAMgASgIEiwKCnBhZ2VfdG9rZW4YBCAB",
-            "KAsyGC5saXZla2l0LlRva2VuUGFnaW5hdGlvbiJrChJMaXN0RWdyZXNzUmVz",
-            "cG9uc2USIgoFaXRlbXMYASADKAsyEy5saXZla2l0LkVncmVzc0luZm8SMQoP",
-            "bmV4dF9wYWdlX3Rva2VuGAIgASgLMhgubGl2ZWtpdC5Ub2tlblBhZ2luYXRp",
-            "b24iMwoRU3RvcEVncmVzc1JlcXVlc3QSHgoJZWdyZXNzX2lkGAEgASgJQgu6",
-            "UAhlZ3Jlc3NJRCKqCAoKRWdyZXNzSW5mbxIeCgllZ3Jlc3NfaWQYASABKAlC",
-            "C7pQCGVncmVzc0lEEhoKB3Jvb21faWQYAiABKAlCCbpQBnJvb21JRBIRCgly",
-            "b29tX25hbWUYDSABKAkSLgoLc291cmNlX3R5cGUYGiABKA4yGS5saXZla2l0",
-            "LkVncmVzc1NvdXJjZVR5cGUSJQoGc3RhdHVzGAMgASgOMhUubGl2ZWtpdC5F",
-            "Z3Jlc3NTdGF0dXMSEgoKc3RhcnRlZF9hdBgKIAEoAxIQCghlbmRlZF9hdBgL",
-            "IAEoAxISCgp1cGRhdGVkX2F0GBIgASgDEi0KBmVncmVzcxgdIAEoCzIbLmxp",
-            "dmVraXQuU3RhcnRFZ3Jlc3NSZXF1ZXN0SAASLgoGcmVwbGF5GB4gASgLMhwu",
-            "bGl2ZWtpdC5FeHBvcnRSZXBsYXlSZXF1ZXN0SAASPQoOcm9vbV9jb21wb3Np",
-            "dGUYBCABKAsyIy5saXZla2l0LlJvb21Db21wb3NpdGVFZ3Jlc3NSZXF1ZXN0",
-            "SAASKAoDd2ViGA4gASgLMhkubGl2ZWtpdC5XZWJFZ3Jlc3NSZXF1ZXN0SAAS",
-            "OAoLcGFydGljaXBhbnQYEyABKAsyIS5saXZla2l0LlBhcnRpY2lwYW50RWdy",
-            "ZXNzUmVxdWVzdEgAEj8KD3RyYWNrX2NvbXBvc2l0ZRgFIAEoCzIkLmxpdmVr",
-            "aXQuVHJhY2tDb21wb3NpdGVFZ3Jlc3NSZXF1ZXN0SAASLAoFdHJhY2sYBiAB",
-            "KAsyGy5saXZla2l0LlRyYWNrRWdyZXNzUmVxdWVzdEgAEisKDnN0cmVhbV9y",
-            "ZXN1bHRzGA8gAygLMhMubGl2ZWtpdC5TdHJlYW1JbmZvEicKDGZpbGVfcmVz",
-            "dWx0cxgQIAMoCzIRLmxpdmVraXQuRmlsZUluZm8SLgoPc2VnbWVudF9yZXN1",
-            "bHRzGBEgAygLMhUubGl2ZWtpdC5TZWdtZW50c0luZm8SKgoNaW1hZ2VfcmVz",
-            "dWx0cxgUIAMoCzITLmxpdmVraXQuSW1hZ2VzSW5mbxINCgVlcnJvchgJIAEo",
-            "CRISCgplcnJvcl9jb2RlGBYgASgFEg8KB2RldGFpbHMYFSABKAkSGQoRbWFu",
-            "aWZlc3RfbG9jYXRpb24YFyABKAkSGwoTYmFja3VwX3N0b3JhZ2VfdXNlZBgZ",
-            "IAEoCBITCgtyZXRyeV9jb3VudBgbIAEoBRItCgZzdHJlYW0YByABKAsyFy5s",
-            "aXZla2l0LlN0cmVhbUluZm9MaXN0QgIYAUgBEiUKBGZpbGUYCCABKAsyES5s",
-            "aXZla2l0LkZpbGVJbmZvQgIYAUgBEi0KCHNlZ21lbnRzGAwgASgLMhUubGl2",
-            "ZWtpdC5TZWdtZW50c0luZm9CAhgBSAFCCQoHcmVxdWVzdEIICgZyZXN1bHQi",
-            "8AEKClN0cmVhbUluZm8SCwoDdXJsGAEgASgJEhIKCnN0YXJ0ZWRfYXQYAiAB",
-            "KAMSEAoIZW5kZWRfYXQYAyABKAMSEAoIZHVyYXRpb24YBCABKAMSKgoGc3Rh",
-            "dHVzGAUgASgOMhoubGl2ZWtpdC5TdHJlYW1JbmZvLlN0YXR1cxINCgVlcnJv",
-            "chgGIAEoCRIVCg1sYXN0X3JldHJ5X2F0GAcgASgDEg8KB3JldHJpZXMYCCAB",
-            "KA0SCgoCaWQYCSABKAkiLgoGU3RhdHVzEgoKBkFDVElWRRAAEgwKCEZJTklT",
-            "SEVEEAESCgoGRkFJTEVEEAIidAoIRmlsZUluZm8SEAoIZmlsZW5hbWUYASAB",
-            "KAkSEgoKc3RhcnRlZF9hdBgCIAEoAxIQCghlbmRlZF9hdBgDIAEoAxIQCghk",
-            "dXJhdGlvbhgGIAEoAxIMCgRzaXplGAQgASgDEhAKCGxvY2F0aW9uGAUgASgJ",
-            "ItkBCgxTZWdtZW50c0luZm8SFQoNcGxheWxpc3RfbmFtZRgBIAEoCRIaChJs",
-            "aXZlX3BsYXlsaXN0X25hbWUYCCABKAkSEAoIZHVyYXRpb24YAiABKAMSDAoE",
-            "c2l6ZRgDIAEoAxIZChFwbGF5bGlzdF9sb2NhdGlvbhgEIAEoCRIeChZsaXZl",
-            "X3BsYXlsaXN0X2xvY2F0aW9uGAkgASgJEhUKDXNlZ21lbnRfY291bnQYBSAB",
-            "KAMSEgoKc3RhcnRlZF9hdBgGIAEoAxIQCghlbmRlZF9hdBgHIAEoAyJgCgpJ",
-            "bWFnZXNJbmZvEhcKD2ZpbGVuYW1lX3ByZWZpeBgEIAEoCRITCgtpbWFnZV9j",
-            "b3VudBgBIAEoAxISCgpzdGFydGVkX2F0GAIgASgDEhAKCGVuZGVkX2F0GAMg",
-            "ASgDIusBChVBdXRvUGFydGljaXBhbnRFZ3Jlc3MSMAoGcHJlc2V0GAEgASgO",
-            "Mh4ubGl2ZWtpdC5FbmNvZGluZ09wdGlvbnNQcmVzZXRIABIsCghhZHZhbmNl",
-            "ZBgCIAEoCzIYLmxpdmVraXQuRW5jb2RpbmdPcHRpb25zSAASMAoMZmlsZV9v",
-            "dXRwdXRzGAMgAygLMhoubGl2ZWtpdC5FbmNvZGVkRmlsZU91dHB1dBI1Cg9z",
-            "ZWdtZW50X291dHB1dHMYBCADKAsyHC5saXZla2l0LlNlZ21lbnRlZEZpbGVP",
-            "dXRwdXRCCQoHb3B0aW9ucyLfAQoPQXV0b1RyYWNrRWdyZXNzEhAKCGZpbGVw",
-            "YXRoGAEgASgJEhgKEGRpc2FibGVfbWFuaWZlc3QYBSABKAgSHwoCczMYAiAB",
-            "KAsyES5saXZla2l0LlMzVXBsb2FkSAASIQoDZ2NwGAMgASgLMhIubGl2ZWtp",
-            "dC5HQ1BVcGxvYWRIABIpCgVhenVyZRgEIAEoCzIYLmxpdmVraXQuQXp1cmVC",
-            "bG9iVXBsb2FkSAASJwoGYWxpT1NTGAYgASgLMhUubGl2ZWtpdC5BbGlPU1NV",
-            "cGxvYWRIAEIICgZvdXRwdXQixwMKE0V4cG9ydFJlcGxheVJlcXVlc3QSHgoJ",
-            "cmVwbGF5X2lkGAEgASgJQgu6UAhyZXBsYXlJRBIXCg9zdGFydF9vZmZzZXRf",
-            "bXMYAiABKAMSFQoNZW5kX29mZnNldF9tcxgDIAEoAxIrCgh0ZW1wbGF0ZRgE",
-            "IAEoCzIXLmxpdmVraXQuVGVtcGxhdGVTb3VyY2VIABIhCgN3ZWIYBSABKAsy",
-            "Ei5saXZla2l0LldlYlNvdXJjZUgAEiUKBW1lZGlhGAYgASgLMhQubGl2ZWtp",
-            "dC5NZWRpYVNvdXJjZUgAEjAKBnByZXNldBgHIAEoDjIeLmxpdmVraXQuRW5j",
-            "b2RpbmdPcHRpb25zUHJlc2V0SAESLAoIYWR2YW5jZWQYCCABKAsyGC5saXZl",
-            "a2l0LkVuY29kaW5nT3B0aW9uc0gBEiAKB291dHB1dHMYCSADKAsyDy5saXZl",
-            "a2l0Lk91dHB1dBInCgdzdG9yYWdlGAogASgLMhYubGl2ZWtpdC5TdG9yYWdl",
-            "Q29uZmlnEigKCHdlYmhvb2tzGAsgAygLMhYubGl2ZWtpdC5XZWJob29rQ29u",
-            "ZmlnQggKBnNvdXJjZUIKCghlbmNvZGluZyKjBQoaUm9vbUNvbXBvc2l0ZUVn",
-            "cmVzc1JlcXVlc3QSEQoJcm9vbV9uYW1lGAEgASgJEg4KBmxheW91dBgCIAEo",
-            "CRISCgphdWRpb19vbmx5GAMgASgIEioKDGF1ZGlvX21peGluZxgPIAEoDjIU",
-            "LmxpdmVraXQuQXVkaW9NaXhpbmcSEgoKdmlkZW9fb25seRgEIAEoCBIXCg9j",
-            "dXN0b21fYmFzZV91cmwYBSABKAkSLgoEZmlsZRgGIAEoCzIaLmxpdmVraXQu",
-            "RW5jb2RlZEZpbGVPdXRwdXRCAhgBSAASKwoGc3RyZWFtGAcgASgLMhUubGl2",
-            "ZWtpdC5TdHJlYW1PdXRwdXRCAhgBSAASNAoIc2VnbWVudHMYCiABKAsyHC5s",
-            "aXZla2l0LlNlZ21lbnRlZEZpbGVPdXRwdXRCAhgBSAASMAoGcHJlc2V0GAgg",
-            "ASgOMh4ubGl2ZWtpdC5FbmNvZGluZ09wdGlvbnNQcmVzZXRIARIsCghhZHZh",
-            "bmNlZBgJIAEoCzIYLmxpdmVraXQuRW5jb2RpbmdPcHRpb25zSAESMAoMZmls",
-            "ZV9vdXRwdXRzGAsgAygLMhoubGl2ZWtpdC5FbmNvZGVkRmlsZU91dHB1dBIt",
-            "Cg5zdHJlYW1fb3V0cHV0cxgMIAMoCzIVLmxpdmVraXQuU3RyZWFtT3V0cHV0",
-            "EjUKD3NlZ21lbnRfb3V0cHV0cxgNIAMoCzIcLmxpdmVraXQuU2VnbWVudGVk",
-            "RmlsZU91dHB1dBIrCg1pbWFnZV9vdXRwdXRzGA4gAygLMhQubGl2ZWtpdC5J",
-            "bWFnZU91dHB1dBIoCgh3ZWJob29rcxgQIAMoCzIWLmxpdmVraXQuV2ViaG9v",
-            "a0NvbmZpZ0IICgZvdXRwdXRCCQoHb3B0aW9ucyLaBAoQV2ViRWdyZXNzUmVx",
-            "dWVzdBILCgN1cmwYASABKAkSEgoKYXVkaW9fb25seRgCIAEoCBISCgp2aWRl",
-            "b19vbmx5GAMgASgIEhoKEmF3YWl0X3N0YXJ0X3NpZ25hbBgMIAEoCBIuCgRm",
-            "aWxlGAQgASgLMhoubGl2ZWtpdC5FbmNvZGVkRmlsZU91dHB1dEICGAFIABIr",
-            "CgZzdHJlYW0YBSABKAsyFS5saXZla2l0LlN0cmVhbU91dHB1dEICGAFIABI0",
-            "CghzZWdtZW50cxgGIAEoCzIcLmxpdmVraXQuU2VnbWVudGVkRmlsZU91dHB1",
-            "dEICGAFIABIwCgZwcmVzZXQYByABKA4yHi5saXZla2l0LkVuY29kaW5nT3B0",
-            "aW9uc1ByZXNldEgBEiwKCGFkdmFuY2VkGAggASgLMhgubGl2ZWtpdC5FbmNv",
-            "ZGluZ09wdGlvbnNIARIwCgxmaWxlX291dHB1dHMYCSADKAsyGi5saXZla2l0",
-            "LkVuY29kZWRGaWxlT3V0cHV0Ei0KDnN0cmVhbV9vdXRwdXRzGAogAygLMhUu",
-            "bGl2ZWtpdC5TdHJlYW1PdXRwdXQSNQoPc2VnbWVudF9vdXRwdXRzGAsgAygL",
-            "MhwubGl2ZWtpdC5TZWdtZW50ZWRGaWxlT3V0cHV0EisKDWltYWdlX291dHB1",
-            "dHMYDSADKAsyFC5saXZla2l0LkltYWdlT3V0cHV0EigKCHdlYmhvb2tzGA4g",
-            "AygLMhYubGl2ZWtpdC5XZWJob29rQ29uZmlnQggKBm91dHB1dEIJCgdvcHRp",
-            "b25zIq8DChhQYXJ0aWNpcGFudEVncmVzc1JlcXVlc3QSEQoJcm9vbV9uYW1l",
-            "GAEgASgJEhAKCGlkZW50aXR5GAIgASgJEhQKDHNjcmVlbl9zaGFyZRgDIAEo",
-            "CBIwCgZwcmVzZXQYBCABKA4yHi5saXZla2l0LkVuY29kaW5nT3B0aW9uc1By",
-            "ZXNldEgAEiwKCGFkdmFuY2VkGAUgASgLMhgubGl2ZWtpdC5FbmNvZGluZ09w",
-            "dGlvbnNIABIwCgxmaWxlX291dHB1dHMYBiADKAsyGi5saXZla2l0LkVuY29k",
-            "ZWRGaWxlT3V0cHV0Ei0KDnN0cmVhbV9vdXRwdXRzGAcgAygLMhUubGl2ZWtp",
-            "dC5TdHJlYW1PdXRwdXQSNQoPc2VnbWVudF9vdXRwdXRzGAggAygLMhwubGl2",
-            "ZWtpdC5TZWdtZW50ZWRGaWxlT3V0cHV0EisKDWltYWdlX291dHB1dHMYCSAD",
-            "KAsyFC5saXZla2l0LkltYWdlT3V0cHV0EigKCHdlYmhvb2tzGAogAygLMhYu",
-            "bGl2ZWtpdC5XZWJob29rQ29uZmlnQgkKB29wdGlvbnMi+QQKG1RyYWNrQ29t",
-            "cG9zaXRlRWdyZXNzUmVxdWVzdBIRCglyb29tX25hbWUYASABKAkSJwoOYXVk",
-            "aW9fdHJhY2tfaWQYAiABKAlCD7pQDGF1ZGlvVHJhY2tJRBInCg52aWRlb190",
-            "cmFja19pZBgDIAEoCUIPulAMdmlkZW9UcmFja0lEEi4KBGZpbGUYBCABKAsy",
-            "Gi5saXZla2l0LkVuY29kZWRGaWxlT3V0cHV0QgIYAUgAEisKBnN0cmVhbRgF",
-            "IAEoCzIVLmxpdmVraXQuU3RyZWFtT3V0cHV0QgIYAUgAEjQKCHNlZ21lbnRz",
-            "GAggASgLMhwubGl2ZWtpdC5TZWdtZW50ZWRGaWxlT3V0cHV0QgIYAUgAEjAK",
-            "BnByZXNldBgGIAEoDjIeLmxpdmVraXQuRW5jb2RpbmdPcHRpb25zUHJlc2V0",
-            "SAESLAoIYWR2YW5jZWQYByABKAsyGC5saXZla2l0LkVuY29kaW5nT3B0aW9u",
-            "c0gBEjAKDGZpbGVfb3V0cHV0cxgLIAMoCzIaLmxpdmVraXQuRW5jb2RlZEZp",
-            "bGVPdXRwdXQSLQoOc3RyZWFtX291dHB1dHMYDCADKAsyFS5saXZla2l0LlN0",
-            "cmVhbU91dHB1dBI1Cg9zZWdtZW50X291dHB1dHMYDSADKAsyHC5saXZla2l0",
-            "LlNlZ21lbnRlZEZpbGVPdXRwdXQSKwoNaW1hZ2Vfb3V0cHV0cxgOIAMoCzIU",
-            "LmxpdmVraXQuSW1hZ2VPdXRwdXQSKAoId2ViaG9va3MYDyADKAsyFi5saXZl",
-            "a2l0LldlYmhvb2tDb25maWdCCAoGb3V0cHV0QgkKB29wdGlvbnMivQEKElRy",
-            "YWNrRWdyZXNzUmVxdWVzdBIRCglyb29tX25hbWUYASABKAkSHAoIdHJhY2tf",
-            "aWQYAiABKAlCCrpQB3RyYWNrSUQSKQoEZmlsZRgDIAEoCzIZLmxpdmVraXQu",
-            "RGlyZWN0RmlsZU91dHB1dEgAEhcKDXdlYnNvY2tldF91cmwYBCABKAlIABIo",
-            "Cgh3ZWJob29rcxgFIAMoCzIWLmxpdmVraXQuV2ViaG9va0NvbmZpZ0IICgZv",
-            "dXRwdXQi4AEKEERpcmVjdEZpbGVPdXRwdXQSEAoIZmlsZXBhdGgYASABKAkS",
-            "GAoQZGlzYWJsZV9tYW5pZmVzdBgFIAEoCBIfCgJzMxgCIAEoCzIRLmxpdmVr",
-            "aXQuUzNVcGxvYWRIABIhCgNnY3AYAyABKAsyEi5saXZla2l0LkdDUFVwbG9h",
-            "ZEgAEikKBWF6dXJlGAQgASgLMhgubGl2ZWtpdC5BenVyZUJsb2JVcGxvYWRI",
-            "ABInCgZhbGlPU1MYBiABKAsyFS5saXZla2l0LkFsaU9TU1VwbG9hZEgAQggK",
-            "Bm91dHB1dCKOAgoRRW5jb2RlZEZpbGVPdXRwdXQSKwoJZmlsZV90eXBlGAEg",
-            "ASgOMhgubGl2ZWtpdC5FbmNvZGVkRmlsZVR5cGUSEAoIZmlsZXBhdGgYAiAB",
-            "KAkSGAoQZGlzYWJsZV9tYW5pZmVzdBgGIAEoCBIfCgJzMxgDIAEoCzIRLmxp",
-            "dmVraXQuUzNVcGxvYWRIABIhCgNnY3AYBCABKAsyEi5saXZla2l0LkdDUFVw",
-            "bG9hZEgAEikKBWF6dXJlGAUgASgLMhgubGl2ZWtpdC5BenVyZUJsb2JVcGxv",
-            "YWRIABInCgZhbGlPU1MYByABKAsyFS5saXZla2l0LkFsaU9TU1VwbG9hZEgA",
-            "QggKBm91dHB1dCJFChNVcGRhdGVMYXlvdXRSZXF1ZXN0Eh4KCWVncmVzc19p",
-            "ZBgBIAEoCUILulAIZWdyZXNzSUQSDgoGbGF5b3V0GAIgASgJIqABChNVcGRh",
-            "dGVTdHJlYW1SZXF1ZXN0Eh4KCWVncmVzc19pZBgBIAEoCUILulAIZWdyZXNz",
-            "SUQSFwoPYWRkX291dHB1dF91cmxzGAIgAygJEhoKEnJlbW92ZV9vdXRwdXRf",
-            "dXJscxgDIAMoCRI0ChBhZGRfZGVzdGluYXRpb25zGAQgAygLMhoubGl2ZWtp",
-            "dC5TdHJlYW1EZXN0aW5hdGlvbiIzCg5TdHJlYW1JbmZvTGlzdBIhCgRpbmZv",
-            "GAEgAygLMhMubGl2ZWtpdC5TdHJlYW1JbmZvKlcKDEF1ZGlvQ2hhbm5lbBIW",
-            "ChJBVURJT19DSEFOTkVMX0JPVEgQABIWChJBVURJT19DSEFOTkVMX0xFRlQQ",
-            "ARIXChNBVURJT19DSEFOTkVMX1JJR0hUEAIq4AEKFUVuY29kaW5nT3B0aW9u",
-            "c1ByZXNldBIQCgxIMjY0XzcyMFBfMzAQABIQCgxIMjY0XzcyMFBfNjAQARIR",
-            "Cg1IMjY0XzEwODBQXzMwEAISEQoNSDI2NF8xMDgwUF82MBADEhkKFVBPUlRS",
-            "QUlUX0gyNjRfNzIwUF8zMBAEEhkKFVBPUlRSQUlUX0gyNjRfNzIwUF82MBAF",
-            "EhoKFlBPUlRSQUlUX0gyNjRfMTA4MFBfMzAQBhIaChZQT1JUUkFJVF9IMjY0",
-            "XzEwODBQXzYwEAcSDwoLUEFTU1RIUk9VR0gQCCpCCg9FbmNvZGVkRmlsZVR5",
-            "cGUSFAoQREVGQVVMVF9GSUxFVFlQRRAAEgcKA01QNBABEgcKA09HRxACEgcK",
-            "A01QMxADKkgKDlN0cmVhbVByb3RvY29sEhQKEERFRkFVTFRfUFJPVE9DT0wQ",
-            "ABIICgRSVE1QEAESBwoDU1JUEAISDQoJV0VCU09DS0VUEAMqZQoVU2VnbWVu",
-            "dGVkRmlsZVByb3RvY29sEiMKH0RFRkFVTFRfU0VHTUVOVEVEX0ZJTEVfUFJP",
-            "VE9DT0wQABIQCgxITFNfUFJPVE9DT0wQARIVChFITFNfRk1QNF9QUk9UT0NP",
-            "TBACKi8KE1NlZ21lbnRlZEZpbGVTdWZmaXgSCQoFSU5ERVgQABINCglUSU1F",
-            "U1RBTVAQASpmCg9JbWFnZUZpbGVTdWZmaXgSFgoSSU1BR0VfU1VGRklYX0lO",
-            "REVYEAASGgoWSU1BR0VfU1VGRklYX1RJTUVTVEFNUBABEh8KG0lNQUdFX1NV",
-            "RkZJWF9OT05FX09WRVJXUklURRACKkoKEEVncmVzc1NvdXJjZVR5cGUSGgoW",
-            "RUdSRVNTX1NPVVJDRV9UWVBFX1dFQhAAEhoKFkVHUkVTU19TT1VSQ0VfVFlQ",
-            "RV9TREsQASqfAQoMRWdyZXNzU3RhdHVzEhMKD0VHUkVTU19TVEFSVElORxAA",
-            "EhEKDUVHUkVTU19BQ1RJVkUQARIRCg1FR1JFU1NfRU5ESU5HEAISEwoPRUdS",
-            "RVNTX0NPTVBMRVRFEAMSEQoNRUdSRVNTX0ZBSUxFRBAEEhIKDkVHUkVTU19B",
-            "Qk9SVEVEEAUSGAoURUdSRVNTX0xJTUlUX1JFQUNIRUQQBipVCgtBdWRpb01p",
-            "eGluZxISCg5ERUZBVUxUX01JWElORxAAEhYKEkRVQUxfQ0hBTk5FTF9BR0VO",
-            "VBABEhoKFkRVQUxfQ0hBTk5FTF9BTFRFUk5BVEUQAjLdBQoGRWdyZXNzEj8K",
-            "C1N0YXJ0RWdyZXNzEhsubGl2ZWtpdC5TdGFydEVncmVzc1JlcXVlc3QaEy5s",
-            "aXZla2l0LkVncmVzc0luZm8SQQoMVXBkYXRlTGF5b3V0EhwubGl2ZWtpdC5V",
-            "cGRhdGVMYXlvdXRSZXF1ZXN0GhMubGl2ZWtpdC5FZ3Jlc3NJbmZvEkEKDFVw",
-            "ZGF0ZVN0cmVhbRIcLmxpdmVraXQuVXBkYXRlU3RyZWFtUmVxdWVzdBoTLmxp",
-            "dmVraXQuRWdyZXNzSW5mbxJFCgpMaXN0RWdyZXNzEhoubGl2ZWtpdC5MaXN0",
-            "RWdyZXNzUmVxdWVzdBobLmxpdmVraXQuTGlzdEVncmVzc1Jlc3BvbnNlEj0K",
-            "ClN0b3BFZ3Jlc3MSGi5saXZla2l0LlN0b3BFZ3Jlc3NSZXF1ZXN0GhMubGl2",
-            "ZWtpdC5FZ3Jlc3NJbmZvElQKGFN0YXJ0Um9vbUNvbXBvc2l0ZUVncmVzcxIj",
-            "LmxpdmVraXQuUm9vbUNvbXBvc2l0ZUVncmVzc1JlcXVlc3QaEy5saXZla2l0",
-            "LkVncmVzc0luZm8SQAoOU3RhcnRXZWJFZ3Jlc3MSGS5saXZla2l0LldlYkVn",
-            "cmVzc1JlcXVlc3QaEy5saXZla2l0LkVncmVzc0luZm8SUAoWU3RhcnRQYXJ0",
-            "aWNpcGFudEVncmVzcxIhLmxpdmVraXQuUGFydGljaXBhbnRFZ3Jlc3NSZXF1",
-            "ZXN0GhMubGl2ZWtpdC5FZ3Jlc3NJbmZvElYKGVN0YXJ0VHJhY2tDb21wb3Np",
-            "dGVFZ3Jlc3MSJC5saXZla2l0LlRyYWNrQ29tcG9zaXRlRWdyZXNzUmVxdWVz",
-            "dBoTLmxpdmVraXQuRWdyZXNzSW5mbxJEChBTdGFydFRyYWNrRWdyZXNzEhsu",
-            "bGl2ZWtpdC5UcmFja0VncmVzc1JlcXVlc3QaEy5saXZla2l0LkVncmVzc0lu",
-            "Zm9CRlojZ2l0aHViLmNvbS9saXZla2l0L3Byb3RvY29sL2xpdmVraXSqAg1M",
-            "aXZlS2l0LlByb3Rv6gIOTGl2ZUtpdDo6UHJvdG9iBnByb3RvMw=="));
+            "bHMucHJvdG8aFmV4cG9zdXJlL29wdGlvbnMucHJvdG8aFGxvZ2dlci9vcHRp",
+            "b25zLnByb3RvIokDChJTdGFydEVncmVzc1JlcXVlc3QSEQoJcm9vbV9uYW1l",
+            "GAEgASgJEisKCHRlbXBsYXRlGAIgASgLMhcubGl2ZWtpdC5UZW1wbGF0ZVNv",
+            "dXJjZUgAEiEKA3dlYhgDIAEoCzISLmxpdmVraXQuV2ViU291cmNlSAASJQoF",
+            "bWVkaWEYBCABKAsyFC5saXZla2l0Lk1lZGlhU291cmNlSAASMAoGcHJlc2V0",
+            "GAUgASgOMh4ubGl2ZWtpdC5FbmNvZGluZ09wdGlvbnNQcmVzZXRIARIsCghh",
+            "ZHZhbmNlZBgGIAEoCzIYLmxpdmVraXQuRW5jb2RpbmdPcHRpb25zSAESIAoH",
+            "b3V0cHV0cxgHIAMoCzIPLmxpdmVraXQuT3V0cHV0EicKB3N0b3JhZ2UYCCAB",
+            "KAsyFi5saXZla2l0LlN0b3JhZ2VDb25maWcSKAoId2ViaG9va3MYCSADKAsy",
+            "Fi5saXZla2l0LldlYmhvb2tDb25maWdCCAoGc291cmNlQgoKCGVuY29kaW5n",
+            "ImEKDlRlbXBsYXRlU291cmNlEg4KBmxheW91dBgBIAEoCRISCgphdWRpb19v",
+            "bmx5GAIgASgIEhIKCnZpZGVvX29ubHkYAyABKAgSFwoPY3VzdG9tX2Jhc2Vf",
+            "dXJsGAQgASgJIlwKCVdlYlNvdXJjZRILCgN1cmwYASABKAkSEgoKYXVkaW9f",
+            "b25seRgCIAEoCBISCgp2aWRlb19vbmx5GAMgASgIEhoKEmF3YWl0X3N0YXJ0",
+            "X3NpZ25hbBgEIAEoCCLpAQoLTWVkaWFTb3VyY2USKQoOdmlkZW9fdHJhY2tf",
+            "aWQYASABKAlCD7pQDHZpZGVvVHJhY2tJREgAEjYKEXBhcnRpY2lwYW50X3Zp",
+            "ZGVvGAIgASgLMhkubGl2ZWtpdC5QYXJ0aWNpcGFudFZpZGVvSAASJgoGdmlk",
+            "ZW9zGAUgASgLMhQubGl2ZWtpdC5WaWRlb0NvbmZpZ0gAEiMKBWF1ZGlvGAMg",
+            "ASgLMhQubGl2ZWtpdC5BdWRpb0NvbmZpZxIhCgRkYXRhGAQgASgLMhMubGl2",
+            "ZWtpdC5EYXRhQ29uZmlnQgcKBXZpZGVvIkEKEFBhcnRpY2lwYW50VmlkZW8S",
+            "EAoIaWRlbnRpdHkYASABKAkSGwoTcHJlZmVyX3NjcmVlbl9zaGFyZRgCIAEo",
+            "CCJNCgtWaWRlb0NvbmZpZxITCgtjYXB0dXJlX2FsbBgBIAEoCBIpCglzZWxl",
+            "Y3RvcnMYAiADKAsyFi5saXZla2l0LlZpZGVvU2VsZWN0b3IifQoNVmlkZW9T",
+            "ZWxlY3RvchIeCgh0cmFja19pZBgBIAEoCUIKulAHdHJhY2tJREgAEh4KFHBh",
+            "cnRpY2lwYW50X2lkZW50aXR5GAIgASgJSAASEgoKdHJhY2tfbmFtZRgDIAEo",
+            "CRIPCgdleGNsdWRlGAQgASgIQgcKBW1hdGNoIkcKC0F1ZGlvQ29uZmlnEhMK",
+            "C2NhcHR1cmVfYWxsGAEgASgIEiMKBnJvdXRlcxgCIAMoCzITLmxpdmVraXQu",
+            "QXVkaW9Sb3V0ZSLdAQoKQXVkaW9Sb3V0ZRIeCgh0cmFja19pZBgBIAEoCUIK",
+            "ulAHdHJhY2tJREgAEh4KFHBhcnRpY2lwYW50X2lkZW50aXR5GAIgASgJSAAS",
+            "OQoQcGFydGljaXBhbnRfa2luZBgDIAEoDjIdLmxpdmVraXQuUGFydGljaXBh",
+            "bnRJbmZvLktpbmRIABISCgp0cmFja19uYW1lGAUgASgJEg8KB2V4Y2x1ZGUY",
+            "BiABKAgSJgoHY2hhbm5lbBgEIAEoDjIVLmxpdmVraXQuQXVkaW9DaGFubmVs",
+            "QgcKBW1hdGNoIksKCkRhdGFDb25maWcSEwoLY2FwdHVyZV9hbGwYASABKAgS",
+            "KAoJc2VsZWN0b3JzGAIgAygLMhUubGl2ZWtpdC5EYXRhU2VsZWN0b3IifAoM",
+            "RGF0YVNlbGVjdG9yEh4KCHRyYWNrX2lkGAEgASgJQgq6UAd0cmFja0lESAAS",
+            "HgoUcGFydGljaXBhbnRfaWRlbnRpdHkYAiABKAlIABISCgp0cmFja19uYW1l",
+            "GAMgASgJEg8KB2V4Y2x1ZGUYBCABKAhCBwoFbWF0Y2givwIKD0VuY29kaW5n",
+            "T3B0aW9ucxINCgV3aWR0aBgBIAEoBRIOCgZoZWlnaHQYAiABKAUSDQoFZGVw",
+            "dGgYAyABKAUSEQoJZnJhbWVyYXRlGAQgASgFEigKC2F1ZGlvX2NvZGVjGAUg",
+            "ASgOMhMubGl2ZWtpdC5BdWRpb0NvZGVjEhUKDWF1ZGlvX2JpdHJhdGUYBiAB",
+            "KAUSFwoPYXVkaW9fZnJlcXVlbmN5GAcgASgFEigKC3ZpZGVvX2NvZGVjGAgg",
+            "ASgOMhMubGl2ZWtpdC5WaWRlb0NvZGVjEhUKDXZpZGVvX2JpdHJhdGUYCSAB",
+            "KAUSGgoSa2V5X2ZyYW1lX2ludGVydmFsGAogASgBEhkKDWF1ZGlvX3F1YWxp",
+            "dHkYCyABKAVCAhgBEhkKDXZpZGVvX3F1YWxpdHkYDCABKAVCAhgBIuMBCgZP",
+            "dXRwdXQSIwoEZmlsZRgBIAEoCzITLmxpdmVraXQuRmlsZU91dHB1dEgAEicK",
+            "BnN0cmVhbRgCIAEoCzIVLmxpdmVraXQuU3RyZWFtT3V0cHV0SAASMAoIc2Vn",
+            "bWVudHMYAyABKAsyHC5saXZla2l0LlNlZ21lbnRlZEZpbGVPdXRwdXRIABIm",
+            "CgZpbWFnZXMYBCABKAsyFC5saXZla2l0LkltYWdlT3V0cHV0SAASJwoHc3Rv",
+            "cmFnZRgGIAEoCzIWLmxpdmVraXQuU3RvcmFnZUNvbmZpZ0IICgZjb25maWci",
+            "ZQoKRmlsZU91dHB1dBIrCglmaWxlX3R5cGUYASABKA4yGC5saXZla2l0LkVu",
+            "Y29kZWRGaWxlVHlwZRIQCghmaWxlcGF0aBgCIAEoCRIYChBkaXNhYmxlX21h",
+            "bmlmZXN0GAMgASgIIn4KDFN0cmVhbU91dHB1dBIpCghwcm90b2NvbBgBIAEo",
+            "DjIXLmxpdmVraXQuU3RyZWFtUHJvdG9jb2wSEQoEdXJscxgCIAMoCUIDyFAB",
+            "EjAKDGRlc3RpbmF0aW9ucxgDIAMoCzIaLmxpdmVraXQuU3RyZWFtRGVzdGlu",
+            "YXRpb24iMQoRU3RyZWFtRGVzdGluYXRpb24SCgoCaWQYASABKAkSEAoDdXJs",
+            "GAIgASgJQgPIUAEioAMKE1NlZ21lbnRlZEZpbGVPdXRwdXQSMAoIcHJvdG9j",
+            "b2wYASABKA4yHi5saXZla2l0LlNlZ21lbnRlZEZpbGVQcm90b2NvbBIXCg9m",
+            "aWxlbmFtZV9wcmVmaXgYAiABKAkSFQoNcGxheWxpc3RfbmFtZRgDIAEoCRIa",
+            "ChJsaXZlX3BsYXlsaXN0X25hbWUYCyABKAkSGAoQc2VnbWVudF9kdXJhdGlv",
+            "bhgEIAEoDRI1Cg9maWxlbmFtZV9zdWZmaXgYCiABKA4yHC5saXZla2l0LlNl",
+            "Z21lbnRlZEZpbGVTdWZmaXgSGAoQZGlzYWJsZV9tYW5pZmVzdBgIIAEoCBIf",
+            "CgJzMxgFIAEoCzIRLmxpdmVraXQuUzNVcGxvYWRIABIhCgNnY3AYBiABKAsy",
+            "Ei5saXZla2l0LkdDUFVwbG9hZEgAEikKBWF6dXJlGAcgASgLMhgubGl2ZWtp",
+            "dC5BenVyZUJsb2JVcGxvYWRIABInCgZhbGlPU1MYCSABKAsyFS5saXZla2l0",
+            "LkFsaU9TU1VwbG9hZEgAQggKBm91dHB1dCL4AgoLSW1hZ2VPdXRwdXQSGAoQ",
+            "Y2FwdHVyZV9pbnRlcnZhbBgBIAEoDRINCgV3aWR0aBgCIAEoBRIOCgZoZWln",
+            "aHQYAyABKAUSFwoPZmlsZW5hbWVfcHJlZml4GAQgASgJEjEKD2ZpbGVuYW1l",
+            "X3N1ZmZpeBgFIAEoDjIYLmxpdmVraXQuSW1hZ2VGaWxlU3VmZml4EigKC2lt",
+            "YWdlX2NvZGVjGAYgASgOMhMubGl2ZWtpdC5JbWFnZUNvZGVjEhgKEGRpc2Fi",
+            "bGVfbWFuaWZlc3QYByABKAgSHwoCczMYCCABKAsyES5saXZla2l0LlMzVXBs",
+            "b2FkSAASIQoDZ2NwGAkgASgLMhIubGl2ZWtpdC5HQ1BVcGxvYWRIABIpCgVh",
+            "enVyZRgKIAEoCzIYLmxpdmVraXQuQXp1cmVCbG9iVXBsb2FkSAASJwoGYWxp",
+            "T1NTGAsgASgLMhUubGl2ZWtpdC5BbGlPU1NVcGxvYWRIAEIICgZvdXRwdXQi",
+            "swEKDVN0b3JhZ2VDb25maWcSHwoCczMYASABKAsyES5saXZla2l0LlMzVXBs",
+            "b2FkSAASIQoDZ2NwGAIgASgLMhIubGl2ZWtpdC5HQ1BVcGxvYWRIABIpCgVh",
+            "enVyZRgDIAEoCzIYLmxpdmVraXQuQXp1cmVCbG9iVXBsb2FkSAASJwoGYWxp",
+            "T1NTGAQgASgLMhUubGl2ZWtpdC5BbGlPU1NVcGxvYWRIAEIKCghwcm92aWRl",
+            "ciLNAwoIUzNVcGxvYWQSGgoKYWNjZXNzX2tleRgBIAEoCUIGwFACyFABEhYK",
+            "BnNlY3JldBgCIAEoCUIGwFACyFABEh0KDXNlc3Npb25fdG9rZW4YCyABKAlC",
+            "BsBQAshQARIcCg9hc3N1bWVfcm9sZV9hcm4YDCABKAlCA8BQARI+Chdhc3N1",
+            "bWVfcm9sZV9leHRlcm5hbF9pZBgNIAEoCUIdulAUYXNzdW1lUm9sZUV4dGVy",
+            "bmFsSUTAUALIUAESDgoGcmVnaW9uGAMgASgJEhAKCGVuZHBvaW50GAQgASgJ",
+            "Eg4KBmJ1Y2tldBgFIAEoCRIYChBmb3JjZV9wYXRoX3N0eWxlGAYgASgIEjYK",
+            "CG1ldGFkYXRhGAcgAygLMh8ubGl2ZWtpdC5TM1VwbG9hZC5NZXRhZGF0YUVu",
+            "dHJ5QgPAUAESFAoHdGFnZ2luZxgIIAEoCUIDwFABEiAKE2NvbnRlbnRfZGlz",
+            "cG9zaXRpb24YCSABKAlCA8BQARIjCgVwcm94eRgKIAEoCzIULmxpdmVraXQu",
+            "UHJveHlDb25maWcaLwoNTWV0YWRhdGFFbnRyeRILCgNrZXkYASABKAkSDQoF",
+            "dmFsdWUYAiABKAk6AjgBIl0KCUdDUFVwbG9hZBIbCgtjcmVkZW50aWFscxgB",
+            "IAEoCUIGwFACyFABEg4KBmJ1Y2tldBgCIAEoCRIjCgVwcm94eRgDIAEoCzIU",
+            "LmxpdmVraXQuUHJveHlDb25maWciYQoPQXp1cmVCbG9iVXBsb2FkEhkKDGFj",
+            "Y291bnRfbmFtZRgBIAEoCUIDwFABEhsKC2FjY291bnRfa2V5GAIgASgJQgbA",
+            "UALIUAESFgoOY29udGFpbmVyX25hbWUYAyABKAkidAoMQWxpT1NTVXBsb2Fk",
+            "EhoKCmFjY2Vzc19rZXkYASABKAlCBsBQAshQARIWCgZzZWNyZXQYAiABKAlC",
+            "BsBQAshQARIOCgZyZWdpb24YAyABKAkSEAoIZW5kcG9pbnQYBCABKAkSDgoG",
+            "YnVja2V0GAUgASgJIkYKC1Byb3h5Q29uZmlnEgsKA3VybBgBIAEoCRIQCgh1",
+            "c2VybmFtZRgCIAEoCRIYCghwYXNzd29yZBgDIAEoCUIGwFACyFABIoQBChFM",
+            "aXN0RWdyZXNzUmVxdWVzdBIRCglyb29tX25hbWUYASABKAkSHgoJZWdyZXNz",
+            "X2lkGAIgASgJQgu6UAhlZ3Jlc3NJRBIOCgZhY3RpdmUYAyABKAgSLAoKcGFn",
+            "ZV90b2tlbhgEIAEoCzIYLmxpdmVraXQuVG9rZW5QYWdpbmF0aW9uImsKEkxp",
+            "c3RFZ3Jlc3NSZXNwb25zZRIiCgVpdGVtcxgBIAMoCzITLmxpdmVraXQuRWdy",
+            "ZXNzSW5mbxIxCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAsyGC5saXZla2l0LlRv",
+            "a2VuUGFnaW5hdGlvbiIzChFTdG9wRWdyZXNzUmVxdWVzdBIeCgllZ3Jlc3Nf",
+            "aWQYASABKAlCC7pQCGVncmVzc0lEIqoICgpFZ3Jlc3NJbmZvEh4KCWVncmVz",
+            "c19pZBgBIAEoCUILulAIZWdyZXNzSUQSGgoHcm9vbV9pZBgCIAEoCUIJulAG",
+            "cm9vbUlEEhEKCXJvb21fbmFtZRgNIAEoCRIuCgtzb3VyY2VfdHlwZRgaIAEo",
+            "DjIZLmxpdmVraXQuRWdyZXNzU291cmNlVHlwZRIlCgZzdGF0dXMYAyABKA4y",
+            "FS5saXZla2l0LkVncmVzc1N0YXR1cxISCgpzdGFydGVkX2F0GAogASgDEhAK",
+            "CGVuZGVkX2F0GAsgASgDEhIKCnVwZGF0ZWRfYXQYEiABKAMSLQoGZWdyZXNz",
+            "GB0gASgLMhsubGl2ZWtpdC5TdGFydEVncmVzc1JlcXVlc3RIABIuCgZyZXBs",
+            "YXkYHiABKAsyHC5saXZla2l0LkV4cG9ydFJlcGxheVJlcXVlc3RIABI9Cg5y",
+            "b29tX2NvbXBvc2l0ZRgEIAEoCzIjLmxpdmVraXQuUm9vbUNvbXBvc2l0ZUVn",
+            "cmVzc1JlcXVlc3RIABIoCgN3ZWIYDiABKAsyGS5saXZla2l0LldlYkVncmVz",
+            "c1JlcXVlc3RIABI4CgtwYXJ0aWNpcGFudBgTIAEoCzIhLmxpdmVraXQuUGFy",
+            "dGljaXBhbnRFZ3Jlc3NSZXF1ZXN0SAASPwoPdHJhY2tfY29tcG9zaXRlGAUg",
+            "ASgLMiQubGl2ZWtpdC5UcmFja0NvbXBvc2l0ZUVncmVzc1JlcXVlc3RIABIs",
+            "CgV0cmFjaxgGIAEoCzIbLmxpdmVraXQuVHJhY2tFZ3Jlc3NSZXF1ZXN0SAAS",
+            "KwoOc3RyZWFtX3Jlc3VsdHMYDyADKAsyEy5saXZla2l0LlN0cmVhbUluZm8S",
+            "JwoMZmlsZV9yZXN1bHRzGBAgAygLMhEubGl2ZWtpdC5GaWxlSW5mbxIuCg9z",
+            "ZWdtZW50X3Jlc3VsdHMYESADKAsyFS5saXZla2l0LlNlZ21lbnRzSW5mbxIq",
+            "Cg1pbWFnZV9yZXN1bHRzGBQgAygLMhMubGl2ZWtpdC5JbWFnZXNJbmZvEg0K",
+            "BWVycm9yGAkgASgJEhIKCmVycm9yX2NvZGUYFiABKAUSDwoHZGV0YWlscxgV",
+            "IAEoCRIZChFtYW5pZmVzdF9sb2NhdGlvbhgXIAEoCRIbChNiYWNrdXBfc3Rv",
+            "cmFnZV91c2VkGBkgASgIEhMKC3JldHJ5X2NvdW50GBsgASgFEi0KBnN0cmVh",
+            "bRgHIAEoCzIXLmxpdmVraXQuU3RyZWFtSW5mb0xpc3RCAhgBSAESJQoEZmls",
+            "ZRgIIAEoCzIRLmxpdmVraXQuRmlsZUluZm9CAhgBSAESLQoIc2VnbWVudHMY",
+            "DCABKAsyFS5saXZla2l0LlNlZ21lbnRzSW5mb0ICGAFIAUIJCgdyZXF1ZXN0",
+            "QggKBnJlc3VsdCLwAQoKU3RyZWFtSW5mbxILCgN1cmwYASABKAkSEgoKc3Rh",
+            "cnRlZF9hdBgCIAEoAxIQCghlbmRlZF9hdBgDIAEoAxIQCghkdXJhdGlvbhgE",
+            "IAEoAxIqCgZzdGF0dXMYBSABKA4yGi5saXZla2l0LlN0cmVhbUluZm8uU3Rh",
+            "dHVzEg0KBWVycm9yGAYgASgJEhUKDWxhc3RfcmV0cnlfYXQYByABKAMSDwoH",
+            "cmV0cmllcxgIIAEoDRIKCgJpZBgJIAEoCSIuCgZTdGF0dXMSCgoGQUNUSVZF",
+            "EAASDAoIRklOSVNIRUQQARIKCgZGQUlMRUQQAiJ0CghGaWxlSW5mbxIQCghm",
+            "aWxlbmFtZRgBIAEoCRISCgpzdGFydGVkX2F0GAIgASgDEhAKCGVuZGVkX2F0",
+            "GAMgASgDEhAKCGR1cmF0aW9uGAYgASgDEgwKBHNpemUYBCABKAMSEAoIbG9j",
+            "YXRpb24YBSABKAki2QEKDFNlZ21lbnRzSW5mbxIVCg1wbGF5bGlzdF9uYW1l",
+            "GAEgASgJEhoKEmxpdmVfcGxheWxpc3RfbmFtZRgIIAEoCRIQCghkdXJhdGlv",
+            "bhgCIAEoAxIMCgRzaXplGAMgASgDEhkKEXBsYXlsaXN0X2xvY2F0aW9uGAQg",
+            "ASgJEh4KFmxpdmVfcGxheWxpc3RfbG9jYXRpb24YCSABKAkSFQoNc2VnbWVu",
+            "dF9jb3VudBgFIAEoAxISCgpzdGFydGVkX2F0GAYgASgDEhAKCGVuZGVkX2F0",
+            "GAcgASgDImAKCkltYWdlc0luZm8SFwoPZmlsZW5hbWVfcHJlZml4GAQgASgJ",
+            "EhMKC2ltYWdlX2NvdW50GAEgASgDEhIKCnN0YXJ0ZWRfYXQYAiABKAMSEAoI",
+            "ZW5kZWRfYXQYAyABKAMi6wEKFUF1dG9QYXJ0aWNpcGFudEVncmVzcxIwCgZw",
+            "cmVzZXQYASABKA4yHi5saXZla2l0LkVuY29kaW5nT3B0aW9uc1ByZXNldEgA",
+            "EiwKCGFkdmFuY2VkGAIgASgLMhgubGl2ZWtpdC5FbmNvZGluZ09wdGlvbnNI",
+            "ABIwCgxmaWxlX291dHB1dHMYAyADKAsyGi5saXZla2l0LkVuY29kZWRGaWxl",
+            "T3V0cHV0EjUKD3NlZ21lbnRfb3V0cHV0cxgEIAMoCzIcLmxpdmVraXQuU2Vn",
+            "bWVudGVkRmlsZU91dHB1dEIJCgdvcHRpb25zIt8BCg9BdXRvVHJhY2tFZ3Jl",
+            "c3MSEAoIZmlsZXBhdGgYASABKAkSGAoQZGlzYWJsZV9tYW5pZmVzdBgFIAEo",
+            "CBIfCgJzMxgCIAEoCzIRLmxpdmVraXQuUzNVcGxvYWRIABIhCgNnY3AYAyAB",
+            "KAsyEi5saXZla2l0LkdDUFVwbG9hZEgAEikKBWF6dXJlGAQgASgLMhgubGl2",
+            "ZWtpdC5BenVyZUJsb2JVcGxvYWRIABInCgZhbGlPU1MYBiABKAsyFS5saXZl",
+            "a2l0LkFsaU9TU1VwbG9hZEgAQggKBm91dHB1dCKtAgoXUGFydGljaXBhbnRF",
+            "Z3Jlc3NDb25maWcSGwoTcHJlZmVyX3NjcmVlbl9zaGFyZRgBIAEoCBIUCgxj",
+            "YXB0dXJlX2RhdGEYAiABKAgSMAoGcHJlc2V0GAMgASgOMh4ubGl2ZWtpdC5F",
+            "bmNvZGluZ09wdGlvbnNQcmVzZXRIABIsCghhZHZhbmNlZBgEIAEoCzIYLmxp",
+            "dmVraXQuRW5jb2RpbmdPcHRpb25zSAASIAoHb3V0cHV0cxgFIAMoCzIPLmxp",
+            "dmVraXQuT3V0cHV0EicKB3N0b3JhZ2UYBiABKAsyFi5saXZla2l0LlN0b3Jh",
+            "Z2VDb25maWcSKAoId2ViaG9va3MYByADKAsyFi5saXZla2l0LldlYmhvb2tD",
+            "b25maWdCCgoIZW5jb2Rpbmci9AEKEVRyYWNrRWdyZXNzQ29uZmlnEjAKBnBy",
+            "ZXNldBgBIAEoDjIeLmxpdmVraXQuRW5jb2RpbmdPcHRpb25zUHJlc2V0SAAS",
+            "LAoIYWR2YW5jZWQYAiABKAsyGC5saXZla2l0LkVuY29kaW5nT3B0aW9uc0gA",
+            "EiAKB291dHB1dHMYAyADKAsyDy5saXZla2l0Lk91dHB1dBInCgdzdG9yYWdl",
+            "GAQgASgLMhYubGl2ZWtpdC5TdG9yYWdlQ29uZmlnEigKCHdlYmhvb2tzGAUg",
+            "AygLMhYubGl2ZWtpdC5XZWJob29rQ29uZmlnQgoKCGVuY29kaW5nIscDChNF",
+            "eHBvcnRSZXBsYXlSZXF1ZXN0Eh4KCXJlcGxheV9pZBgBIAEoCUILulAIcmVw",
+            "bGF5SUQSFwoPc3RhcnRfb2Zmc2V0X21zGAIgASgDEhUKDWVuZF9vZmZzZXRf",
+            "bXMYAyABKAMSKwoIdGVtcGxhdGUYBCABKAsyFy5saXZla2l0LlRlbXBsYXRl",
+            "U291cmNlSAASIQoDd2ViGAUgASgLMhIubGl2ZWtpdC5XZWJTb3VyY2VIABIl",
+            "CgVtZWRpYRgGIAEoCzIULmxpdmVraXQuTWVkaWFTb3VyY2VIABIwCgZwcmVz",
+            "ZXQYByABKA4yHi5saXZla2l0LkVuY29kaW5nT3B0aW9uc1ByZXNldEgBEiwK",
+            "CGFkdmFuY2VkGAggASgLMhgubGl2ZWtpdC5FbmNvZGluZ09wdGlvbnNIARIg",
+            "CgdvdXRwdXRzGAkgAygLMg8ubGl2ZWtpdC5PdXRwdXQSJwoHc3RvcmFnZRgK",
+            "IAEoCzIWLmxpdmVraXQuU3RvcmFnZUNvbmZpZxIoCgh3ZWJob29rcxgLIAMo",
+            "CzIWLmxpdmVraXQuV2ViaG9va0NvbmZpZ0IICgZzb3VyY2VCCgoIZW5jb2Rp",
+            "bmciowUKGlJvb21Db21wb3NpdGVFZ3Jlc3NSZXF1ZXN0EhEKCXJvb21fbmFt",
+            "ZRgBIAEoCRIOCgZsYXlvdXQYAiABKAkSEgoKYXVkaW9fb25seRgDIAEoCBIq",
+            "CgxhdWRpb19taXhpbmcYDyABKA4yFC5saXZla2l0LkF1ZGlvTWl4aW5nEhIK",
+            "CnZpZGVvX29ubHkYBCABKAgSFwoPY3VzdG9tX2Jhc2VfdXJsGAUgASgJEi4K",
+            "BGZpbGUYBiABKAsyGi5saXZla2l0LkVuY29kZWRGaWxlT3V0cHV0QgIYAUgA",
+            "EisKBnN0cmVhbRgHIAEoCzIVLmxpdmVraXQuU3RyZWFtT3V0cHV0QgIYAUgA",
+            "EjQKCHNlZ21lbnRzGAogASgLMhwubGl2ZWtpdC5TZWdtZW50ZWRGaWxlT3V0",
+            "cHV0QgIYAUgAEjAKBnByZXNldBgIIAEoDjIeLmxpdmVraXQuRW5jb2RpbmdP",
+            "cHRpb25zUHJlc2V0SAESLAoIYWR2YW5jZWQYCSABKAsyGC5saXZla2l0LkVu",
+            "Y29kaW5nT3B0aW9uc0gBEjAKDGZpbGVfb3V0cHV0cxgLIAMoCzIaLmxpdmVr",
+            "aXQuRW5jb2RlZEZpbGVPdXRwdXQSLQoOc3RyZWFtX291dHB1dHMYDCADKAsy",
+            "FS5saXZla2l0LlN0cmVhbU91dHB1dBI1Cg9zZWdtZW50X291dHB1dHMYDSAD",
+            "KAsyHC5saXZla2l0LlNlZ21lbnRlZEZpbGVPdXRwdXQSKwoNaW1hZ2Vfb3V0",
+            "cHV0cxgOIAMoCzIULmxpdmVraXQuSW1hZ2VPdXRwdXQSKAoId2ViaG9va3MY",
+            "ECADKAsyFi5saXZla2l0LldlYmhvb2tDb25maWdCCAoGb3V0cHV0QgkKB29w",
+            "dGlvbnMi2gQKEFdlYkVncmVzc1JlcXVlc3QSCwoDdXJsGAEgASgJEhIKCmF1",
+            "ZGlvX29ubHkYAiABKAgSEgoKdmlkZW9fb25seRgDIAEoCBIaChJhd2FpdF9z",
+            "dGFydF9zaWduYWwYDCABKAgSLgoEZmlsZRgEIAEoCzIaLmxpdmVraXQuRW5j",
+            "b2RlZEZpbGVPdXRwdXRCAhgBSAASKwoGc3RyZWFtGAUgASgLMhUubGl2ZWtp",
+            "dC5TdHJlYW1PdXRwdXRCAhgBSAASNAoIc2VnbWVudHMYBiABKAsyHC5saXZl",
+            "a2l0LlNlZ21lbnRlZEZpbGVPdXRwdXRCAhgBSAASMAoGcHJlc2V0GAcgASgO",
+            "Mh4ubGl2ZWtpdC5FbmNvZGluZ09wdGlvbnNQcmVzZXRIARIsCghhZHZhbmNl",
+            "ZBgIIAEoCzIYLmxpdmVraXQuRW5jb2RpbmdPcHRpb25zSAESMAoMZmlsZV9v",
+            "dXRwdXRzGAkgAygLMhoubGl2ZWtpdC5FbmNvZGVkRmlsZU91dHB1dBItCg5z",
+            "dHJlYW1fb3V0cHV0cxgKIAMoCzIVLmxpdmVraXQuU3RyZWFtT3V0cHV0EjUK",
+            "D3NlZ21lbnRfb3V0cHV0cxgLIAMoCzIcLmxpdmVraXQuU2VnbWVudGVkRmls",
+            "ZU91dHB1dBIrCg1pbWFnZV9vdXRwdXRzGA0gAygLMhQubGl2ZWtpdC5JbWFn",
+            "ZU91dHB1dBIoCgh3ZWJob29rcxgOIAMoCzIWLmxpdmVraXQuV2ViaG9va0Nv",
+            "bmZpZ0IICgZvdXRwdXRCCQoHb3B0aW9ucyKvAwoYUGFydGljaXBhbnRFZ3Jl",
+            "c3NSZXF1ZXN0EhEKCXJvb21fbmFtZRgBIAEoCRIQCghpZGVudGl0eRgCIAEo",
+            "CRIUCgxzY3JlZW5fc2hhcmUYAyABKAgSMAoGcHJlc2V0GAQgASgOMh4ubGl2",
+            "ZWtpdC5FbmNvZGluZ09wdGlvbnNQcmVzZXRIABIsCghhZHZhbmNlZBgFIAEo",
+            "CzIYLmxpdmVraXQuRW5jb2RpbmdPcHRpb25zSAASMAoMZmlsZV9vdXRwdXRz",
+            "GAYgAygLMhoubGl2ZWtpdC5FbmNvZGVkRmlsZU91dHB1dBItCg5zdHJlYW1f",
+            "b3V0cHV0cxgHIAMoCzIVLmxpdmVraXQuU3RyZWFtT3V0cHV0EjUKD3NlZ21l",
+            "bnRfb3V0cHV0cxgIIAMoCzIcLmxpdmVraXQuU2VnbWVudGVkRmlsZU91dHB1",
+            "dBIrCg1pbWFnZV9vdXRwdXRzGAkgAygLMhQubGl2ZWtpdC5JbWFnZU91dHB1",
+            "dBIoCgh3ZWJob29rcxgKIAMoCzIWLmxpdmVraXQuV2ViaG9va0NvbmZpZ0IJ",
+            "CgdvcHRpb25zIvkEChtUcmFja0NvbXBvc2l0ZUVncmVzc1JlcXVlc3QSEQoJ",
+            "cm9vbV9uYW1lGAEgASgJEicKDmF1ZGlvX3RyYWNrX2lkGAIgASgJQg+6UAxh",
+            "dWRpb1RyYWNrSUQSJwoOdmlkZW9fdHJhY2tfaWQYAyABKAlCD7pQDHZpZGVv",
+            "VHJhY2tJRBIuCgRmaWxlGAQgASgLMhoubGl2ZWtpdC5FbmNvZGVkRmlsZU91",
+            "dHB1dEICGAFIABIrCgZzdHJlYW0YBSABKAsyFS5saXZla2l0LlN0cmVhbU91",
+            "dHB1dEICGAFIABI0CghzZWdtZW50cxgIIAEoCzIcLmxpdmVraXQuU2VnbWVu",
+            "dGVkRmlsZU91dHB1dEICGAFIABIwCgZwcmVzZXQYBiABKA4yHi5saXZla2l0",
+            "LkVuY29kaW5nT3B0aW9uc1ByZXNldEgBEiwKCGFkdmFuY2VkGAcgASgLMhgu",
+            "bGl2ZWtpdC5FbmNvZGluZ09wdGlvbnNIARIwCgxmaWxlX291dHB1dHMYCyAD",
+            "KAsyGi5saXZla2l0LkVuY29kZWRGaWxlT3V0cHV0Ei0KDnN0cmVhbV9vdXRw",
+            "dXRzGAwgAygLMhUubGl2ZWtpdC5TdHJlYW1PdXRwdXQSNQoPc2VnbWVudF9v",
+            "dXRwdXRzGA0gAygLMhwubGl2ZWtpdC5TZWdtZW50ZWRGaWxlT3V0cHV0EisK",
+            "DWltYWdlX291dHB1dHMYDiADKAsyFC5saXZla2l0LkltYWdlT3V0cHV0EigK",
+            "CHdlYmhvb2tzGA8gAygLMhYubGl2ZWtpdC5XZWJob29rQ29uZmlnQggKBm91",
+            "dHB1dEIJCgdvcHRpb25zIr0BChJUcmFja0VncmVzc1JlcXVlc3QSEQoJcm9v",
+            "bV9uYW1lGAEgASgJEhwKCHRyYWNrX2lkGAIgASgJQgq6UAd0cmFja0lEEikK",
+            "BGZpbGUYAyABKAsyGS5saXZla2l0LkRpcmVjdEZpbGVPdXRwdXRIABIXCg13",
+            "ZWJzb2NrZXRfdXJsGAQgASgJSAASKAoId2ViaG9va3MYBSADKAsyFi5saXZl",
+            "a2l0LldlYmhvb2tDb25maWdCCAoGb3V0cHV0IuABChBEaXJlY3RGaWxlT3V0",
+            "cHV0EhAKCGZpbGVwYXRoGAEgASgJEhgKEGRpc2FibGVfbWFuaWZlc3QYBSAB",
+            "KAgSHwoCczMYAiABKAsyES5saXZla2l0LlMzVXBsb2FkSAASIQoDZ2NwGAMg",
+            "ASgLMhIubGl2ZWtpdC5HQ1BVcGxvYWRIABIpCgVhenVyZRgEIAEoCzIYLmxp",
+            "dmVraXQuQXp1cmVCbG9iVXBsb2FkSAASJwoGYWxpT1NTGAYgASgLMhUubGl2",
+            "ZWtpdC5BbGlPU1NVcGxvYWRIAEIICgZvdXRwdXQijgIKEUVuY29kZWRGaWxl",
+            "T3V0cHV0EisKCWZpbGVfdHlwZRgBIAEoDjIYLmxpdmVraXQuRW5jb2RlZEZp",
+            "bGVUeXBlEhAKCGZpbGVwYXRoGAIgASgJEhgKEGRpc2FibGVfbWFuaWZlc3QY",
+            "BiABKAgSHwoCczMYAyABKAsyES5saXZla2l0LlMzVXBsb2FkSAASIQoDZ2Nw",
+            "GAQgASgLMhIubGl2ZWtpdC5HQ1BVcGxvYWRIABIpCgVhenVyZRgFIAEoCzIY",
+            "LmxpdmVraXQuQXp1cmVCbG9iVXBsb2FkSAASJwoGYWxpT1NTGAcgASgLMhUu",
+            "bGl2ZWtpdC5BbGlPU1NVcGxvYWRIAEIICgZvdXRwdXQiRQoTVXBkYXRlTGF5",
+            "b3V0UmVxdWVzdBIeCgllZ3Jlc3NfaWQYASABKAlCC7pQCGVncmVzc0lEEg4K",
+            "BmxheW91dBgCIAEoCSKgAQoTVXBkYXRlU3RyZWFtUmVxdWVzdBIeCgllZ3Jl",
+            "c3NfaWQYASABKAlCC7pQCGVncmVzc0lEEhcKD2FkZF9vdXRwdXRfdXJscxgC",
+            "IAMoCRIaChJyZW1vdmVfb3V0cHV0X3VybHMYAyADKAkSNAoQYWRkX2Rlc3Rp",
+            "bmF0aW9ucxgEIAMoCzIaLmxpdmVraXQuU3RyZWFtRGVzdGluYXRpb24iMwoO",
+            "U3RyZWFtSW5mb0xpc3QSIQoEaW5mbxgBIAMoCzITLmxpdmVraXQuU3RyZWFt",
+            "SW5mbypXCgxBdWRpb0NoYW5uZWwSFgoSQVVESU9fQ0hBTk5FTF9CT1RIEAAS",
+            "FgoSQVVESU9fQ0hBTk5FTF9MRUZUEAESFwoTQVVESU9fQ0hBTk5FTF9SSUdI",
+            "VBACKuABChVFbmNvZGluZ09wdGlvbnNQcmVzZXQSEAoMSDI2NF83MjBQXzMw",
+            "EAASEAoMSDI2NF83MjBQXzYwEAESEQoNSDI2NF8xMDgwUF8zMBACEhEKDUgy",
+            "NjRfMTA4MFBfNjAQAxIZChVQT1JUUkFJVF9IMjY0XzcyMFBfMzAQBBIZChVQ",
+            "T1JUUkFJVF9IMjY0XzcyMFBfNjAQBRIaChZQT1JUUkFJVF9IMjY0XzEwODBQ",
+            "XzMwEAYSGgoWUE9SVFJBSVRfSDI2NF8xMDgwUF82MBAHEg8KC1BBU1NUSFJP",
+            "VUdIEAgqTAoPRW5jb2RlZEZpbGVUeXBlEhQKEERFRkFVTFRfRklMRVRZUEUQ",
+            "ABIHCgNNUDQQARIHCgNPR0cQAhIHCgNNUDMQAxIICgRNQ0FQEAQqSAoOU3Ry",
+            "ZWFtUHJvdG9jb2wSFAoQREVGQVVMVF9QUk9UT0NPTBAAEggKBFJUTVAQARIH",
+            "CgNTUlQQAhINCglXRUJTT0NLRVQQAyplChVTZWdtZW50ZWRGaWxlUHJvdG9j",
+            "b2wSIwofREVGQVVMVF9TRUdNRU5URURfRklMRV9QUk9UT0NPTBAAEhAKDEhM",
+            "U19QUk9UT0NPTBABEhUKEUhMU19GTVA0X1BST1RPQ09MEAIqLwoTU2VnbWVu",
+            "dGVkRmlsZVN1ZmZpeBIJCgVJTkRFWBAAEg0KCVRJTUVTVEFNUBABKmYKD0lt",
+            "YWdlRmlsZVN1ZmZpeBIWChJJTUFHRV9TVUZGSVhfSU5ERVgQABIaChZJTUFH",
+            "RV9TVUZGSVhfVElNRVNUQU1QEAESHwobSU1BR0VfU1VGRklYX05PTkVfT1ZF",
+            "UldSSVRFEAIqSgoQRWdyZXNzU291cmNlVHlwZRIaChZFR1JFU1NfU09VUkNF",
+            "X1RZUEVfV0VCEAASGgoWRUdSRVNTX1NPVVJDRV9UWVBFX1NESxABKp8BCgxF",
+            "Z3Jlc3NTdGF0dXMSEwoPRUdSRVNTX1NUQVJUSU5HEAASEQoNRUdSRVNTX0FD",
+            "VElWRRABEhEKDUVHUkVTU19FTkRJTkcQAhITCg9FR1JFU1NfQ09NUExFVEUQ",
+            "AxIRCg1FR1JFU1NfRkFJTEVEEAQSEgoORUdSRVNTX0FCT1JURUQQBRIYChRF",
+            "R1JFU1NfTElNSVRfUkVBQ0hFRBAGKlUKC0F1ZGlvTWl4aW5nEhIKDkRFRkFV",
+            "TFRfTUlYSU5HEAASFgoSRFVBTF9DSEFOTkVMX0FHRU5UEAESGgoWRFVBTF9D",
+            "SEFOTkVMX0FMVEVSTkFURRACMt0FCgZFZ3Jlc3MSPwoLU3RhcnRFZ3Jlc3MS",
+            "Gy5saXZla2l0LlN0YXJ0RWdyZXNzUmVxdWVzdBoTLmxpdmVraXQuRWdyZXNz",
+            "SW5mbxJBCgxVcGRhdGVMYXlvdXQSHC5saXZla2l0LlVwZGF0ZUxheW91dFJl",
+            "cXVlc3QaEy5saXZla2l0LkVncmVzc0luZm8SQQoMVXBkYXRlU3RyZWFtEhwu",
+            "bGl2ZWtpdC5VcGRhdGVTdHJlYW1SZXF1ZXN0GhMubGl2ZWtpdC5FZ3Jlc3NJ",
+            "bmZvEkUKCkxpc3RFZ3Jlc3MSGi5saXZla2l0Lkxpc3RFZ3Jlc3NSZXF1ZXN0",
+            "GhsubGl2ZWtpdC5MaXN0RWdyZXNzUmVzcG9uc2USPQoKU3RvcEVncmVzcxIa",
+            "LmxpdmVraXQuU3RvcEVncmVzc1JlcXVlc3QaEy5saXZla2l0LkVncmVzc0lu",
+            "Zm8SVAoYU3RhcnRSb29tQ29tcG9zaXRlRWdyZXNzEiMubGl2ZWtpdC5Sb29t",
+            "Q29tcG9zaXRlRWdyZXNzUmVxdWVzdBoTLmxpdmVraXQuRWdyZXNzSW5mbxJA",
+            "Cg5TdGFydFdlYkVncmVzcxIZLmxpdmVraXQuV2ViRWdyZXNzUmVxdWVzdBoT",
+            "LmxpdmVraXQuRWdyZXNzSW5mbxJQChZTdGFydFBhcnRpY2lwYW50RWdyZXNz",
+            "EiEubGl2ZWtpdC5QYXJ0aWNpcGFudEVncmVzc1JlcXVlc3QaEy5saXZla2l0",
+            "LkVncmVzc0luZm8SVgoZU3RhcnRUcmFja0NvbXBvc2l0ZUVncmVzcxIkLmxp",
+            "dmVraXQuVHJhY2tDb21wb3NpdGVFZ3Jlc3NSZXF1ZXN0GhMubGl2ZWtpdC5F",
+            "Z3Jlc3NJbmZvEkQKEFN0YXJ0VHJhY2tFZ3Jlc3MSGy5saXZla2l0LlRyYWNr",
+            "RWdyZXNzUmVxdWVzdBoTLmxpdmVraXQuRWdyZXNzSW5mb0JGWiNnaXRodWIu",
+            "Y29tL2xpdmVraXQvcHJvdG9jb2wvbGl2ZWtpdKoCDUxpdmVLaXQuUHJvdG/q",
+            "Ag5MaXZlS2l0OjpQcm90b2IGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::LiveKit.Proto.LivekitModelsReflection.Descriptor, global::LiveKit.Proto.OptionsReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::LiveKit.Proto.LivekitModelsReflection.Descriptor, global::LiveKit.Proto.Exposure.OptionsReflection.Descriptor, global::LiveKit.Proto.OptionsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::LiveKit.Proto.AudioChannel), typeof(global::LiveKit.Proto.EncodingOptionsPreset), typeof(global::LiveKit.Proto.EncodedFileType), typeof(global::LiveKit.Proto.StreamProtocol), typeof(global::LiveKit.Proto.SegmentedFileProtocol), typeof(global::LiveKit.Proto.SegmentedFileSuffix), typeof(global::LiveKit.Proto.ImageFileSuffix), typeof(global::LiveKit.Proto.EgressSourceType), typeof(global::LiveKit.Proto.EgressStatus), typeof(global::LiveKit.Proto.AudioMixing), }, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.StartEgressRequest), global::LiveKit.Proto.StartEgressRequest.Parser, new[]{ "RoomName", "Template", "Web", "Media", "Preset", "Advanced", "Outputs", "Storage", "Webhooks" }, new[]{ "Source", "Encoding" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.TemplateSource), global::LiveKit.Proto.TemplateSource.Parser, new[]{ "Layout", "AudioOnly", "VideoOnly", "CustomBaseUrl" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.WebSource), global::LiveKit.Proto.WebSource.Parser, new[]{ "Url", "AudioOnly", "VideoOnly", "AwaitStartSignal" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.MediaSource), global::LiveKit.Proto.MediaSource.Parser, new[]{ "VideoTrackId", "ParticipantVideo", "Audio" }, new[]{ "Video" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.MediaSource), global::LiveKit.Proto.MediaSource.Parser, new[]{ "VideoTrackId", "ParticipantVideo", "Videos", "Audio", "Data" }, new[]{ "Video" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.ParticipantVideo), global::LiveKit.Proto.ParticipantVideo.Parser, new[]{ "Identity", "PreferScreenShare" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.VideoConfig), global::LiveKit.Proto.VideoConfig.Parser, new[]{ "CaptureAll", "Selectors" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.VideoSelector), global::LiveKit.Proto.VideoSelector.Parser, new[]{ "TrackId", "ParticipantIdentity", "TrackName", "Exclude" }, new[]{ "Match" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AudioConfig), global::LiveKit.Proto.AudioConfig.Parser, new[]{ "CaptureAll", "Routes" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AudioRoute), global::LiveKit.Proto.AudioRoute.Parser, new[]{ "TrackId", "ParticipantIdentity", "ParticipantKind", "Channel" }, new[]{ "Match" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AudioRoute), global::LiveKit.Proto.AudioRoute.Parser, new[]{ "TrackId", "ParticipantIdentity", "ParticipantKind", "TrackName", "Exclude", "Channel" }, new[]{ "Match" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.DataConfig), global::LiveKit.Proto.DataConfig.Parser, new[]{ "CaptureAll", "Selectors" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.DataSelector), global::LiveKit.Proto.DataSelector.Parser, new[]{ "TrackId", "ParticipantIdentity" }, new[]{ "Match" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.DataSelector), global::LiveKit.Proto.DataSelector.Parser, new[]{ "TrackId", "ParticipantIdentity", "TrackName", "Exclude" }, new[]{ "Match" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.EncodingOptions), global::LiveKit.Proto.EncodingOptions.Parser, new[]{ "Width", "Height", "Depth", "Framerate", "AudioCodec", "AudioBitrate", "AudioFrequency", "VideoCodec", "VideoBitrate", "KeyFrameInterval", "AudioQuality", "VideoQuality" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.Output), global::LiveKit.Proto.Output.Parser, new[]{ "File", "Stream", "Segments", "Images", "Storage" }, new[]{ "Config" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.FileOutput), global::LiveKit.Proto.FileOutput.Parser, new[]{ "FileType", "Filepath", "DisableManifest" }, null, null, null, null),
@@ -328,6 +352,8 @@ namespace LiveKit.Proto {
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.ImagesInfo), global::LiveKit.Proto.ImagesInfo.Parser, new[]{ "FilenamePrefix", "ImageCount", "StartedAt", "EndedAt" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AutoParticipantEgress), global::LiveKit.Proto.AutoParticipantEgress.Parser, new[]{ "Preset", "Advanced", "FileOutputs", "SegmentOutputs" }, new[]{ "Options" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.AutoTrackEgress), global::LiveKit.Proto.AutoTrackEgress.Parser, new[]{ "Filepath", "DisableManifest", "S3", "Gcp", "Azure", "AliOSS" }, new[]{ "Output" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.ParticipantEgressConfig), global::LiveKit.Proto.ParticipantEgressConfig.Parser, new[]{ "PreferScreenShare", "CaptureData", "Preset", "Advanced", "Outputs", "Storage", "Webhooks" }, new[]{ "Encoding" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.TrackEgressConfig), global::LiveKit.Proto.TrackEgressConfig.Parser, new[]{ "Preset", "Advanced", "Outputs", "Storage", "Webhooks" }, new[]{ "Encoding" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.ExportReplayRequest), global::LiveKit.Proto.ExportReplayRequest.Parser, new[]{ "ReplayId", "StartOffsetMs", "EndOffsetMs", "Template", "Web", "Media", "Preset", "Advanced", "Outputs", "Storage", "Webhooks" }, new[]{ "Source", "Encoding" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.RoomCompositeEgressRequest), global::LiveKit.Proto.RoomCompositeEgressRequest.Parser, new[]{ "RoomName", "Layout", "AudioOnly", "AudioMixing", "VideoOnly", "CustomBaseUrl", "File", "Stream", "Segments", "Preset", "Advanced", "FileOutputs", "StreamOutputs", "SegmentOutputs", "ImageOutputs", "Webhooks" }, new[]{ "Output", "Options" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::LiveKit.Proto.WebEgressRequest), global::LiveKit.Proto.WebEgressRequest.Parser, new[]{ "Url", "AudioOnly", "VideoOnly", "AwaitStartSignal", "File", "Stream", "Segments", "Preset", "Advanced", "FileOutputs", "StreamOutputs", "SegmentOutputs", "ImageOutputs", "Webhooks" }, new[]{ "Output", "Options" }, null, null, null),
@@ -398,6 +424,10 @@ namespace LiveKit.Proto {
     [pbr::OriginalName("MP4")] Mp4 = 1,
     [pbr::OriginalName("OGG")] Ogg = 2,
     [pbr::OriginalName("MP3")] Mp3 = 3,
+    /// <summary>
+    /// One channel per captured track
+    /// </summary>
+    [pbr::OriginalName("MCAP")] Mcap = 4,
   }
 
   public enum StreamProtocol {
@@ -1752,12 +1782,16 @@ namespace LiveKit.Proto {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public MediaSource(MediaSource other) : this() {
       audio_ = other.audio_ != null ? other.audio_.Clone() : null;
+      data_ = other.data_ != null ? other.data_.Clone() : null;
       switch (other.VideoCase) {
         case VideoOneofCase.VideoTrackId:
           VideoTrackId = other.VideoTrackId;
           break;
         case VideoOneofCase.ParticipantVideo:
           ParticipantVideo = other.ParticipantVideo.Clone();
+          break;
+        case VideoOneofCase.Videos:
+          Videos = other.Videos.Clone();
           break;
       }
 
@@ -1808,12 +1842,24 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "videos" field.</summary>
+    public const int VideosFieldNumber = 5;
+    /// <summary>
+    /// Multiple independent video tracks; requires an MCAP file output
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.VideoConfig Videos {
+      get { return videoCase_ == VideoOneofCase.Videos ? (global::LiveKit.Proto.VideoConfig) video_ : null; }
+      set {
+        video_ = value;
+        videoCase_ = value == null ? VideoOneofCase.None : VideoOneofCase.Videos;
+      }
+    }
+
     /// <summary>Field number for the "audio" field.</summary>
     public const int AudioFieldNumber = 3;
     private global::LiveKit.Proto.AudioConfig audio_;
-    /// <summary>
-    /// TODO: DataConfig data = 4;
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::LiveKit.Proto.AudioConfig Audio {
@@ -1823,12 +1869,25 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "data" field.</summary>
+    public const int DataFieldNumber = 4;
+    private global::LiveKit.Proto.DataConfig data_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.DataConfig Data {
+      get { return data_; }
+      set {
+        data_ = value;
+      }
+    }
+
     private object video_;
     /// <summary>Enum of possible cases for the "video" oneof.</summary>
     public enum VideoOneofCase {
       None = 0,
       VideoTrackId = 1,
       ParticipantVideo = 2,
+      Videos = 5,
     }
     private VideoOneofCase videoCase_ = VideoOneofCase.None;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1861,7 +1920,9 @@ namespace LiveKit.Proto {
       }
       if (VideoTrackId != other.VideoTrackId) return false;
       if (!object.Equals(ParticipantVideo, other.ParticipantVideo)) return false;
+      if (!object.Equals(Videos, other.Videos)) return false;
       if (!object.Equals(Audio, other.Audio)) return false;
+      if (!object.Equals(Data, other.Data)) return false;
       if (VideoCase != other.VideoCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -1872,7 +1933,9 @@ namespace LiveKit.Proto {
       int hash = 1;
       if (HasVideoTrackId) hash ^= VideoTrackId.GetHashCode();
       if (videoCase_ == VideoOneofCase.ParticipantVideo) hash ^= ParticipantVideo.GetHashCode();
+      if (videoCase_ == VideoOneofCase.Videos) hash ^= Videos.GetHashCode();
       if (audio_ != null) hash ^= Audio.GetHashCode();
+      if (data_ != null) hash ^= Data.GetHashCode();
       hash ^= (int) videoCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -1904,6 +1967,14 @@ namespace LiveKit.Proto {
         output.WriteRawTag(26);
         output.WriteMessage(Audio);
       }
+      if (data_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Data);
+      }
+      if (videoCase_ == VideoOneofCase.Videos) {
+        output.WriteRawTag(42);
+        output.WriteMessage(Videos);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1926,6 +1997,14 @@ namespace LiveKit.Proto {
         output.WriteRawTag(26);
         output.WriteMessage(Audio);
       }
+      if (data_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Data);
+      }
+      if (videoCase_ == VideoOneofCase.Videos) {
+        output.WriteRawTag(42);
+        output.WriteMessage(Videos);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1942,8 +2021,14 @@ namespace LiveKit.Proto {
       if (videoCase_ == VideoOneofCase.ParticipantVideo) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(ParticipantVideo);
       }
+      if (videoCase_ == VideoOneofCase.Videos) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Videos);
+      }
       if (audio_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Audio);
+      }
+      if (data_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Data);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1963,6 +2048,12 @@ namespace LiveKit.Proto {
         }
         Audio.MergeFrom(other.Audio);
       }
+      if (other.data_ != null) {
+        if (data_ == null) {
+          Data = new global::LiveKit.Proto.DataConfig();
+        }
+        Data.MergeFrom(other.Data);
+      }
       switch (other.VideoCase) {
         case VideoOneofCase.VideoTrackId:
           VideoTrackId = other.VideoTrackId;
@@ -1972,6 +2063,12 @@ namespace LiveKit.Proto {
             ParticipantVideo = new global::LiveKit.Proto.ParticipantVideo();
           }
           ParticipantVideo.MergeFrom(other.ParticipantVideo);
+          break;
+        case VideoOneofCase.Videos:
+          if (Videos == null) {
+            Videos = new global::LiveKit.Proto.VideoConfig();
+          }
+          Videos.MergeFrom(other.Videos);
           break;
       }
 
@@ -2014,6 +2111,22 @@ namespace LiveKit.Proto {
             input.ReadMessage(Audio);
             break;
           }
+          case 34: {
+            if (data_ == null) {
+              Data = new global::LiveKit.Proto.DataConfig();
+            }
+            input.ReadMessage(Data);
+            break;
+          }
+          case 42: {
+            global::LiveKit.Proto.VideoConfig subBuilder = new global::LiveKit.Proto.VideoConfig();
+            if (videoCase_ == VideoOneofCase.Videos) {
+              subBuilder.MergeFrom(Videos);
+            }
+            input.ReadMessage(subBuilder);
+            Videos = subBuilder;
+            break;
+          }
         }
       }
     #endif
@@ -2051,6 +2164,22 @@ namespace LiveKit.Proto {
               Audio = new global::LiveKit.Proto.AudioConfig();
             }
             input.ReadMessage(Audio);
+            break;
+          }
+          case 34: {
+            if (data_ == null) {
+              Data = new global::LiveKit.Proto.DataConfig();
+            }
+            input.ReadMessage(Data);
+            break;
+          }
+          case 42: {
+            global::LiveKit.Proto.VideoConfig subBuilder = new global::LiveKit.Proto.VideoConfig();
+            if (videoCase_ == VideoOneofCase.Videos) {
+              subBuilder.MergeFrom(Videos);
+            }
+            input.ReadMessage(subBuilder);
+            Videos = subBuilder;
             break;
           }
         }
@@ -2295,6 +2424,606 @@ namespace LiveKit.Proto {
 
   }
 
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class VideoConfig : pb::IMessage<VideoConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<VideoConfig> _parser = new pb::MessageParser<VideoConfig>(() => new VideoConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<VideoConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[5]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public VideoConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public VideoConfig(VideoConfig other) : this() {
+      captureAll_ = other.captureAll_;
+      selectors_ = other.selectors_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public VideoConfig Clone() {
+      return new VideoConfig(this);
+    }
+
+    /// <summary>Field number for the "capture_all" field.</summary>
+    public const int CaptureAllFieldNumber = 1;
+    private bool captureAll_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool CaptureAll {
+      get { return captureAll_; }
+      set {
+        captureAll_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "selectors" field.</summary>
+    public const int SelectorsFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::LiveKit.Proto.VideoSelector> _repeated_selectors_codec
+        = pb::FieldCodec.ForMessage(18, global::LiveKit.Proto.VideoSelector.Parser);
+    private readonly pbc::RepeatedField<global::LiveKit.Proto.VideoSelector> selectors_ = new pbc::RepeatedField<global::LiveKit.Proto.VideoSelector>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::LiveKit.Proto.VideoSelector> Selectors {
+      get { return selectors_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as VideoConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(VideoConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (CaptureAll != other.CaptureAll) return false;
+      if(!selectors_.Equals(other.selectors_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (CaptureAll != false) hash ^= CaptureAll.GetHashCode();
+      hash ^= selectors_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (CaptureAll != false) {
+        output.WriteRawTag(8);
+        output.WriteBool(CaptureAll);
+      }
+      selectors_.WriteTo(output, _repeated_selectors_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (CaptureAll != false) {
+        output.WriteRawTag(8);
+        output.WriteBool(CaptureAll);
+      }
+      selectors_.WriteTo(ref output, _repeated_selectors_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (CaptureAll != false) {
+        size += 1 + 1;
+      }
+      size += selectors_.CalculateSize(_repeated_selectors_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(VideoConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.CaptureAll != false) {
+        CaptureAll = other.CaptureAll;
+      }
+      selectors_.Add(other.selectors_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            CaptureAll = input.ReadBool();
+            break;
+          }
+          case 18: {
+            selectors_.AddEntriesFrom(input, _repeated_selectors_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            CaptureAll = input.ReadBool();
+            break;
+          }
+          case 18: {
+            selectors_.AddEntriesFrom(ref input, _repeated_selectors_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class VideoSelector : pb::IMessage<VideoSelector>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<VideoSelector> _parser = new pb::MessageParser<VideoSelector>(() => new VideoSelector());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<VideoSelector> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[6]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public VideoSelector() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public VideoSelector(VideoSelector other) : this() {
+      trackName_ = other.trackName_;
+      exclude_ = other.exclude_;
+      switch (other.MatchCase) {
+        case MatchOneofCase.TrackId:
+          TrackId = other.TrackId;
+          break;
+        case MatchOneofCase.ParticipantIdentity:
+          ParticipantIdentity = other.ParticipantIdentity;
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public VideoSelector Clone() {
+      return new VideoSelector(this);
+    }
+
+    /// <summary>Field number for the "track_id" field.</summary>
+    public const int TrackIdFieldNumber = 1;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string TrackId {
+      get { return HasTrackId ? (string) match_ : ""; }
+      set {
+        match_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        matchCase_ = MatchOneofCase.TrackId;
+      }
+    }
+    /// <summary>Gets whether the "track_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasTrackId {
+      get { return matchCase_ == MatchOneofCase.TrackId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "track_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearTrackId() {
+      if (HasTrackId) {
+        ClearMatch();
+      }
+    }
+
+    /// <summary>Field number for the "participant_identity" field.</summary>
+    public const int ParticipantIdentityFieldNumber = 2;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ParticipantIdentity {
+      get { return HasParticipantIdentity ? (string) match_ : ""; }
+      set {
+        match_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        matchCase_ = MatchOneofCase.ParticipantIdentity;
+      }
+    }
+    /// <summary>Gets whether the "participant_identity" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasParticipantIdentity {
+      get { return matchCase_ == MatchOneofCase.ParticipantIdentity; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "participant_identity" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearParticipantIdentity() {
+      if (HasParticipantIdentity) {
+        ClearMatch();
+      }
+    }
+
+    /// <summary>Field number for the "track_name" field.</summary>
+    public const int TrackNameFieldNumber = 3;
+    private string trackName_ = "";
+    /// <summary>
+    /// Narrows the match to tracks with this name; alone, matches it from any participant
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string TrackName {
+      get { return trackName_; }
+      set {
+        trackName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "exclude" field.</summary>
+    public const int ExcludeFieldNumber = 4;
+    private bool exclude_;
+    /// <summary>
+    /// Drop matching tracks, overriding capture_all and other matches
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Exclude {
+      get { return exclude_; }
+      set {
+        exclude_ = value;
+      }
+    }
+
+    private object match_;
+    /// <summary>Enum of possible cases for the "match" oneof.</summary>
+    public enum MatchOneofCase {
+      None = 0,
+      TrackId = 1,
+      ParticipantIdentity = 2,
+    }
+    private MatchOneofCase matchCase_ = MatchOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public MatchOneofCase MatchCase {
+      get { return matchCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMatch() {
+      matchCase_ = MatchOneofCase.None;
+      match_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as VideoSelector);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(VideoSelector other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (TrackId != other.TrackId) return false;
+      if (ParticipantIdentity != other.ParticipantIdentity) return false;
+      if (TrackName != other.TrackName) return false;
+      if (Exclude != other.Exclude) return false;
+      if (MatchCase != other.MatchCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasTrackId) hash ^= TrackId.GetHashCode();
+      if (HasParticipantIdentity) hash ^= ParticipantIdentity.GetHashCode();
+      if (TrackName.Length != 0) hash ^= TrackName.GetHashCode();
+      if (Exclude != false) hash ^= Exclude.GetHashCode();
+      hash ^= (int) matchCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasTrackId) {
+        output.WriteRawTag(10);
+        output.WriteString(TrackId);
+      }
+      if (HasParticipantIdentity) {
+        output.WriteRawTag(18);
+        output.WriteString(ParticipantIdentity);
+      }
+      if (TrackName.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(TrackName);
+      }
+      if (Exclude != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Exclude);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasTrackId) {
+        output.WriteRawTag(10);
+        output.WriteString(TrackId);
+      }
+      if (HasParticipantIdentity) {
+        output.WriteRawTag(18);
+        output.WriteString(ParticipantIdentity);
+      }
+      if (TrackName.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(TrackName);
+      }
+      if (Exclude != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Exclude);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasTrackId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(TrackId);
+      }
+      if (HasParticipantIdentity) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ParticipantIdentity);
+      }
+      if (TrackName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(TrackName);
+      }
+      if (Exclude != false) {
+        size += 1 + 1;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(VideoSelector other) {
+      if (other == null) {
+        return;
+      }
+      if (other.TrackName.Length != 0) {
+        TrackName = other.TrackName;
+      }
+      if (other.Exclude != false) {
+        Exclude = other.Exclude;
+      }
+      switch (other.MatchCase) {
+        case MatchOneofCase.TrackId:
+          TrackId = other.TrackId;
+          break;
+        case MatchOneofCase.ParticipantIdentity:
+          ParticipantIdentity = other.ParticipantIdentity;
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            TrackId = input.ReadString();
+            break;
+          }
+          case 18: {
+            ParticipantIdentity = input.ReadString();
+            break;
+          }
+          case 26: {
+            TrackName = input.ReadString();
+            break;
+          }
+          case 32: {
+            Exclude = input.ReadBool();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            TrackId = input.ReadString();
+            break;
+          }
+          case 18: {
+            ParticipantIdentity = input.ReadString();
+            break;
+          }
+          case 26: {
+            TrackName = input.ReadString();
+            break;
+          }
+          case 32: {
+            Exclude = input.ReadBool();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
   /// <summary>
   /// Unified audio selection and channel routing.
   /// Each route specifies both which audio to capture and which channel to output to.
@@ -2314,7 +3043,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[5]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[7]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2541,7 +3270,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[6]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[8]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2561,6 +3290,8 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public AudioRoute(AudioRoute other) : this() {
+      trackName_ = other.trackName_;
+      exclude_ = other.exclude_;
       channel_ = other.channel_;
       switch (other.MatchCase) {
         case MatchOneofCase.TrackId:
@@ -2661,6 +3392,36 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "track_name" field.</summary>
+    public const int TrackNameFieldNumber = 5;
+    private string trackName_ = "";
+    /// <summary>
+    /// Narrows the match to tracks with this name; alone, matches it from any participant
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string TrackName {
+      get { return trackName_; }
+      set {
+        trackName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "exclude" field.</summary>
+    public const int ExcludeFieldNumber = 6;
+    private bool exclude_;
+    /// <summary>
+    /// Drop matching tracks, overriding capture_all and other routes
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Exclude {
+      get { return exclude_; }
+      set {
+        exclude_ = value;
+      }
+    }
+
     /// <summary>Field number for the "channel" field.</summary>
     public const int ChannelFieldNumber = 4;
     private global::LiveKit.Proto.AudioChannel channel_ = global::LiveKit.Proto.AudioChannel.Both;
@@ -2713,6 +3474,8 @@ namespace LiveKit.Proto {
       if (TrackId != other.TrackId) return false;
       if (ParticipantIdentity != other.ParticipantIdentity) return false;
       if (ParticipantKind != other.ParticipantKind) return false;
+      if (TrackName != other.TrackName) return false;
+      if (Exclude != other.Exclude) return false;
       if (Channel != other.Channel) return false;
       if (MatchCase != other.MatchCase) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -2725,6 +3488,8 @@ namespace LiveKit.Proto {
       if (HasTrackId) hash ^= TrackId.GetHashCode();
       if (HasParticipantIdentity) hash ^= ParticipantIdentity.GetHashCode();
       if (HasParticipantKind) hash ^= ParticipantKind.GetHashCode();
+      if (TrackName.Length != 0) hash ^= TrackName.GetHashCode();
+      if (Exclude != false) hash ^= Exclude.GetHashCode();
       if (Channel != global::LiveKit.Proto.AudioChannel.Both) hash ^= Channel.GetHashCode();
       hash ^= (int) matchCase_;
       if (_unknownFields != null) {
@@ -2761,6 +3526,14 @@ namespace LiveKit.Proto {
         output.WriteRawTag(32);
         output.WriteEnum((int) Channel);
       }
+      if (TrackName.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(TrackName);
+      }
+      if (Exclude != false) {
+        output.WriteRawTag(48);
+        output.WriteBool(Exclude);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2787,6 +3560,14 @@ namespace LiveKit.Proto {
         output.WriteRawTag(32);
         output.WriteEnum((int) Channel);
       }
+      if (TrackName.Length != 0) {
+        output.WriteRawTag(42);
+        output.WriteString(TrackName);
+      }
+      if (Exclude != false) {
+        output.WriteRawTag(48);
+        output.WriteBool(Exclude);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2806,6 +3587,12 @@ namespace LiveKit.Proto {
       if (HasParticipantKind) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ParticipantKind);
       }
+      if (TrackName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(TrackName);
+      }
+      if (Exclude != false) {
+        size += 1 + 1;
+      }
       if (Channel != global::LiveKit.Proto.AudioChannel.Both) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Channel);
       }
@@ -2820,6 +3607,12 @@ namespace LiveKit.Proto {
     public void MergeFrom(AudioRoute other) {
       if (other == null) {
         return;
+      }
+      if (other.TrackName.Length != 0) {
+        TrackName = other.TrackName;
+      }
+      if (other.Exclude != false) {
+        Exclude = other.Exclude;
       }
       if (other.Channel != global::LiveKit.Proto.AudioChannel.Both) {
         Channel = other.Channel;
@@ -2872,6 +3665,14 @@ namespace LiveKit.Proto {
             Channel = (global::LiveKit.Proto.AudioChannel) input.ReadEnum();
             break;
           }
+          case 42: {
+            TrackName = input.ReadString();
+            break;
+          }
+          case 48: {
+            Exclude = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -2908,6 +3709,14 @@ namespace LiveKit.Proto {
             Channel = (global::LiveKit.Proto.AudioChannel) input.ReadEnum();
             break;
           }
+          case 42: {
+            TrackName = input.ReadString();
+            break;
+          }
+          case 48: {
+            Exclude = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -2930,7 +3739,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[7]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3154,7 +3963,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[8]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3174,6 +3983,8 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public DataSelector(DataSelector other) : this() {
+      trackName_ = other.trackName_;
+      exclude_ = other.exclude_;
       switch (other.MatchCase) {
         case MatchOneofCase.TrackId:
           TrackId = other.TrackId;
@@ -3244,6 +4055,36 @@ namespace LiveKit.Proto {
       }
     }
 
+    /// <summary>Field number for the "track_name" field.</summary>
+    public const int TrackNameFieldNumber = 3;
+    private string trackName_ = "";
+    /// <summary>
+    /// Narrows the match to tracks with this name; alone, matches it from any participant
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string TrackName {
+      get { return trackName_; }
+      set {
+        trackName_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "exclude" field.</summary>
+    public const int ExcludeFieldNumber = 4;
+    private bool exclude_;
+    /// <summary>
+    /// Drop matching tracks, overriding capture_all and other matches
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Exclude {
+      get { return exclude_; }
+      set {
+        exclude_ = value;
+      }
+    }
+
     private object match_;
     /// <summary>Enum of possible cases for the "match" oneof.</summary>
     public enum MatchOneofCase {
@@ -3282,6 +4123,8 @@ namespace LiveKit.Proto {
       }
       if (TrackId != other.TrackId) return false;
       if (ParticipantIdentity != other.ParticipantIdentity) return false;
+      if (TrackName != other.TrackName) return false;
+      if (Exclude != other.Exclude) return false;
       if (MatchCase != other.MatchCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -3292,6 +4135,8 @@ namespace LiveKit.Proto {
       int hash = 1;
       if (HasTrackId) hash ^= TrackId.GetHashCode();
       if (HasParticipantIdentity) hash ^= ParticipantIdentity.GetHashCode();
+      if (TrackName.Length != 0) hash ^= TrackName.GetHashCode();
+      if (Exclude != false) hash ^= Exclude.GetHashCode();
       hash ^= (int) matchCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -3319,6 +4164,14 @@ namespace LiveKit.Proto {
         output.WriteRawTag(18);
         output.WriteString(ParticipantIdentity);
       }
+      if (TrackName.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(TrackName);
+      }
+      if (Exclude != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Exclude);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3337,6 +4190,14 @@ namespace LiveKit.Proto {
         output.WriteRawTag(18);
         output.WriteString(ParticipantIdentity);
       }
+      if (TrackName.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(TrackName);
+      }
+      if (Exclude != false) {
+        output.WriteRawTag(32);
+        output.WriteBool(Exclude);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3353,6 +4214,12 @@ namespace LiveKit.Proto {
       if (HasParticipantIdentity) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ParticipantIdentity);
       }
+      if (TrackName.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(TrackName);
+      }
+      if (Exclude != false) {
+        size += 1 + 1;
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -3364,6 +4231,12 @@ namespace LiveKit.Proto {
     public void MergeFrom(DataSelector other) {
       if (other == null) {
         return;
+      }
+      if (other.TrackName.Length != 0) {
+        TrackName = other.TrackName;
+      }
+      if (other.Exclude != false) {
+        Exclude = other.Exclude;
       }
       switch (other.MatchCase) {
         case MatchOneofCase.TrackId:
@@ -3401,6 +4274,14 @@ namespace LiveKit.Proto {
             ParticipantIdentity = input.ReadString();
             break;
           }
+          case 26: {
+            TrackName = input.ReadString();
+            break;
+          }
+          case 32: {
+            Exclude = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -3428,6 +4309,14 @@ namespace LiveKit.Proto {
             ParticipantIdentity = input.ReadString();
             break;
           }
+          case 26: {
+            TrackName = input.ReadString();
+            break;
+          }
+          case 32: {
+            Exclude = input.ReadBool();
+            break;
+          }
         }
       }
     }
@@ -3450,7 +4339,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[9]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4093,7 +4982,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[10]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4549,7 +5438,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[11]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4821,7 +5710,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[12]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5080,7 +5969,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[13]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5324,7 +6213,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[14]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6007,7 +6896,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[15]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6687,7 +7576,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[16]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7087,7 +7976,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[17]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7736,7 +8625,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[18]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8020,7 +8909,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[19]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8292,7 +9181,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[20]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8638,7 +9527,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[21]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8910,7 +9799,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[22]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9240,7 +10129,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[23]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9476,7 +10365,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[24]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9674,7 +10563,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[25]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11047,7 +11936,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[26]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11558,7 +12447,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[27]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11941,7 +12830,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[28]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12435,7 +13324,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[29]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[31]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12744,7 +13633,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[30]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[32]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13099,7 +13988,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[31]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[33]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13565,6 +14454,873 @@ namespace LiveKit.Proto {
   }
 
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ParticipantEgressConfig : pb::IMessage<ParticipantEgressConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ParticipantEgressConfig> _parser = new pb::MessageParser<ParticipantEgressConfig>(() => new ParticipantEgressConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ParticipantEgressConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[34]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ParticipantEgressConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ParticipantEgressConfig(ParticipantEgressConfig other) : this() {
+      preferScreenShare_ = other.preferScreenShare_;
+      captureData_ = other.captureData_;
+      outputs_ = other.outputs_.Clone();
+      storage_ = other.storage_ != null ? other.storage_.Clone() : null;
+      webhooks_ = other.webhooks_.Clone();
+      switch (other.EncodingCase) {
+        case EncodingOneofCase.Preset:
+          Preset = other.Preset;
+          break;
+        case EncodingOneofCase.Advanced:
+          Advanced = other.Advanced.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ParticipantEgressConfig Clone() {
+      return new ParticipantEgressConfig(this);
+    }
+
+    /// <summary>Field number for the "prefer_screen_share" field.</summary>
+    public const int PreferScreenShareFieldNumber = 1;
+    private bool preferScreenShare_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool PreferScreenShare {
+      get { return preferScreenShare_; }
+      set {
+        preferScreenShare_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "capture_data" field.</summary>
+    public const int CaptureDataFieldNumber = 2;
+    private bool captureData_;
+    /// <summary>
+    /// also record the participant's data tracks
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool CaptureData {
+      get { return captureData_; }
+      set {
+        captureData_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "preset" field.</summary>
+    public const int PresetFieldNumber = 3;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.EncodingOptionsPreset Preset {
+      get { return HasPreset ? (global::LiveKit.Proto.EncodingOptionsPreset) encoding_ : global::LiveKit.Proto.EncodingOptionsPreset.H264720P30; }
+      set {
+        encoding_ = value;
+        encodingCase_ = EncodingOneofCase.Preset;
+      }
+    }
+    /// <summary>Gets whether the "preset" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasPreset {
+      get { return encodingCase_ == EncodingOneofCase.Preset; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "preset" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearPreset() {
+      if (HasPreset) {
+        ClearEncoding();
+      }
+    }
+
+    /// <summary>Field number for the "advanced" field.</summary>
+    public const int AdvancedFieldNumber = 4;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.EncodingOptions Advanced {
+      get { return encodingCase_ == EncodingOneofCase.Advanced ? (global::LiveKit.Proto.EncodingOptions) encoding_ : null; }
+      set {
+        encoding_ = value;
+        encodingCase_ = value == null ? EncodingOneofCase.None : EncodingOneofCase.Advanced;
+      }
+    }
+
+    /// <summary>Field number for the "outputs" field.</summary>
+    public const int OutputsFieldNumber = 5;
+    private static readonly pb::FieldCodec<global::LiveKit.Proto.Output> _repeated_outputs_codec
+        = pb::FieldCodec.ForMessage(42, global::LiveKit.Proto.Output.Parser);
+    private readonly pbc::RepeatedField<global::LiveKit.Proto.Output> outputs_ = new pbc::RepeatedField<global::LiveKit.Proto.Output>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::LiveKit.Proto.Output> Outputs {
+      get { return outputs_; }
+    }
+
+    /// <summary>Field number for the "storage" field.</summary>
+    public const int StorageFieldNumber = 6;
+    private global::LiveKit.Proto.StorageConfig storage_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.StorageConfig Storage {
+      get { return storage_; }
+      set {
+        storage_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "webhooks" field.</summary>
+    public const int WebhooksFieldNumber = 7;
+    private static readonly pb::FieldCodec<global::LiveKit.Proto.WebhookConfig> _repeated_webhooks_codec
+        = pb::FieldCodec.ForMessage(58, global::LiveKit.Proto.WebhookConfig.Parser);
+    private readonly pbc::RepeatedField<global::LiveKit.Proto.WebhookConfig> webhooks_ = new pbc::RepeatedField<global::LiveKit.Proto.WebhookConfig>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::LiveKit.Proto.WebhookConfig> Webhooks {
+      get { return webhooks_; }
+    }
+
+    private object encoding_;
+    /// <summary>Enum of possible cases for the "encoding" oneof.</summary>
+    public enum EncodingOneofCase {
+      None = 0,
+      Preset = 3,
+      Advanced = 4,
+    }
+    private EncodingOneofCase encodingCase_ = EncodingOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public EncodingOneofCase EncodingCase {
+      get { return encodingCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearEncoding() {
+      encodingCase_ = EncodingOneofCase.None;
+      encoding_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ParticipantEgressConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ParticipantEgressConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (PreferScreenShare != other.PreferScreenShare) return false;
+      if (CaptureData != other.CaptureData) return false;
+      if (Preset != other.Preset) return false;
+      if (!object.Equals(Advanced, other.Advanced)) return false;
+      if(!outputs_.Equals(other.outputs_)) return false;
+      if (!object.Equals(Storage, other.Storage)) return false;
+      if(!webhooks_.Equals(other.webhooks_)) return false;
+      if (EncodingCase != other.EncodingCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (PreferScreenShare != false) hash ^= PreferScreenShare.GetHashCode();
+      if (CaptureData != false) hash ^= CaptureData.GetHashCode();
+      if (HasPreset) hash ^= Preset.GetHashCode();
+      if (encodingCase_ == EncodingOneofCase.Advanced) hash ^= Advanced.GetHashCode();
+      hash ^= outputs_.GetHashCode();
+      if (storage_ != null) hash ^= Storage.GetHashCode();
+      hash ^= webhooks_.GetHashCode();
+      hash ^= (int) encodingCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (PreferScreenShare != false) {
+        output.WriteRawTag(8);
+        output.WriteBool(PreferScreenShare);
+      }
+      if (CaptureData != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(CaptureData);
+      }
+      if (HasPreset) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) Preset);
+      }
+      if (encodingCase_ == EncodingOneofCase.Advanced) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Advanced);
+      }
+      outputs_.WriteTo(output, _repeated_outputs_codec);
+      if (storage_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(Storage);
+      }
+      webhooks_.WriteTo(output, _repeated_webhooks_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (PreferScreenShare != false) {
+        output.WriteRawTag(8);
+        output.WriteBool(PreferScreenShare);
+      }
+      if (CaptureData != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(CaptureData);
+      }
+      if (HasPreset) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) Preset);
+      }
+      if (encodingCase_ == EncodingOneofCase.Advanced) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Advanced);
+      }
+      outputs_.WriteTo(ref output, _repeated_outputs_codec);
+      if (storage_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(Storage);
+      }
+      webhooks_.WriteTo(ref output, _repeated_webhooks_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (PreferScreenShare != false) {
+        size += 1 + 1;
+      }
+      if (CaptureData != false) {
+        size += 1 + 1;
+      }
+      if (HasPreset) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Preset);
+      }
+      if (encodingCase_ == EncodingOneofCase.Advanced) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Advanced);
+      }
+      size += outputs_.CalculateSize(_repeated_outputs_codec);
+      if (storage_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Storage);
+      }
+      size += webhooks_.CalculateSize(_repeated_webhooks_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ParticipantEgressConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.PreferScreenShare != false) {
+        PreferScreenShare = other.PreferScreenShare;
+      }
+      if (other.CaptureData != false) {
+        CaptureData = other.CaptureData;
+      }
+      outputs_.Add(other.outputs_);
+      if (other.storage_ != null) {
+        if (storage_ == null) {
+          Storage = new global::LiveKit.Proto.StorageConfig();
+        }
+        Storage.MergeFrom(other.Storage);
+      }
+      webhooks_.Add(other.webhooks_);
+      switch (other.EncodingCase) {
+        case EncodingOneofCase.Preset:
+          Preset = other.Preset;
+          break;
+        case EncodingOneofCase.Advanced:
+          if (Advanced == null) {
+            Advanced = new global::LiveKit.Proto.EncodingOptions();
+          }
+          Advanced.MergeFrom(other.Advanced);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            PreferScreenShare = input.ReadBool();
+            break;
+          }
+          case 16: {
+            CaptureData = input.ReadBool();
+            break;
+          }
+          case 24: {
+            encoding_ = input.ReadEnum();
+            encodingCase_ = EncodingOneofCase.Preset;
+            break;
+          }
+          case 34: {
+            global::LiveKit.Proto.EncodingOptions subBuilder = new global::LiveKit.Proto.EncodingOptions();
+            if (encodingCase_ == EncodingOneofCase.Advanced) {
+              subBuilder.MergeFrom(Advanced);
+            }
+            input.ReadMessage(subBuilder);
+            Advanced = subBuilder;
+            break;
+          }
+          case 42: {
+            outputs_.AddEntriesFrom(input, _repeated_outputs_codec);
+            break;
+          }
+          case 50: {
+            if (storage_ == null) {
+              Storage = new global::LiveKit.Proto.StorageConfig();
+            }
+            input.ReadMessage(Storage);
+            break;
+          }
+          case 58: {
+            webhooks_.AddEntriesFrom(input, _repeated_webhooks_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            PreferScreenShare = input.ReadBool();
+            break;
+          }
+          case 16: {
+            CaptureData = input.ReadBool();
+            break;
+          }
+          case 24: {
+            encoding_ = input.ReadEnum();
+            encodingCase_ = EncodingOneofCase.Preset;
+            break;
+          }
+          case 34: {
+            global::LiveKit.Proto.EncodingOptions subBuilder = new global::LiveKit.Proto.EncodingOptions();
+            if (encodingCase_ == EncodingOneofCase.Advanced) {
+              subBuilder.MergeFrom(Advanced);
+            }
+            input.ReadMessage(subBuilder);
+            Advanced = subBuilder;
+            break;
+          }
+          case 42: {
+            outputs_.AddEntriesFrom(ref input, _repeated_outputs_codec);
+            break;
+          }
+          case 50: {
+            if (storage_ == null) {
+              Storage = new global::LiveKit.Proto.StorageConfig();
+            }
+            input.ReadMessage(Storage);
+            break;
+          }
+          case 58: {
+            webhooks_.AddEntriesFrom(ref input, _repeated_webhooks_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class TrackEgressConfig : pb::IMessage<TrackEgressConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<TrackEgressConfig> _parser = new pb::MessageParser<TrackEgressConfig>(() => new TrackEgressConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<TrackEgressConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[35]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TrackEgressConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TrackEgressConfig(TrackEgressConfig other) : this() {
+      outputs_ = other.outputs_.Clone();
+      storage_ = other.storage_ != null ? other.storage_.Clone() : null;
+      webhooks_ = other.webhooks_.Clone();
+      switch (other.EncodingCase) {
+        case EncodingOneofCase.Preset:
+          Preset = other.Preset;
+          break;
+        case EncodingOneofCase.Advanced:
+          Advanced = other.Advanced.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TrackEgressConfig Clone() {
+      return new TrackEgressConfig(this);
+    }
+
+    /// <summary>Field number for the "preset" field.</summary>
+    public const int PresetFieldNumber = 1;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.EncodingOptionsPreset Preset {
+      get { return HasPreset ? (global::LiveKit.Proto.EncodingOptionsPreset) encoding_ : global::LiveKit.Proto.EncodingOptionsPreset.H264720P30; }
+      set {
+        encoding_ = value;
+        encodingCase_ = EncodingOneofCase.Preset;
+      }
+    }
+    /// <summary>Gets whether the "preset" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasPreset {
+      get { return encodingCase_ == EncodingOneofCase.Preset; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "preset" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearPreset() {
+      if (HasPreset) {
+        ClearEncoding();
+      }
+    }
+
+    /// <summary>Field number for the "advanced" field.</summary>
+    public const int AdvancedFieldNumber = 2;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.EncodingOptions Advanced {
+      get { return encodingCase_ == EncodingOneofCase.Advanced ? (global::LiveKit.Proto.EncodingOptions) encoding_ : null; }
+      set {
+        encoding_ = value;
+        encodingCase_ = value == null ? EncodingOneofCase.None : EncodingOneofCase.Advanced;
+      }
+    }
+
+    /// <summary>Field number for the "outputs" field.</summary>
+    public const int OutputsFieldNumber = 3;
+    private static readonly pb::FieldCodec<global::LiveKit.Proto.Output> _repeated_outputs_codec
+        = pb::FieldCodec.ForMessage(26, global::LiveKit.Proto.Output.Parser);
+    private readonly pbc::RepeatedField<global::LiveKit.Proto.Output> outputs_ = new pbc::RepeatedField<global::LiveKit.Proto.Output>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::LiveKit.Proto.Output> Outputs {
+      get { return outputs_; }
+    }
+
+    /// <summary>Field number for the "storage" field.</summary>
+    public const int StorageFieldNumber = 4;
+    private global::LiveKit.Proto.StorageConfig storage_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::LiveKit.Proto.StorageConfig Storage {
+      get { return storage_; }
+      set {
+        storage_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "webhooks" field.</summary>
+    public const int WebhooksFieldNumber = 5;
+    private static readonly pb::FieldCodec<global::LiveKit.Proto.WebhookConfig> _repeated_webhooks_codec
+        = pb::FieldCodec.ForMessage(42, global::LiveKit.Proto.WebhookConfig.Parser);
+    private readonly pbc::RepeatedField<global::LiveKit.Proto.WebhookConfig> webhooks_ = new pbc::RepeatedField<global::LiveKit.Proto.WebhookConfig>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::LiveKit.Proto.WebhookConfig> Webhooks {
+      get { return webhooks_; }
+    }
+
+    private object encoding_;
+    /// <summary>Enum of possible cases for the "encoding" oneof.</summary>
+    public enum EncodingOneofCase {
+      None = 0,
+      Preset = 1,
+      Advanced = 2,
+    }
+    private EncodingOneofCase encodingCase_ = EncodingOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public EncodingOneofCase EncodingCase {
+      get { return encodingCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearEncoding() {
+      encodingCase_ = EncodingOneofCase.None;
+      encoding_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as TrackEgressConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(TrackEgressConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Preset != other.Preset) return false;
+      if (!object.Equals(Advanced, other.Advanced)) return false;
+      if(!outputs_.Equals(other.outputs_)) return false;
+      if (!object.Equals(Storage, other.Storage)) return false;
+      if(!webhooks_.Equals(other.webhooks_)) return false;
+      if (EncodingCase != other.EncodingCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasPreset) hash ^= Preset.GetHashCode();
+      if (encodingCase_ == EncodingOneofCase.Advanced) hash ^= Advanced.GetHashCode();
+      hash ^= outputs_.GetHashCode();
+      if (storage_ != null) hash ^= Storage.GetHashCode();
+      hash ^= webhooks_.GetHashCode();
+      hash ^= (int) encodingCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasPreset) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Preset);
+      }
+      if (encodingCase_ == EncodingOneofCase.Advanced) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Advanced);
+      }
+      outputs_.WriteTo(output, _repeated_outputs_codec);
+      if (storage_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Storage);
+      }
+      webhooks_.WriteTo(output, _repeated_webhooks_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasPreset) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) Preset);
+      }
+      if (encodingCase_ == EncodingOneofCase.Advanced) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Advanced);
+      }
+      outputs_.WriteTo(ref output, _repeated_outputs_codec);
+      if (storage_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(Storage);
+      }
+      webhooks_.WriteTo(ref output, _repeated_webhooks_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasPreset) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Preset);
+      }
+      if (encodingCase_ == EncodingOneofCase.Advanced) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Advanced);
+      }
+      size += outputs_.CalculateSize(_repeated_outputs_codec);
+      if (storage_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Storage);
+      }
+      size += webhooks_.CalculateSize(_repeated_webhooks_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(TrackEgressConfig other) {
+      if (other == null) {
+        return;
+      }
+      outputs_.Add(other.outputs_);
+      if (other.storage_ != null) {
+        if (storage_ == null) {
+          Storage = new global::LiveKit.Proto.StorageConfig();
+        }
+        Storage.MergeFrom(other.Storage);
+      }
+      webhooks_.Add(other.webhooks_);
+      switch (other.EncodingCase) {
+        case EncodingOneofCase.Preset:
+          Preset = other.Preset;
+          break;
+        case EncodingOneofCase.Advanced:
+          if (Advanced == null) {
+            Advanced = new global::LiveKit.Proto.EncodingOptions();
+          }
+          Advanced.MergeFrom(other.Advanced);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            encoding_ = input.ReadEnum();
+            encodingCase_ = EncodingOneofCase.Preset;
+            break;
+          }
+          case 18: {
+            global::LiveKit.Proto.EncodingOptions subBuilder = new global::LiveKit.Proto.EncodingOptions();
+            if (encodingCase_ == EncodingOneofCase.Advanced) {
+              subBuilder.MergeFrom(Advanced);
+            }
+            input.ReadMessage(subBuilder);
+            Advanced = subBuilder;
+            break;
+          }
+          case 26: {
+            outputs_.AddEntriesFrom(input, _repeated_outputs_codec);
+            break;
+          }
+          case 34: {
+            if (storage_ == null) {
+              Storage = new global::LiveKit.Proto.StorageConfig();
+            }
+            input.ReadMessage(Storage);
+            break;
+          }
+          case 42: {
+            webhooks_.AddEntriesFrom(input, _repeated_webhooks_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            encoding_ = input.ReadEnum();
+            encodingCase_ = EncodingOneofCase.Preset;
+            break;
+          }
+          case 18: {
+            global::LiveKit.Proto.EncodingOptions subBuilder = new global::LiveKit.Proto.EncodingOptions();
+            if (encodingCase_ == EncodingOneofCase.Advanced) {
+              subBuilder.MergeFrom(Advanced);
+            }
+            input.ReadMessage(subBuilder);
+            Advanced = subBuilder;
+            break;
+          }
+          case 26: {
+            outputs_.AddEntriesFrom(ref input, _repeated_outputs_codec);
+            break;
+          }
+          case 34: {
+            if (storage_ == null) {
+              Storage = new global::LiveKit.Proto.StorageConfig();
+            }
+            input.ReadMessage(Storage);
+            break;
+          }
+          case 42: {
+            webhooks_.AddEntriesFrom(ref input, _repeated_webhooks_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ExportReplayRequest : pb::IMessage<ExportReplayRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -13579,7 +15335,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[32]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[36]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14271,7 +16027,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[33]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[37]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15109,7 +16865,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[34]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[38]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15873,7 +17629,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[35]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[39]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16411,7 +18167,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[36]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[40]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17138,7 +18894,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[37]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[41]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17533,7 +19289,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[38]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[42]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18007,7 +19763,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[39]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[43]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18518,7 +20274,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[40]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[44]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18753,7 +20509,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[41]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[45]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19029,7 +20785,7 @@ namespace LiveKit.Proto {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[42]; }
+      get { return global::LiveKit.Proto.LivekitEgressReflection.Descriptor.MessageTypes[46]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

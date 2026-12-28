@@ -44,6 +44,12 @@ public interface ILiveKitTokenBuilder
     ILiveKitTokenBuilder WithKind(string kind);
 
     /// <summary>
+    /// Sets the details of the participant kind, such as <c>cloud_agent</c>.
+    /// <see cref="ParticipantInfo.Types.KindDetail"/>
+    /// </summary>
+    ILiveKitTokenBuilder WithKindDetails(params string[] kindDetails);
+
+    /// <summary>
     /// Sets the room preset.
     /// </summary>
     ILiveKitTokenBuilder WithRoomPreset(string roomPreset);
@@ -77,6 +83,56 @@ public interface ILiveKitTokenBuilder
     /// Sets agent grant permissions.
     /// </summary>
     ILiveKitTokenBuilder WithAgentGrant(AgentGrant agentGrant);
+
+    /// <summary>
+    /// Configures inference grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithInferenceGrant(Action<InferenceGrant> configureInferenceGrant);
+
+    /// <summary>
+    /// Sets inference grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithInferenceGrant(InferenceGrant inferenceGrant);
+
+    /// <summary>
+    /// Configures observability grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithObservabilityGrant(Action<ObservabilityGrant> configureObservabilityGrant);
+
+    /// <summary>
+    /// Sets observability grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithObservabilityGrant(ObservabilityGrant observabilityGrant);
+
+    /// <summary>
+    /// Configures agent endpoint grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithAgentEndpointGrant(Action<AgentEndpointGrant> configureAgentEndpointGrant);
+
+    /// <summary>
+    /// Sets agent endpoint grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithAgentEndpointGrant(AgentEndpointGrant agentEndpointGrant);
+
+    /// <summary>
+    /// Configures agent thread grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithAgentThreadGrant(Action<AgentThreadGrant> configureAgentThreadGrant);
+
+    /// <summary>
+    /// Sets agent thread grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithAgentThreadGrant(AgentThreadGrant agentThreadGrant);
+
+    /// <summary>
+    /// Configures agent database grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithAgentDatabaseGrant(Action<AgentDatabaseGrant> configureAgentDatabaseGrant);
+
+    /// <summary>
+    /// Sets agent database grant permissions.
+    /// </summary>
+    ILiveKitTokenBuilder WithAgentDatabaseGrant(AgentDatabaseGrant agentDatabaseGrant);
 
     /// <summary>
     /// Configures room configuration.
