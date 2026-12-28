@@ -66,10 +66,11 @@ when the types load.
 
 - If nothing included imports the file, exclude it in the `.csproj`, and say why
   in the comment there.
-- If something does, it has to be generated under another name. Never edit the
-  submodule to do it.
-- Try each existing exclusion again. Upstream may have fixed it, and then the
-  exclusion and its comment go.
+- If something does, compile everything against a copy in `obj/` with its own C#
+  namespace, as the `.csproj` does for `exposure/options.proto`. Never edit the
+  submodule.
+- Try each exclusion and each copy again. Upstream may have fixed it, and then it
+  goes, with its comment.
 
 ## 3. Apply it
 
