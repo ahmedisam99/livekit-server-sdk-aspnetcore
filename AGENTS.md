@@ -57,7 +57,7 @@ dotnet format LiveKit.sln --verify-no-changes
 - Open or merge one only when I ask. Work on a branch.
 - Write the description from [the template](.github/pull_request_template.md), within its word budget.
 - `main` takes only squash merges, and the title with its number becomes the commit. So the title is a plain imperative sentence, like `Update livekit protocol to 1.53.2`. Commits have no `Co-Authored-By` trailer.
-- Merge only when CI has passed on the latest commit and the branch is up to date with `main`.
+- GitHub takes a merge, or any push to `main`, only when CI has passed on that commit and the branch is up to date.
 
 ## Releases
 
@@ -66,7 +66,7 @@ Only when I ask, and once the pull request that bumps the version is on `main`.
 - **Major** when something public in the hand-written code is removed or renamed. Otherwise **minor** or **patch**, whichever part of the protocol's version moved. Types and fields that only the generated code loses do not make a major, but name them in the pull request.
 - Create it with `gh release create vX.Y.Z --target main --title vX.Y.Z --notes-file <file>`. The notes are one line, `- Update livekit/protocol [vA.B.C](https://github.com/livekit/protocol/tree/vA.B.C)`, then one for each breaking change.
 - That runs `publish.yml`, and the docs follow once it succeeds. Watch both, then check that NuGet lists the version for both packages.
-- If publishing fails, fix it on `main` and run `gh workflow run publish.yml`. It skips a package that already went out, so leave the release and its tag alone.
+- If publishing fails, merge a fix and run `gh workflow run publish.yml`. It skips a package that already went out, so leave the release and its tag alone.
 - Never rename `publish.yml`. NuGet trusts that file by name, and nothing else can publish.
 
 ## Documentation
