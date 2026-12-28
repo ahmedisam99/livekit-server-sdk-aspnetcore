@@ -5,7 +5,7 @@ _layout: landing
 # LiveKit ASP.NET Core Server SDK
 
 [API Reference](/livekit-server-sdk-aspnetcore/api/LiveKit.html)
-[LiveKit Protocol v1.45.0](https://github.com/livekit/protocol/tree/v1.45.0)
+[LiveKit Protocol v1.53.2](https://github.com/livekit/protocol/tree/v1.53.2)
 
 ASP.NET Core SDK for LiveKit Server API. Provides HTTP clients and services for managing rooms, participants, recordings, ingress, SIP, and more.
 
@@ -69,7 +69,6 @@ public class TokenController : ControllerBase
     {
         var token = _tokenService
             .CreateTokenBuilder(identity)
-            .WithKind(ParticipantInfo.Types.Kind.Standard)
             .WithVideoGrant(video =>
             {
                 video.RoomJoin = true;

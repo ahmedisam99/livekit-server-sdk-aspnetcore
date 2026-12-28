@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# A new push to a pull request makes its older run pointless. Every commit on main gets its own.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: true
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+      - run: dotnet build LiveKit.sln
+      - name: Check that the generated code matches the protos
+        run: |
+          git add --intent-to-add src
+          git diff --exit-code --stat -- src
+      - run: dotnet format LiveKit.sln --no-restore --verify-no-changes
+      - run: dotnet test LiveKit.sln --no-build
