@@ -23,6 +23,9 @@ jobs:
         with:
           dotnet-version: '9.x'
 
+      - name: Test
+        run: dotnet test LiveKit.sln -c Release
+
       - name: Build and pack
         run: dotnet pack -c Release --output nupkg
 
